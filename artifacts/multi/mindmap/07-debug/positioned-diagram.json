@@ -1,0 +1,167 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Shared child labels",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 21.166666666666664,
+      "width": 184,
+      "height": 55
+    },
+    {
+      "id": "Branch A",
+      "text": "Branch A",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 276,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Review",
+      "text": "Review",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 481,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Branch B",
+      "text": "Branch B",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 276,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Review-2",
+      "text": "Review",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 481,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Branch A",
+      "from": "root",
+      "to": "Branch A",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 196,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 276,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-Branch A-Review",
+      "from": "Branch A",
+      "to": "Review",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 401,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 481,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Branch B",
+      "from": "root",
+      "to": "Branch B",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 196,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 276,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 206,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 206,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-Branch B-Review-2",
+      "from": "Branch B",
+      "to": "Review-2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 401,
+            "y": 144.5
+          },
+          "endPoint": {
+            "x": 481,
+            "y": 144.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 618,
+    "height": 184
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

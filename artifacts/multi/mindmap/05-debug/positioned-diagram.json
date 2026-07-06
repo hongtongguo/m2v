@@ -1,0 +1,103 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Hexagon root",
+      "shape": "hexagon",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 21.166666666666664,
+      "width": 128,
+      "height": 55
+    },
+    {
+      "id": "A",
+      "text": "Hexagon",
+      "shape": "hexagon",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 220,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "B",
+      "text": "Bang",
+      "shape": "decision",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 220,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-A",
+      "from": "root",
+      "to": "A",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 140,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 220,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-B",
+      "from": "root",
+      "to": "B",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 140,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 220,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 150,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 150,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 357,
+    "height": 184
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

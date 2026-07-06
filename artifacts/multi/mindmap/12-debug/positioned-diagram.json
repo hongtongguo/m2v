@@ -1,0 +1,285 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Depth test",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L1",
+      "text": "L1",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L2",
+      "text": "L2",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 422,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L3",
+      "text": "L3",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 627,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L4",
+      "text": "L4",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 832,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L5",
+      "text": "L5",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 1037,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L6",
+      "text": "L6",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 1242,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L7",
+      "text": "L7",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 1447,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "L8",
+      "text": "L8",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 1652,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-L1",
+      "from": "root",
+      "to": "L1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-L1-L2",
+      "from": "L1",
+      "to": "L2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-L2-L3",
+      "from": "L2",
+      "to": "L3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 547,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 627,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-L3-L4",
+      "from": "L3",
+      "to": "L4",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 752,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 832,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-L4-L5",
+      "from": "L4",
+      "to": "L5",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 957,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1037,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-L5-L6",
+      "from": "L5",
+      "to": "L6",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1162,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1242,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-L6-L7",
+      "from": "L6",
+      "to": "L7",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1367,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1447,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-L7-L8",
+      "from": "L7",
+      "to": "L8",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1572,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1652,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1789,
+    "height": 79
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

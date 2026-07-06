@@ -1,0 +1,38 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "User",
+        "text": "Human User",
+        "kind": "actor"
+      },
+      {
+        "id": "API",
+        "text": "API",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "User",
+        "to": "API",
+        "text": "Open arrow",
+        "line": "solid",
+        "arrow": "open"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "API",
+        "to": "User",
+        "text": "Dotted open response",
+        "line": "dotted",
+        "arrow": "open"
+      }
+    ],
+    "warnings": []
+  }
+}

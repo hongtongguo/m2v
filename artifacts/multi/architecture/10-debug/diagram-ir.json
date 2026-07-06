@@ -1,0 +1,60 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [
+      {
+        "id": "root",
+        "text": "Root",
+        "icon": "cloud"
+      },
+      {
+        "id": "apps",
+        "text": "Applications",
+        "icon": "server",
+        "parentId": "root"
+      },
+      {
+        "id": "data",
+        "text": "Data Tier",
+        "icon": "database",
+        "parentId": "root"
+      }
+    ],
+    "services": [
+      {
+        "id": "web",
+        "text": "Web",
+        "icon": "internet",
+        "parentId": "apps"
+      },
+      {
+        "id": "api",
+        "text": "API",
+        "icon": "server",
+        "parentId": "apps"
+      },
+      {
+        "id": "db",
+        "text": "Database",
+        "icon": "database",
+        "parentId": "data"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "web",
+        "to": "api",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "api",
+        "to": "db",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

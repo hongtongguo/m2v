@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PageContents xmlns="http://schemas.microsoft.com/office/visio/2012/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xml:space="preserve">
+  <Shapes>
+    <Shape ID="10" NameU="mmd2vsdx_node_root" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="1.776"/>
+      <Cell N="PinY" V="6.6756"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#ffe0b2"/>
+      <Cell N="LineColor" V="#506784"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0.12"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="0.88"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="1"/><Cell N="Y" V="0.22"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="1"/><Cell N="Y" V="0.78"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0.88"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="6"><Cell N="X" V="0.12"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="7"><Cell N="X" V="0"/><Cell N="Y" V="0.78"/></Row>
+        <Row T="RelLineTo" IX="8"><Cell N="X" V="0"/><Cell N="Y" V="0.22"/></Row>
+        <Row T="RelLineTo" IX="9"><Cell N="X" V="0.12"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text>Default</Text>
+    </Shape>
+    <Shape ID="11" NameU="mmd2vsdx_node_Square" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.9115"/>
+      <Cell N="PinY" V="2.5052"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#eef5ff"/>
+      <Cell N="LineColor" V="#506784"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="1"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="1"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text>Square</Text>
+    </Shape>
+    <Shape ID="12" NameU="mmd2vsdx_node_Rounded" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.9115"/>
+      <Cell N="PinY" V="1.4115"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#eef5ff"/>
+      <Cell N="LineColor" V="#506784"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0.12"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="0.88"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="1"/><Cell N="Y" V="0.22"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="1"/><Cell N="Y" V="0.78"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0.88"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="6"><Cell N="X" V="0.12"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="7"><Cell N="X" V="0"/><Cell N="Y" V="0.78"/></Row>
+        <Row T="RelLineTo" IX="8"><Cell N="X" V="0"/><Cell N="Y" V="0.22"/></Row>
+        <Row T="RelLineTo" IX="9"><Cell N="X" V="0.12"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text>Rounded</Text>
+    </Shape>
+    <Shape ID="13" NameU="mmd2vsdx_node_Circle" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.9115"/>
+      <Cell N="PinY" V="6.8802"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#eef5ff"/>
+      <Cell N="LineColor" V="#506784"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0.5"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="0.6913"/><Cell N="Y" V="0.9619"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="0.8536"/><Cell N="Y" V="0.8536"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0.9619"/><Cell N="Y" V="0.6913"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="1"/><Cell N="Y" V="0.5"/></Row>
+        <Row T="RelLineTo" IX="6"><Cell N="X" V="0.9619"/><Cell N="Y" V="0.3087"/></Row>
+        <Row T="RelLineTo" IX="7"><Cell N="X" V="0.8536"/><Cell N="Y" V="0.1464"/></Row>
+        <Row T="RelLineTo" IX="8"><Cell N="X" V="0.6913"/><Cell N="Y" V="0.0381"/></Row>
+        <Row T="RelLineTo" IX="9"><Cell N="X" V="0.5"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="10"><Cell N="X" V="0.3087"/><Cell N="Y" V="0.0381"/></Row>
+        <Row T="RelLineTo" IX="11"><Cell N="X" V="0.1464"/><Cell N="Y" V="0.1464"/></Row>
+        <Row T="RelLineTo" IX="12"><Cell N="X" V="0.0381"/><Cell N="Y" V="0.3087"/></Row>
+        <Row T="RelLineTo" IX="13"><Cell N="X" V="0"/><Cell N="Y" V="0.5"/></Row>
+        <Row T="RelLineTo" IX="14"><Cell N="X" V="0.0381"/><Cell N="Y" V="0.6913"/></Row>
+        <Row T="RelLineTo" IX="15"><Cell N="X" V="0.1464"/><Cell N="Y" V="0.8536"/></Row>
+        <Row T="RelLineTo" IX="16"><Cell N="X" V="0.3087"/><Cell N="Y" V="0.9619"/></Row>
+        <Row T="RelLineTo" IX="17"><Cell N="X" V="0.5"/><Cell N="Y" V="1"/></Row>
+      </Section>
+      <Text>Circle</Text>
+    </Shape>
+    <Shape ID="14" NameU="mmd2vsdx_node_Cloud" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.9115"/>
+      <Cell N="PinY" V="5.7865"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#eef5ff"/>
+      <Cell N="LineColor" V="#506784"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0.18"/><Cell N="Y" V="0.18"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="0.05"/><Cell N="Y" V="0.32"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="0.08"/><Cell N="Y" V="0.55"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0.2"/><Cell N="Y" V="0.68"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0.27"/><Cell N="Y" V="0.88"/></Row>
+        <Row T="RelLineTo" IX="6"><Cell N="X" V="0.48"/><Cell N="Y" V="0.93"/></Row>
+        <Row T="RelLineTo" IX="7"><Cell N="X" V="0.62"/><Cell N="Y" V="0.82"/></Row>
+        <Row T="RelLineTo" IX="8"><Cell N="X" V="0.78"/><Cell N="Y" V="0.88"/></Row>
+        <Row T="RelLineTo" IX="9"><Cell N="X" V="0.93"/><Cell N="Y" V="0.7"/></Row>
+        <Row T="RelLineTo" IX="10"><Cell N="X" V="0.9"/><Cell N="Y" V="0.5"/></Row>
+        <Row T="RelLineTo" IX="11"><Cell N="X" V="1"/><Cell N="Y" V="0.36"/></Row>
+        <Row T="RelLineTo" IX="12"><Cell N="X" V="0.88"/><Cell N="Y" V="0.16"/></Row>
+        <Row T="RelLineTo" IX="13"><Cell N="X" V="0.65"/><Cell N="Y" V="0.12"/></Row>
+        <Row T="RelLineTo" IX="14"><Cell N="X" V="0.48"/><Cell N="Y" V="0.2"/></Row>
+        <Row T="RelLineTo" IX="15"><Cell N="X" V="0.32"/><Cell N="Y" V="0.1"/></Row>
+        <Row T="RelLineTo" IX="16"><Cell N="X" V="0.18"/><Cell N="Y" V="0.18"/></Row>
+      </Section>
+      <Text>Cloud</Text>
+    </Shape>
+    <Shape ID="15" NameU="mmd2vsdx_node_Hexagon" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.9115"/>
+      <Cell N="PinY" V="4.6927"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#eef5ff"/>
+      <Cell N="LineColor" V="#506784"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0.25"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="0.75"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="1"/><Cell N="Y" V="0.5"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0.75"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0.25"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="6"><Cell N="X" V="0"/><Cell N="Y" V="0.5"/></Row>
+        <Row T="RelLineTo" IX="7"><Cell N="X" V="0.25"/><Cell N="Y" V="1"/></Row>
+      </Section>
+      <Text>Hexagon</Text>
+    </Shape>
+    <Shape ID="16" NameU="mmd2vsdx_node_Bang" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.9115"/>
+      <Cell N="PinY" V="3.599"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#eef5ff"/>
+      <Cell N="LineColor" V="#506784"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0.5"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="1"/><Cell N="Y" V="0.5"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="0.5"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0"/><Cell N="Y" V="0.5"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0.5"/><Cell N="Y" V="1"/></Row>
+      </Section>
+      <Text>Bang</Text>
+    </Shape>
+    <Shape ID="17" NameU="mmd2vsdx_edge_mind-root-Square" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="2.8438"/>
+      <Cell N="PinY" V="4.529"/>
+      <Cell N="Width" V="0.8333"/>
+      <Cell N="Height" V="4.0476"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.4167"/>
+      <Cell N="LocPinY" F="Height*0.5" V="2.0238"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="2"/>
+      <Cell N="BeginX" V="2.4271"/>
+      <Cell N="BeginY" V="6.5528"/>
+      <Cell N="EndX" V="3.2604"/>
+      <Cell N="EndY" V="2.5052"/>
+      <Cell N="EndArrow" V="0"/>
+      <Cell N="BeginArrow" V="0"/>
+      <Cell N="LinePattern" V="1"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="MoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="4.0476"/></Row>
+        <Row T="LineTo" IX="2"><Cell N="X" V="0.2083"/><Cell N="Y" V="4.0476"/></Row>
+        <Row T="LineTo" IX="3"><Cell N="X" V="0.2083"/><Cell N="Y" V="0"/></Row>
+        <Row T="LineTo" IX="4"><Cell N="X" V="0.8333"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text></Text>
+    </Shape>
+    <Shape ID="18" NameU="mmd2vsdx_edge_mind-root-Rounded" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="2.8438"/>
+      <Cell N="PinY" V="3.9412"/>
+      <Cell N="Width" V="0.8333"/>
+      <Cell N="Height" V="5.0595"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.4167"/>
+      <Cell N="LocPinY" F="Height*0.5" V="2.5298"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="2"/>
+      <Cell N="BeginX" V="2.4271"/>
+      <Cell N="BeginY" V="6.471"/>
+      <Cell N="EndX" V="3.2604"/>
+      <Cell N="EndY" V="1.4115"/>
+      <Cell N="EndArrow" V="0"/>
+      <Cell N="BeginArrow" V="0"/>
+      <Cell N="LinePattern" V="1"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="MoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="5.0595"/></Row>
+        <Row T="LineTo" IX="2"><Cell N="X" V="0.1042"/><Cell N="Y" V="5.0595"/></Row>
+        <Row T="LineTo" IX="3"><Cell N="X" V="0.1042"/><Cell N="Y" V="0"/></Row>
+        <Row T="LineTo" IX="4"><Cell N="X" V="0.8333"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text></Text>
+    </Shape>
+    <Shape ID="19" NameU="mmd2vsdx_edge_mind-root-Circle" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="2.8438"/>
+      <Cell N="PinY" V="6.8852"/>
+      <Cell N="Width" V="0.8333"/>
+      <Cell N="Height" V="0.01"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.4167"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.005"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="2"/>
+      <Cell N="BeginX" V="2.4271"/>
+      <Cell N="BeginY" V="6.8802"/>
+      <Cell N="EndX" V="3.2604"/>
+      <Cell N="EndY" V="6.8802"/>
+      <Cell N="EndArrow" V="0"/>
+      <Cell N="BeginArrow" V="0"/>
+      <Cell N="LinePattern" V="1"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="MoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+        <Row T="LineTo" IX="2"><Cell N="X" V="0.8333"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text></Text>
+    </Shape>
+    <Shape ID="20" NameU="mmd2vsdx_edge_mind-root-Cloud" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="2.8438"/>
+      <Cell N="PinY" V="6.2924"/>
+      <Cell N="Width" V="0.8333"/>
+      <Cell N="Height" V="1.0119"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.4167"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.506"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="2"/>
+      <Cell N="BeginX" V="2.4271"/>
+      <Cell N="BeginY" V="6.7984"/>
+      <Cell N="EndX" V="3.2604"/>
+      <Cell N="EndY" V="5.7865"/>
+      <Cell N="EndArrow" V="0"/>
+      <Cell N="BeginArrow" V="0"/>
+      <Cell N="LinePattern" V="1"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="MoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="1.0119"/></Row>
+        <Row T="LineTo" IX="2"><Cell N="X" V="0.5208"/><Cell N="Y" V="1.0119"/></Row>
+        <Row T="LineTo" IX="3"><Cell N="X" V="0.5208"/><Cell N="Y" V="0"/></Row>
+        <Row T="LineTo" IX="4"><Cell N="X" V="0.8333"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text></Text>
+    </Shape>
+    <Shape ID="21" NameU="mmd2vsdx_edge_mind-root-Hexagon" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="2.8438"/>
+      <Cell N="PinY" V="5.7046"/>
+      <Cell N="Width" V="0.8333"/>
+      <Cell N="Height" V="2.0238"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.4167"/>
+      <Cell N="LocPinY" F="Height*0.5" V="1.0119"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="2"/>
+      <Cell N="BeginX" V="2.4271"/>
+      <Cell N="BeginY" V="6.7165"/>
+      <Cell N="EndX" V="3.2604"/>
+      <Cell N="EndY" V="4.6927"/>
+      <Cell N="EndArrow" V="0"/>
+      <Cell N="BeginArrow" V="0"/>
+      <Cell N="LinePattern" V="1"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="MoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="2.0238"/></Row>
+        <Row T="LineTo" IX="2"><Cell N="X" V="0.4167"/><Cell N="Y" V="2.0238"/></Row>
+        <Row T="LineTo" IX="3"><Cell N="X" V="0.4167"/><Cell N="Y" V="0"/></Row>
+        <Row T="LineTo" IX="4"><Cell N="X" V="0.8333"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text></Text>
+    </Shape>
+    <Shape ID="22" NameU="mmd2vsdx_edge_mind-root-Bang" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="2.8438"/>
+      <Cell N="PinY" V="5.1168"/>
+      <Cell N="Width" V="0.8333"/>
+      <Cell N="Height" V="3.0357"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.4167"/>
+      <Cell N="LocPinY" F="Height*0.5" V="1.5179"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="2"/>
+      <Cell N="BeginX" V="2.4271"/>
+      <Cell N="BeginY" V="6.6347"/>
+      <Cell N="EndX" V="3.2604"/>
+      <Cell N="EndY" V="3.599"/>
+      <Cell N="EndArrow" V="0"/>
+      <Cell N="BeginArrow" V="0"/>
+      <Cell N="LinePattern" V="1"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="MoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="3.0357"/></Row>
+        <Row T="LineTo" IX="2"><Cell N="X" V="0.3125"/><Cell N="Y" V="3.0357"/></Row>
+        <Row T="LineTo" IX="3"><Cell N="X" V="0.3125"/><Cell N="Y" V="0"/></Row>
+        <Row T="LineTo" IX="4"><Cell N="X" V="0.8333"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text></Text>
+    </Shape>
+
+  </Shapes>
+</PageContents>

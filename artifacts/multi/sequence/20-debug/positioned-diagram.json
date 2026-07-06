@@ -1,0 +1,159 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "Browser",
+      "text": "Browser",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "Browser-bottom",
+      "text": "Browser",
+      "shape": "process",
+      "x": 80,
+      "y": 406,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "ExtremelyLongBackendServiceName",
+      "text": "ExtremelyLongBackendServiceName",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "ExtremelyLongBackendServiceName-bottom",
+      "text": "ExtremelyLongBackendServiceName",
+      "shape": "process",
+      "x": 340,
+      "y": 406,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "note-2",
+      "text": "A deliberately long shared note containing enough text to exercise wide note geometry and page bounds",
+      "shape": "process",
+      "x": 85,
+      "y": 192,
+      "width": 400,
+      "height": 42,
+      "style": {
+        "fill": "#fff7cc",
+        "stroke": "#c49a00"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-Browser",
+      "from": "Browser",
+      "to": "Browser-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 406
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-ExtremelyLongBackendServiceName",
+      "from": "ExtremelyLongBackendServiceName",
+      "to": "ExtremelyLongBackendServiceName-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 406
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "Browser",
+      "to": "ExtremelyLongBackendServiceName",
+      "text": "This is a deliberately very long message label that exercises page expansion without clipping either endpoint or label",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-3",
+      "from": "ExtremelyLongBackendServiceName",
+      "to": "Browser",
+      "text": "Compact response",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 274
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 274
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 506
+  },
+  "warnings": []
+}

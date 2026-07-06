@@ -1,0 +1,185 @@
+{
+  "page": {
+    "width": 7.9375,
+    "height": 7.270833333333333
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "Left",
+      "prototype": "process",
+      "text": "Left",
+      "pinX": 2.6145833333333335,
+      "pinY": 5.59375,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "Left-bottom",
+      "prototype": "process",
+      "text": "Left",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "Right",
+      "prototype": "process",
+      "text": "Right",
+      "pinX": 5.322916666666667,
+      "pinY": 5.59375,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "Right-bottom",
+      "prototype": "process",
+      "text": "Right",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "lifeline-Left",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 5.333333333333333
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "lifeline-Right",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 5.333333333333333
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "message-1",
+      "fromShapeId": 12,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 4.708333333333333
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 4.708333333333333
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "message-2",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 4.0625
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 4.0625
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "edgeId": "message-3",
+      "fromShapeId": 12,
+      "toShapeId": 10,
+      "arrow": "open",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 17,
+      "edgeId": "message-1",
+      "text": "Reverse declaration direction",
+      "pinX": 3.96875,
+      "pinY": 4.913333333333333,
+      "width": 2.61,
+      "height": 0.25
+    },
+    {
+      "id": 19,
+      "edgeId": "message-2",
+      "text": "Forward response",
+      "pinX": 3.96875,
+      "pinY": 4.2675,
+      "width": 1.44,
+      "height": 0.25
+    },
+    {
+      "id": 21,
+      "edgeId": "message-3",
+      "text": "Reverse async",
+      "pinX": 3.96875,
+      "pinY": 3.6216666666666666,
+      "width": 1.17,
+      "height": 0.25
+    }
+  ]
+}

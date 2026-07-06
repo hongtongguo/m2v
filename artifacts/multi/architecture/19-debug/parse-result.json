@@ -1,0 +1,42 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [
+      {
+        "id": "outer",
+        "text": "Outer",
+        "icon": "cloud"
+      },
+      {
+        "id": "inner",
+        "text": "Inner",
+        "icon": "server",
+        "parentId": "outer"
+      }
+    ],
+    "services": [
+      {
+        "id": "api",
+        "text": "API",
+        "icon": "server",
+        "parentId": "inner"
+      },
+      {
+        "id": "db",
+        "text": "DB",
+        "icon": "database",
+        "parentId": "outer"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "api",
+        "to": "db",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

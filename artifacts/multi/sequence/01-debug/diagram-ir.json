@@ -1,0 +1,38 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "Alice Client",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "Bob Service",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "A",
+        "to": "B",
+        "text": "Solid request",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "B",
+        "to": "A",
+        "text": "Dotted response",
+        "line": "dotted",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

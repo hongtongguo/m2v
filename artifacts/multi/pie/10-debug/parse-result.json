@@ -1,0 +1,33 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Large values",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Requests",
+        "value": 1000000,
+        "percent": 98.52216748768473
+      },
+      {
+        "id": "section-2",
+        "label": "Errors",
+        "value": 2500,
+        "percent": 0.24630541871921183
+      },
+      {
+        "id": "section-3",
+        "label": "Retries",
+        "value": 12500,
+        "percent": 1.2315270935960592
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

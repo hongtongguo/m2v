@@ -1,0 +1,493 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Balanced tree",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 39.5,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "A",
+      "text": "A",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 655.75,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "A1",
+      "text": "A1",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 747,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "A2",
+      "text": "A2",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 852,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "A3",
+      "text": "A3",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 642,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "B",
+      "text": "B",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 340.75,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "B1",
+      "text": "B1",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "B2",
+      "text": "B2",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 432,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "B3",
+      "text": "B3",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 537,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "C",
+      "text": "C",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 25.75,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "C1",
+      "text": "C1",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "C2",
+      "text": "C2",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "C3",
+      "text": "C3",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 433,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-A",
+      "from": "root",
+      "to": "A",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 80.75
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 683.25
+          },
+          "bendPoints": [
+            {
+              "x": 158,
+              "y": 80.75
+            },
+            {
+              "x": 158,
+              "y": 683.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-A-A1",
+      "from": "A",
+      "to": "A1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 683.25
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 774.5
+          },
+          "bendPoints": [
+            {
+              "x": 373,
+              "y": 683.25
+            },
+            {
+              "x": 373,
+              "y": 774.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-A-A2",
+      "from": "A",
+      "to": "A2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 697
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 879.5
+          },
+          "bendPoints": [
+            {
+              "x": 363,
+              "y": 697
+            },
+            {
+              "x": 363,
+              "y": 879.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-A-A3",
+      "from": "A",
+      "to": "A3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 669.5
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 669.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-B",
+      "from": "root",
+      "to": "B",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 368.25
+          },
+          "bendPoints": [
+            {
+              "x": 168,
+              "y": 67
+            },
+            {
+              "x": 168,
+              "y": 368.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-B-B1",
+      "from": "B",
+      "to": "B1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 354.5
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 354.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-B-B2",
+      "from": "B",
+      "to": "B2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 368.25
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 459.5
+          },
+          "bendPoints": [
+            {
+              "x": 373,
+              "y": 368.25
+            },
+            {
+              "x": 373,
+              "y": 459.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-B-B3",
+      "from": "B",
+      "to": "B3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 382
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 564.5
+          },
+          "bendPoints": [
+            {
+              "x": 363,
+              "y": 382
+            },
+            {
+              "x": 363,
+              "y": 564.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-C",
+      "from": "root",
+      "to": "C",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 53.25
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 53.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-C-C1",
+      "from": "C",
+      "to": "C1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 363,
+              "y": 67
+            },
+            {
+              "x": 363,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-C-C2",
+      "from": "C",
+      "to": "C2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-C-C3",
+      "from": "C",
+      "to": "C3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 353,
+            "y": 53.25
+          },
+          "endPoint": {
+            "x": 433,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 373,
+              "y": 53.25
+            },
+            {
+              "x": 373,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 919
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

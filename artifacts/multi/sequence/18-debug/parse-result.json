@@ -1,0 +1,280 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "kind": "participant"
+      },
+      {
+        "id": "D",
+        "text": "D",
+        "kind": "participant"
+      },
+      {
+        "id": "E",
+        "text": "E",
+        "kind": "participant"
+      },
+      {
+        "id": "F",
+        "text": "F",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "A",
+        "to": "B",
+        "text": "Message 1",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "1"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "B",
+        "to": "C",
+        "text": "Message 2",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "2"
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "C",
+        "to": "D",
+        "text": "Message 3",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "3"
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "D",
+        "to": "E",
+        "text": "Message 4",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "4"
+      },
+      {
+        "type": "message",
+        "id": "message-5",
+        "from": "E",
+        "to": "F",
+        "text": "Message 5",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "5"
+      },
+      {
+        "type": "message",
+        "id": "message-6",
+        "from": "F",
+        "to": "A",
+        "text": "Message 6",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "6"
+      },
+      {
+        "type": "message",
+        "id": "message-7",
+        "from": "A",
+        "to": "B",
+        "text": "Message 7",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "7"
+      },
+      {
+        "type": "message",
+        "id": "message-8",
+        "from": "B",
+        "to": "C",
+        "text": "Message 8",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "8"
+      },
+      {
+        "type": "message",
+        "id": "message-9",
+        "from": "C",
+        "to": "D",
+        "text": "Message 9",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "9"
+      },
+      {
+        "type": "message",
+        "id": "message-10",
+        "from": "D",
+        "to": "E",
+        "text": "Message 10",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "10"
+      },
+      {
+        "type": "message",
+        "id": "message-11",
+        "from": "E",
+        "to": "F",
+        "text": "Message 11",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "11"
+      },
+      {
+        "type": "message",
+        "id": "message-12",
+        "from": "F",
+        "to": "A",
+        "text": "Message 12",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "12"
+      },
+      {
+        "type": "message",
+        "id": "message-13",
+        "from": "A",
+        "to": "B",
+        "text": "Message 13",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "13"
+      },
+      {
+        "type": "message",
+        "id": "message-14",
+        "from": "B",
+        "to": "C",
+        "text": "Message 14",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "14"
+      },
+      {
+        "type": "message",
+        "id": "message-15",
+        "from": "C",
+        "to": "D",
+        "text": "Message 15",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "15"
+      },
+      {
+        "type": "message",
+        "id": "message-16",
+        "from": "D",
+        "to": "E",
+        "text": "Message 16",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "16"
+      },
+      {
+        "type": "message",
+        "id": "message-17",
+        "from": "E",
+        "to": "F",
+        "text": "Message 17",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "17"
+      },
+      {
+        "type": "message",
+        "id": "message-18",
+        "from": "F",
+        "to": "A",
+        "text": "Message 18",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "18"
+      },
+      {
+        "type": "message",
+        "id": "message-19",
+        "from": "A",
+        "to": "B",
+        "text": "Message 19",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "19"
+      },
+      {
+        "type": "message",
+        "id": "message-20",
+        "from": "B",
+        "to": "C",
+        "text": "Message 20",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "20"
+      },
+      {
+        "type": "message",
+        "id": "message-21",
+        "from": "C",
+        "to": "D",
+        "text": "Message 21",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "21"
+      },
+      {
+        "type": "message",
+        "id": "message-22",
+        "from": "D",
+        "to": "E",
+        "text": "Message 22",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "22"
+      },
+      {
+        "type": "message",
+        "id": "message-23",
+        "from": "E",
+        "to": "F",
+        "text": "Message 23",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "23"
+      },
+      {
+        "type": "message",
+        "id": "message-24",
+        "from": "F",
+        "to": "A",
+        "text": "Message 24",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "24"
+      }
+    ],
+    "warnings": []
+  }
+}

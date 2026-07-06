@@ -1,0 +1,27 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Escaped label",
+    "showData": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "API: success",
+        "value": 80,
+        "percent": 80
+      },
+      {
+        "id": "section-2",
+        "label": "API failure",
+        "value": 20,
+        "percent": 20
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

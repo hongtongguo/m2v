@@ -1,0 +1,152 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "USER",
+      "text": "USER",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 206.75,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "MESSAGE",
+      "text": "MESSAGE",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 404.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "USER",
+      "to": "MESSAGE",
+      "text": "one sends zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 300.5,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 498.25,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 300.5,
+              "y": 77
+            },
+            {
+              "x": 672,
+              "y": 77
+            },
+            {
+              "x": 672,
+              "y": 181
+            },
+            {
+              "x": 498.25,
+              "y": 181
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 478,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-2",
+      "from": "USER",
+      "to": "MESSAGE",
+      "text": "one receives zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 269.25,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 467,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 269.25,
+              "y": 87
+            },
+            {
+              "x": 467,
+              "y": 87
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 249,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-3",
+      "from": "USER",
+      "to": "MESSAGE",
+      "text": "one moderates zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 238,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 435.75,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 238,
+              "y": 181
+            },
+            {
+              "x": 435.75,
+              "y": 181
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 147
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 685,
+    "height": 318
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

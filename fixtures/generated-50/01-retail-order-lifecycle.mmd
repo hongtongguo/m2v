@@ -1,0 +1,50 @@
+%% 01 Retail Order Lifecycle
+flowchart TD
+subgraph web[Retail Order Lifecycle Intake]
+  S(Start Retail Order Lifecycle)
+  A[/Capture web input/]
+  B[Normalize web details]
+  C{Enough context?}
+end
+subgraph fraud[Retail Order Lifecycle Decision]
+  D[(Lookup fraud records)]
+  E[[Run fraud policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph warehouse[Retail Order Lifecycle Execution]
+  H[Prepare warehouse work]
+  I[Execute warehouse task]
+  J[/Publish warehouse evidence/]
+  K{Exception found?}
+end
+subgraph carrier[Retail Order Lifecycle Closure]
+  L[(Store carrier state)]
+  M[[Notify carrier owners]]
+  N[Audit carrier outcome]
+  Z(Close Retail Order Lifecycle)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style F fill:#e8faef,stroke:#2a6f3f,stroke-width:3,color:#111111
+style G fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style Z fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111

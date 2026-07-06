@@ -1,0 +1,125 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "north",
+      "text": "server\nNorth",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 220,
+      "y": 87,
+      "width": 128,
+      "height": 55
+    },
+    {
+      "id": "south",
+      "text": "server\nSouth",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 87,
+      "width": 128,
+      "height": 55
+    },
+    {
+      "id": "east",
+      "text": "server\nEast",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "west",
+      "text": "server\nWest",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "north",
+      "to": "south",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 220,
+            "y": 123.66666666666667
+          },
+          "endPoint": {
+            "x": 140,
+            "y": 123.66666666666667
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-2",
+      "from": "east",
+      "to": "west",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-3",
+      "from": "south",
+      "to": "north",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 140,
+            "y": 105.33333333333334
+          },
+          "endPoint": {
+            "x": 220,
+            "y": 105.33333333333334
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 360,
+    "height": 154
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

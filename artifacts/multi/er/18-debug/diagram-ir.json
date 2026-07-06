@@ -1,0 +1,53 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "CHILD",
+        "text": "CHILD",
+        "attributes": [
+          {
+            "type": "string",
+            "name": "id",
+            "keys": [
+              "PK"
+            ]
+          },
+          {
+            "type": "string",
+            "name": "parent_id",
+            "keys": [
+              "FK"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "PARENT",
+        "text": "PARENT",
+        "attributes": [
+          {
+            "type": "string",
+            "name": "id",
+            "keys": [
+              "PK"
+            ]
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "CHILD",
+        "to": "PARENT",
+        "text": "declared_before_blocks",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

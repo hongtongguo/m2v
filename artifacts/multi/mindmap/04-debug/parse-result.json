@@ -1,0 +1,28 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Circle root",
+      "shape": "circle",
+      "level": 0,
+      "children": [
+        {
+          "id": "A",
+          "text": "Circle",
+          "shape": "circle",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "B",
+          "text": "Cloud",
+          "shape": "cloud",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

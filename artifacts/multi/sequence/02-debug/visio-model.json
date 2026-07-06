@@ -1,0 +1,158 @@
+{
+  "page": {
+    "width": 7.9375,
+    "height": 6.625
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "User",
+      "prototype": "circle",
+      "text": "Human User",
+      "pinX": 2.6145833333333335,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "User-bottom",
+      "prototype": "circle",
+      "text": "Human User",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "API",
+      "prototype": "process",
+      "text": "API",
+      "pinX": 5.322916666666667,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "API-bottom",
+      "prototype": "process",
+      "text": "API",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "lifeline-User",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 4.6875
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "lifeline-API",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 4.6875
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "message-1",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "open",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 4.0625
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 4.0625
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "message-2",
+      "fromShapeId": 12,
+      "toShapeId": 10,
+      "arrow": "open",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 17,
+      "edgeId": "message-1",
+      "text": "Open arrow",
+      "pinX": 3.96875,
+      "pinY": 4.2675,
+      "width": 0.8999999999999999,
+      "height": 0.25
+    },
+    {
+      "id": 19,
+      "edgeId": "message-2",
+      "text": "Dotted open response",
+      "pinX": 3.96875,
+      "pinY": 3.6216666666666666,
+      "width": 1.7999999999999998,
+      "height": 0.25
+    }
+  ]
+}

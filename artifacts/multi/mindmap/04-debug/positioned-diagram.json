@@ -1,0 +1,103 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Circle root",
+      "shape": "circle",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 21.166666666666664,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "A",
+      "text": "Circle",
+      "shape": "circle",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "B",
+      "text": "Cloud",
+      "shape": "cloud",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-A",
+      "from": "root",
+      "to": "A",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-B",
+      "from": "root",
+      "to": "B",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 147,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 354,
+    "height": 184
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

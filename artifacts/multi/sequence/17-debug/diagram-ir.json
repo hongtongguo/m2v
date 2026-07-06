@@ -1,0 +1,57 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "Worker",
+        "text": "Worker",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "activation",
+        "id": "activation-1",
+        "participant": "Worker",
+        "active": true
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "Worker",
+        "to": "Worker",
+        "text": "Phase one",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "activation",
+        "id": "activation-3",
+        "participant": "Worker",
+        "active": true
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "Worker",
+        "to": "Worker",
+        "text": "Phase two",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "activation",
+        "id": "activation-5",
+        "participant": "Worker",
+        "active": false
+      },
+      {
+        "type": "activation",
+        "id": "activation-6",
+        "participant": "Worker",
+        "active": false
+      }
+    ],
+    "warnings": []
+  }
+}

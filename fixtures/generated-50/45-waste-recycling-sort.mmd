@@ -1,0 +1,50 @@
+%% 45 Waste Recycling Sort
+flowchart LR
+subgraph scan[Waste Recycling Sort Intake]
+  S(Start Waste Recycling Sort)
+  A[/Capture scan input/]
+  B[Normalize scan details]
+  C{Enough context?}
+end
+subgraph classify[Waste Recycling Sort Decision]
+  D[(Lookup classify records)]
+  E[[Run classify policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph route[Waste Recycling Sort Execution]
+  H[Prepare route work]
+  I[Execute route task]
+  J[/Publish route evidence/]
+  K{Exception found?}
+end
+subgraph bale[Waste Recycling Sort Closure]
+  L[(Store bale state)]
+  M[[Notify bale owners]]
+  N[Audit bale outcome]
+  Z(Close Waste Recycling Sort)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style F fill:#f7f2e8,stroke:#7a5a20,stroke-width:3,color:#111111
+style G fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style Z fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111

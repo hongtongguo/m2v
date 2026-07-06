@@ -1,0 +1,231 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "用户",
+      "text": "中文用户",
+      "shape": "circle",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "用户-bottom",
+      "text": "中文用户",
+      "shape": "circle",
+      "x": 80,
+      "y": 468,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "服务",
+      "text": "订单服务",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "服务-bottom",
+      "text": "订单服务",
+      "shape": "process",
+      "x": 340,
+      "y": 468,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "存储",
+      "text": "数据存储",
+      "shape": "process",
+      "x": 600,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "存储-bottom",
+      "text": "数据存储",
+      "shape": "process",
+      "x": 600,
+      "y": 468,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-用户",
+      "from": "用户",
+      "to": "用户-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 468
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-服务",
+      "from": "服务",
+      "to": "服务-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 468
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-存储",
+      "from": "存储",
+      "to": "存储-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 675,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 675,
+            "y": 468
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "用户",
+      "to": "服务",
+      "text": "创建订单",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "服务",
+      "to": "存储",
+      "text": "持久化",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 675,
+            "y": 212
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-3",
+      "from": "存储",
+      "to": "服务",
+      "text": "已保存",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 675,
+            "y": 274
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 274
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-4",
+      "from": "服务",
+      "to": "用户",
+      "text": "创建成功",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 336
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 336
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 830,
+    "height": 568
+  },
+  "warnings": []
+}

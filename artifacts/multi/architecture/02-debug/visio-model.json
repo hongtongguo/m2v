@@ -1,0 +1,142 @@
+{
+  "page": {
+    "width": 10.40625,
+    "height": 3.21875
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "cloud",
+      "prototype": "predefinedProcess",
+      "text": "Group\ncloud\nCloud",
+      "pinX": 2,
+      "pinY": 1.7118055555555556,
+      "width": 1.75,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "api",
+      "prototype": "process",
+      "text": "server\nAPI",
+      "pinX": 6.494791666666667,
+      "pinY": 1.8072916666666667,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "db",
+      "prototype": "process",
+      "text": "database\nDB",
+      "pinX": 8.630208333333334,
+      "pinY": 1.7118055555555556,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 13,
+      "edgeId": "contains-cloud-api",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.875,
+          "y": 1.8072916666666667
+        },
+        {
+          "x": 5.84375,
+          "y": 1.8072916666666667
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "contains-cloud-db",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.875,
+          "y": 1.6163194444444444
+        },
+        {
+          "x": 2.9791666666666665,
+          "y": 1.6163194444444444
+        },
+        {
+          "x": 2.9791666666666665,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 7.25,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 7.25,
+          "y": 1.6163194444444444
+        },
+        {
+          "x": 7.979166666666667,
+          "y": 1.6163194444444444
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "edgeId": "edge-1",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 7.145833333333333,
+          "y": 1.8072916666666667
+        },
+        {
+          "x": 7.979166666666667,
+          "y": 1.8072916666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 14,
+      "edgeId": "contains-cloud-api",
+      "text": "contains",
+      "pinX": 4.083333333333333,
+      "pinY": 1.9635416666666667,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 16,
+      "edgeId": "contains-cloud-db",
+      "text": "contains",
+      "pinX": 4.083333333333333,
+      "pinY": 1.2604166666666667,
+      "width": 0.75,
+      "height": 0.25
+    }
+  ]
+}

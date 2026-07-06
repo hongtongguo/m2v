@@ -1,0 +1,506 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "P01",
+      "text": "Participant 01",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P01-bottom",
+      "text": "Participant 01",
+      "shape": "process",
+      "x": 80,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P02",
+      "text": "Participant 02",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P02-bottom",
+      "text": "Participant 02",
+      "shape": "process",
+      "x": 340,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P03",
+      "text": "Participant 03",
+      "shape": "process",
+      "x": 600,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P03-bottom",
+      "text": "Participant 03",
+      "shape": "process",
+      "x": 600,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P04",
+      "text": "Participant 04",
+      "shape": "process",
+      "x": 860,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P04-bottom",
+      "text": "Participant 04",
+      "shape": "process",
+      "x": 860,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P05",
+      "text": "Participant 05",
+      "shape": "process",
+      "x": 1120,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P05-bottom",
+      "text": "Participant 05",
+      "shape": "process",
+      "x": 1120,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P06",
+      "text": "Participant 06",
+      "shape": "process",
+      "x": 1380,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P06-bottom",
+      "text": "Participant 06",
+      "shape": "process",
+      "x": 1380,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P07",
+      "text": "Participant 07",
+      "shape": "process",
+      "x": 1640,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P07-bottom",
+      "text": "Participant 07",
+      "shape": "process",
+      "x": 1640,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P08",
+      "text": "Participant 08",
+      "shape": "process",
+      "x": 1900,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P08-bottom",
+      "text": "Participant 08",
+      "shape": "process",
+      "x": 1900,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P09",
+      "text": "Participant 09",
+      "shape": "process",
+      "x": 2160,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P09-bottom",
+      "text": "Participant 09",
+      "shape": "process",
+      "x": 2160,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P10",
+      "text": "Participant 10",
+      "shape": "process",
+      "x": 2420,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "P10-bottom",
+      "text": "Participant 10",
+      "shape": "process",
+      "x": 2420,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-P01",
+      "from": "P01",
+      "to": "P01-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P02",
+      "from": "P02",
+      "to": "P02-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P03",
+      "from": "P03",
+      "to": "P03-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 675,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 675,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P04",
+      "from": "P04",
+      "to": "P04-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 935,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 935,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P05",
+      "from": "P05",
+      "to": "P05-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1195,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 1195,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P06",
+      "from": "P06",
+      "to": "P06-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1455,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 1455,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P07",
+      "from": "P07",
+      "to": "P07-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1715,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 1715,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P08",
+      "from": "P08",
+      "to": "P08-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1975,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 1975,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P09",
+      "from": "P09",
+      "to": "P09-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 2235,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 2235,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-P10",
+      "from": "P10",
+      "to": "P10-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 2495,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 2495,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "P01",
+      "to": "P10",
+      "text": "Wide participant span",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 2495,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "P10",
+      "to": "P01",
+      "text": "Return across diagram",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 2495,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 212
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 2650,
+    "height": 444
+  },
+  "warnings": []
+}

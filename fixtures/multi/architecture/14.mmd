@@ -1,0 +1,6 @@
+architecture-beta
+group l1(cloud)[Level 1]
+group l2(server)[Level 2] in l1
+group l3(database)[Level 3] in l2
+group l4(disk)[Level 4] in l3
+service leaf(server)[Leaf] in l4

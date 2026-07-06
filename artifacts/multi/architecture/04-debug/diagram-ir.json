@@ -1,0 +1,49 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "source",
+        "text": "Source",
+        "icon": "server"
+      },
+      {
+        "id": "left",
+        "text": "Left",
+        "icon": "server"
+      },
+      {
+        "id": "right",
+        "text": "Right",
+        "icon": "server"
+      }
+    ],
+    "junctions": [
+      {
+        "id": "split"
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "source",
+        "to": "split",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "split",
+        "to": "left",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-3",
+        "from": "split",
+        "to": "right",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

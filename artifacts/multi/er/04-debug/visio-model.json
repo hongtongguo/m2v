@@ -1,0 +1,67 @@
+{
+  "page": {
+    "width": 6.255208333333333,
+    "height": 5.3125
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "AUTHOR",
+      "prototype": "predefinedProcess",
+      "text": "AUTHOR",
+      "pinX": 4.479166666666667,
+      "pinY": 3.9010416666666665,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "BOOK",
+      "prototype": "predefinedProcess",
+      "text": "BOOK",
+      "pinX": 4.479166666666667,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 12,
+      "edgeId": "relationship-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.479166666666667,
+          "y": 3.6145833333333335
+        },
+        {
+          "x": 4.479166666666667,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 13,
+      "edgeId": "relationship-1",
+      "text": "zeroOrMore contributes_to zeroOrMore",
+      "pinX": 2.7449999999999997,
+      "pinY": 2.65625,
+      "width": 3.2399999999999998,
+      "height": 0.25
+    }
+  ]
+}

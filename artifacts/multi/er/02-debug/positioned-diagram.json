@@ -1,0 +1,66 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "PERSON",
+      "text": "PERSON",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "PASSPORT",
+      "text": "PASSPORT",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 422,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "PERSON",
+      "to": "PASSPORT",
+      "text": "one has one",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 217,
+        "y": 42.5
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 559,
+    "height": 79.5
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

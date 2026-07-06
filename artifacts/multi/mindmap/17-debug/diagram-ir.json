@@ -1,0 +1,35 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "R&D <Core>",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "Encode & preserve",
+          "text": "Encode & preserve",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Quotes \"and\" apostrophes",
+          "text": "Quotes \"and\" apostrophes",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Greater > less <",
+          "text": "Greater > less <",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

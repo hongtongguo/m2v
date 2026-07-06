@@ -1,0 +1,97 @@
+{
+  "page": {
+    "width": 7.71875,
+    "height": 4.322916666666667
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "root",
+      "prototype": "startEnd",
+      "text": "Long labels",
+      "pinX": 1.7760416666666667,
+      "pinY": 2.6128472222222223,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "A deliberately long child label used to exercise text measurement and wrapping",
+      "prototype": "process",
+      "text": "A deliberately long child label used to exercise text measurement and wrapping",
+      "pinX": 4.927083333333333,
+      "pinY": 2.7083333333333335,
+      "width": 3.3333333333333335,
+      "height": 0.9791666666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "Short",
+      "prototype": "process",
+      "text": "Short",
+      "pinX": 3.9114583333333335,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 13,
+      "edgeId": "mind-root-A deliberately long child label used to exercise text measurement and wrapping",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 2.7083333333333335
+        },
+        {
+          "x": 3.2604166666666665,
+          "y": 2.7083333333333335
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "edgeId": "mind-root-Short",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 2.517361111111111
+        },
+        {
+          "x": 2.53125,
+          "y": 2.517361111111111
+        },
+        {
+          "x": 2.53125,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 3.2604166666666665,
+          "y": 1.4114583333333333
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

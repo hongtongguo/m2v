@@ -1,0 +1,38 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "A",
+        "to": "B",
+        "text": "Before blank line",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "B",
+        "to": "A",
+        "text": "After comment",
+        "line": "dotted",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

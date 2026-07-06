@@ -1,0 +1,103 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Long labels",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 40.666666666666664,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "A deliberately long child label used to exercise text measurement and wrapping",
+      "text": "A deliberately long child label used to exercise text measurement and wrapping",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 320,
+      "height": 94
+    },
+    {
+      "id": "Short",
+      "text": "Short",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 156,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-A deliberately long child label used to exercise text measurement and wrapping",
+      "from": "root",
+      "to": "A deliberately long child label used to exercise text measurement and wrapping",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 59
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 59
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Short",
+      "from": "root",
+      "to": "Short",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 77.33333333333334
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 183.5
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 77.33333333333334
+            },
+            {
+              "x": 147,
+              "y": 183.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 549,
+    "height": 223
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

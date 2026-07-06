@@ -1,0 +1,317 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "s01",
+      "text": "server\nS01",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s02",
+      "text": "server\nS02",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s03",
+      "text": "server\nS03",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 422,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s04",
+      "text": "server\nS04",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 627,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s05",
+      "text": "server\nS05",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 832,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s06",
+      "text": "server\nS06",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 1037,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s07",
+      "text": "server\nS07",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 1242,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s08",
+      "text": "server\nS08",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 1447,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s09",
+      "text": "server\nS09",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 1652,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "s10",
+      "text": "server\nS10",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 1857,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "s01",
+      "to": "s02",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-2",
+      "from": "s02",
+      "to": "s03",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-3",
+      "from": "s03",
+      "to": "s04",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 547,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 627,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-4",
+      "from": "s04",
+      "to": "s05",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 752,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 832,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-5",
+      "from": "s05",
+      "to": "s06",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 957,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1037,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-6",
+      "from": "s06",
+      "to": "s07",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1162,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1242,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-7",
+      "from": "s07",
+      "to": "s08",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1367,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1447,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-8",
+      "from": "s08",
+      "to": "s09",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1572,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1652,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-9",
+      "from": "s09",
+      "to": "s10",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1777,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1857,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1994,
+    "height": 79
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

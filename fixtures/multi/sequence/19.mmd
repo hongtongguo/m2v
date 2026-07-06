@@ -1,0 +1,8 @@
+sequenceDiagram
+actor 用户 as 中文用户
+participant 服务 as 订单服务
+participant 存储 as 数据存储
+用户->>服务: 创建订单
+服务->>存储: 持久化
+存储-->>服务: 已保存
+服务-->>用户: 创建成功

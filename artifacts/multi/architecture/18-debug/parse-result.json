@@ -1,0 +1,44 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "alpha",
+        "text": "Alpha",
+        "icon": "server"
+      },
+      {
+        "id": "beta",
+        "text": "Beta",
+        "icon": "database"
+      },
+      {
+        "id": "gamma",
+        "text": "Gamma",
+        "icon": "disk"
+      },
+      {
+        "id": "delta",
+        "text": "Delta",
+        "icon": "queue"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "alpha",
+        "to": "beta",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "gamma",
+        "to": "delta",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

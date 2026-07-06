@@ -1,0 +1,30 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "USER",
+        "text": "USER",
+        "attributes": []
+      },
+      {
+        "id": "PROFILE",
+        "text": "PROFILE",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "USER",
+        "to": "PROFILE",
+        "text": "may_have",
+        "fromCardinality": "zeroOrOne",
+        "toCardinality": "zeroOrOne",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

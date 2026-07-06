@@ -1,0 +1,146 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "User",
+      "text": "Human User",
+      "shape": "circle",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "User-bottom",
+      "text": "Human User",
+      "shape": "circle",
+      "x": 80,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "API",
+      "text": "API",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "API-bottom",
+      "text": "API",
+      "shape": "process",
+      "x": 340,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-User",
+      "from": "User",
+      "to": "User-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-API",
+      "from": "API",
+      "to": "API-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "User",
+      "to": "API",
+      "text": "Open arrow",
+      "arrow": "open",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "API",
+      "to": "User",
+      "text": "Dotted open response",
+      "arrow": "open",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 212
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 444
+  },
+  "warnings": []
+}

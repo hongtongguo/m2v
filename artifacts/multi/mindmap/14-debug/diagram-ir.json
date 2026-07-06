@@ -1,0 +1,49 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "国际化",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "中文：订单处理",
+          "text": "中文：订单处理",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "日本語：注文処理",
+          "text": "日本語：注文処理",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "한국어: 주문 처리",
+          "text": "한국어: 주문 처리",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Español: tramitación",
+          "text": "Español: tramitación",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Русский: обработка",
+          "text": "Русский: обработка",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

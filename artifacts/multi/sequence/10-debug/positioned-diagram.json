@@ -1,0 +1,192 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "A",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "A-bottom",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 530,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B-bottom",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 530,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "fragment-1",
+      "text": "critical: Transaction",
+      "shape": "process",
+      "x": 50,
+      "y": 130,
+      "width": 470,
+      "height": 42,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    },
+    {
+      "id": "fragment-3",
+      "text": "option: Rollback",
+      "shape": "process",
+      "x": 50,
+      "y": 254,
+      "width": 470,
+      "height": 42,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-A",
+      "from": "A",
+      "to": "A-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 530
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-B",
+      "from": "B",
+      "to": "B-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 530
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "A",
+      "to": "B",
+      "text": "Prepare",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 212
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-4",
+      "from": "B",
+      "to": "A",
+      "text": "Abort",
+      "arrow": "cross",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 336
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 336
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-6",
+      "from": "A",
+      "to": "B",
+      "text": "Fire and forget",
+      "arrow": "open",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 398
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 398
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 630
+  },
+  "warnings": []
+}

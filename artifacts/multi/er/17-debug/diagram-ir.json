@@ -1,0 +1,49 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "商品",
+        "text": "商品",
+        "attributes": [
+          {
+            "type": "string",
+            "name": "商品编号",
+            "keys": [
+              "PK"
+            ],
+            "comment": "全局唯一"
+          },
+          {
+            "type": "string",
+            "name": "商品名称",
+            "keys": []
+          },
+          {
+            "type": "decimal",
+            "name": "单价",
+            "keys": []
+          }
+        ]
+      },
+      {
+        "id": "分类",
+        "text": "分类",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "分类",
+        "to": "商品",
+        "text": "包含",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

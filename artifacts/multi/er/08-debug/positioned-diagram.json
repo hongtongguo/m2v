@@ -1,0 +1,66 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "p",
+      "text": "Person\nstring  full_name",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 86,
+      "y": 12,
+      "width": 224,
+      "height": 55
+    },
+    {
+      "id": "PET",
+      "text": "PET",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 135.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "p",
+      "to": "PET",
+      "text": "one owns zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 198,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 198,
+            "y": 251
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 147
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 322,
+    "height": 318
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

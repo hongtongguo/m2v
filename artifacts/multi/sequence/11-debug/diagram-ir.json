@@ -1,0 +1,78 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "P01",
+        "text": "Participant 01",
+        "kind": "participant"
+      },
+      {
+        "id": "P02",
+        "text": "Participant 02",
+        "kind": "participant"
+      },
+      {
+        "id": "P03",
+        "text": "Participant 03",
+        "kind": "participant"
+      },
+      {
+        "id": "P04",
+        "text": "Participant 04",
+        "kind": "participant"
+      },
+      {
+        "id": "P05",
+        "text": "Participant 05",
+        "kind": "participant"
+      },
+      {
+        "id": "P06",
+        "text": "Participant 06",
+        "kind": "participant"
+      },
+      {
+        "id": "P07",
+        "text": "Participant 07",
+        "kind": "participant"
+      },
+      {
+        "id": "P08",
+        "text": "Participant 08",
+        "kind": "participant"
+      },
+      {
+        "id": "P09",
+        "text": "Participant 09",
+        "kind": "participant"
+      },
+      {
+        "id": "P10",
+        "text": "Participant 10",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "P01",
+        "to": "P10",
+        "text": "Wide participant span",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "P10",
+        "to": "P01",
+        "text": "Return across diagram",
+        "line": "dotted",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

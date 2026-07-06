@@ -1,0 +1,36 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "p",
+        "text": "Person",
+        "attributes": [
+          {
+            "type": "string",
+            "name": "full_name",
+            "keys": []
+          }
+        ]
+      },
+      {
+        "id": "PET",
+        "text": "PET",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "p",
+        "to": "PET",
+        "text": "owns",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

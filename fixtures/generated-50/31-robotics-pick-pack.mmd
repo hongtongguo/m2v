@@ -1,0 +1,50 @@
+%% 31 Robotics Pick Pack
+graph TD
+subgraph vision[Robotics Pick Pack Intake]
+  S(Start Robotics Pick Pack)
+  A[/Capture vision input/]
+  B[Normalize vision details]
+  C{Enough context?}
+end
+subgraph path[Robotics Pick Pack Decision]
+  D[(Lookup path records)]
+  E[[Run path policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph grip[Robotics Pick Pack Execution]
+  H[Prepare grip work]
+  I[Execute grip task]
+  J[/Publish grip evidence/]
+  K{Exception found?}
+end
+subgraph drop[Robotics Pick Pack Closure]
+  L[(Store drop state)]
+  M[[Notify drop owners]]
+  N[Audit drop outcome]
+  Z(Close Robotics Pick Pack)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111
+style F fill:#e8f3ff,stroke:#1f5a94,stroke-width:3,color:#111111
+style G fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111
+style Z fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111

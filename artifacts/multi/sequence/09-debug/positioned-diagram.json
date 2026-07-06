@@ -1,0 +1,250 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "A",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "A-bottom",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 592,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B-bottom",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 592,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "C",
+      "text": "C",
+      "shape": "process",
+      "x": 600,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "C-bottom",
+      "text": "C",
+      "shape": "process",
+      "x": 600,
+      "y": 592,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "fragment-1",
+      "text": "par: Worker one",
+      "shape": "process",
+      "x": 50,
+      "y": 130,
+      "width": 730,
+      "height": 42,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    },
+    {
+      "id": "fragment-3",
+      "text": "and: Worker two",
+      "shape": "process",
+      "x": 50,
+      "y": 254,
+      "width": 730,
+      "height": 42,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    },
+    {
+      "id": "fragment-6",
+      "text": "rect: Maintenance window",
+      "shape": "process",
+      "x": 50,
+      "y": 378,
+      "width": 730,
+      "height": 42,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-A",
+      "from": "A",
+      "to": "A-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 592
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-B",
+      "from": "B",
+      "to": "B-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 592
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-C",
+      "from": "C",
+      "to": "C-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 675,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 675,
+            "y": 592
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "A",
+      "to": "B",
+      "text": "Task",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 212
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-4",
+      "from": "A",
+      "to": "C",
+      "text": "Task",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 336
+          },
+          "endPoint": {
+            "x": 675,
+            "y": 336
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-7",
+      "from": "C",
+      "to": "A",
+      "text": "Async notice",
+      "arrow": "open",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 675,
+            "y": 460
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 460
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 830,
+    "height": 692
+  },
+  "warnings": []
+}

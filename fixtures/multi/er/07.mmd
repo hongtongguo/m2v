@@ -1,0 +1,7 @@
+erDiagram
+  ORDER_ITEM {
+    int order_id PK, FK "parent order"
+    int product_id PK, FK "catalog product"
+    decimal quantity "must be positive"
+  }
+  ORDER ||--|{ ORDER_ITEM : contains

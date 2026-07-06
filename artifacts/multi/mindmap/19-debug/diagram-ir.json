@@ -1,0 +1,101 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Balanced tree",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "A",
+          "text": "A",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "A1",
+              "text": "A1",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "A2",
+              "text": "A2",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "A3",
+              "text": "A3",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "B",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "B1",
+              "text": "B1",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "B2",
+              "text": "B2",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "B3",
+              "text": "B3",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "C",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "C1",
+              "text": "C1",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "C2",
+              "text": "C2",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "C3",
+              "text": "C3",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

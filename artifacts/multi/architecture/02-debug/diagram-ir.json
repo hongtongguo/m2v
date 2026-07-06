@@ -1,0 +1,36 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [
+      {
+        "id": "cloud",
+        "text": "Cloud",
+        "icon": "cloud"
+      }
+    ],
+    "services": [
+      {
+        "id": "api",
+        "text": "API",
+        "icon": "server",
+        "parentId": "cloud"
+      },
+      {
+        "id": "db",
+        "text": "DB",
+        "icon": "database",
+        "parentId": "cloud"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "api",
+        "to": "db",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

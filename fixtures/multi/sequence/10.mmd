@@ -1,0 +1,7 @@
+sequenceDiagram
+critical Transaction
+A->>B: Prepare
+option Rollback
+B--xA: Abort
+end
+A-)B: Fire and forget

@@ -1,0 +1,21 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Single slice",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Everything",
+        "value": 1,
+        "percent": 100
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

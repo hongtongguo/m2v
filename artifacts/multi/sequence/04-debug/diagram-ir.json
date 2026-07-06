@@ -1,0 +1,71 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "A",
+        "to": "B",
+        "text": "Start",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "activation",
+        "id": "activation-2",
+        "participant": "B",
+        "active": true
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "B",
+        "to": "A",
+        "text": "Finish",
+        "line": "dotted",
+        "arrow": "end"
+      },
+      {
+        "type": "activation",
+        "id": "activation-4",
+        "participant": "B",
+        "active": false
+      },
+      {
+        "type": "activation",
+        "id": "activation-5",
+        "participant": "A",
+        "active": true
+      },
+      {
+        "type": "message",
+        "id": "message-6",
+        "from": "A",
+        "to": "A",
+        "text": "Self work",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "activation",
+        "id": "activation-7",
+        "participant": "A",
+        "active": false
+      }
+    ],
+    "warnings": []
+  }
+}

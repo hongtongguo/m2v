@@ -1,0 +1,5 @@
+architecture-beta
+service producer(server)[Producer]
+service broker(queue)[Broker]
+producer:R --> L:broker
+broker:L <-- R:producer

@@ -1,0 +1,6 @@
+sequenceDiagram
+participant Browser
+participant ExtremelyLongBackendServiceName
+Browser->>ExtremelyLongBackendServiceName: This is a deliberately very long message label that exercises page expansion without clipping either endpoint or label
+Note over Browser,ExtremelyLongBackendServiceName: A deliberately long shared note containing enough text to exercise wide note geometry and page bounds
+ExtremelyLongBackendServiceName-->>Browser: Compact response

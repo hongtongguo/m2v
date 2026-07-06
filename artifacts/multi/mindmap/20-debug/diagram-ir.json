@@ -1,0 +1,35 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Long multilingual text",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+          "text": "This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+          "text": "这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Final short node",
+          "text": "Final short node",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

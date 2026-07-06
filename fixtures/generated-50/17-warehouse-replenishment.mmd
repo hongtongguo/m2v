@@ -1,0 +1,50 @@
+%% 17 Warehouse Replenishment
+flowchart TB
+subgraph demand[Warehouse Replenishment Intake]
+  S(Start Warehouse Replenishment)
+  A[/Capture demand input/]
+  B[Normalize demand details]
+  C{Enough context?}
+end
+subgraph stock[Warehouse Replenishment Decision]
+  D[(Lookup stock records)]
+  E[[Run stock policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph purchase[Warehouse Replenishment Execution]
+  H[Prepare purchase work]
+  I[Execute purchase task]
+  J[/Publish purchase evidence/]
+  K{Exception found?}
+end
+subgraph receive[Warehouse Replenishment Closure]
+  L[(Store receive state)]
+  M[[Notify receive owners]]
+  N[Audit receive outcome]
+  Z(Close Warehouse Replenishment)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style F fill:#e8faef,stroke:#2a6f3f,stroke-width:3,color:#111111
+style G fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style Z fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111

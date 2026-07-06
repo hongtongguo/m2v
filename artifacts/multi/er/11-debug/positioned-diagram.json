@@ -1,0 +1,28 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "SETTINGS",
+      "text": "SETTINGS\nstring  key  PK\nstring  value\ndatetime  updated_at",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 320,
+      "height": 72
+    }
+  ],
+  "edges": [],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 344,
+    "height": 96
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

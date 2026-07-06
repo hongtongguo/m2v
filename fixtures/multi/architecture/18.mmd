@@ -1,0 +1,7 @@
+architecture-beta
+service alpha(server)[Alpha]
+service beta(database)[Beta]
+service gamma(disk)[Gamma]
+service delta(queue)[Delta]
+alpha:R --> L:beta
+gamma:R --> L:delta

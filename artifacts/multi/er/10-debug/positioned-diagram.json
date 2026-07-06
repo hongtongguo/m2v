@@ -1,0 +1,103 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "顾客",
+      "text": "顾客",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 131.5,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "订单",
+      "text": "订单",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 131.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "商店",
+      "text": "商店",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 131.5,
+      "y": 490,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "顾客",
+      "to": "订单",
+      "text": "one 创建 zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 194,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 194,
+            "y": 251
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-2",
+      "from": "订单",
+      "to": "商店",
+      "text": "zeroOrMore 属于 one",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 194,
+            "y": 306
+          },
+          "endPoint": {
+            "x": 194,
+            "y": 490
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 386
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 268.5,
+    "height": 557
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

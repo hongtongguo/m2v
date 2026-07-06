@@ -1,0 +1,106 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "alpha",
+      "text": "server\nAlpha",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 87,
+      "width": 128,
+      "height": 55
+    },
+    {
+      "id": "beta",
+      "text": "database\nBeta",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 220,
+      "y": 87,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "gamma",
+      "text": "disk\nGamma",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "delta",
+      "text": "queue\nDelta",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "alpha",
+      "to": "beta",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 140,
+            "y": 114.5
+          },
+          "endPoint": {
+            "x": 220,
+            "y": 114.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-2",
+      "from": "gamma",
+      "to": "delta",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 368,
+    "height": 154
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

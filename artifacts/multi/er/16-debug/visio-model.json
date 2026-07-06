@@ -1,0 +1,143 @@
+{
+  "page": {
+    "width": 5.338541666666667,
+    "height": 7.802083333333333
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "NODE",
+      "prototype": "predefinedProcess",
+      "text": "NODE",
+      "pinX": 3.5625,
+      "pinY": 6.390625,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "TREE",
+      "prototype": "predefinedProcess",
+      "text": "TREE",
+      "pinX": 3.5625,
+      "pinY": 3.9010416666666665,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "SNAPSHOT",
+      "prototype": "predefinedProcess",
+      "text": "SNAPSHOT",
+      "pinX": 3.5625,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 13,
+      "edgeId": "relationship-1",
+      "fromShapeId": 10,
+      "toShapeId": 10,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.9114583333333335,
+          "y": 6.390625
+        },
+        {
+          "x": 1.6614583333333333,
+          "y": 6.390625
+        },
+        {
+          "x": 1.6614583333333333,
+          "y": 6.390625
+        },
+        {
+          "x": 2.9114583333333335,
+          "y": 6.390625
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "relationship-2",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.5625,
+          "y": 6.104166666666667
+        },
+        {
+          "x": 3.5625,
+          "y": 4.1875
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "edgeId": "relationship-3",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.5625,
+          "y": 3.6145833333333335
+        },
+        {
+          "x": 3.5625,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 14,
+      "edgeId": "relationship-1",
+      "text": "one children zeroOrMore",
+      "pinX": 1.6614583333333333,
+      "pinY": 6.595625,
+      "width": 2.07,
+      "height": 0.25
+    },
+    {
+      "id": 16,
+      "edgeId": "relationship-2",
+      "text": "zeroOrMore belongs_to one",
+      "pinX": 2.25,
+      "pinY": 5.145833333333333,
+      "width": 2.25,
+      "height": 0.25
+    },
+    {
+      "id": 18,
+      "edgeId": "relationship-3",
+      "text": "one captures zeroOrMore",
+      "pinX": 2.3266666666666667,
+      "pinY": 2.65625,
+      "width": 2.07,
+      "height": 0.25
+    }
+  ]
+}

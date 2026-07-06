@@ -1,0 +1,28 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "api",
+        "text": "Public API",
+        "icon": "server"
+      },
+      {
+        "id": "db",
+        "text": "Primary DB",
+        "icon": "database"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "api",
+        "to": "db",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+architecture-beta
+group frontend(cloud)[Frontend Group]
+group backend(cloud)[Backend Group]
+service web(internet)[Web] in frontend
+service api(server)[API] in backend
+frontend:R --> L:backend
+web:R --> L:api

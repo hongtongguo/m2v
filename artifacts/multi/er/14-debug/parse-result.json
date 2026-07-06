@@ -1,0 +1,58 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "A",
+        "text": "A",
+        "attributes": []
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "attributes": []
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "attributes": []
+      },
+      {
+        "id": "D",
+        "text": "D",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "A",
+        "to": "B",
+        "text": "optional_non_identifying",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": false
+      },
+      {
+        "id": "relationship-2",
+        "from": "B",
+        "to": "C",
+        "text": "many_non_identifying",
+        "fromCardinality": "zeroOrMore",
+        "toCardinality": "zeroOrMore",
+        "identifying": false
+      },
+      {
+        "id": "relationship-3",
+        "from": "C",
+        "to": "D",
+        "text": "required_non_identifying",
+        "fromCardinality": "oneOrMore",
+        "toCardinality": "one",
+        "identifying": false
+      }
+    ],
+    "warnings": []
+  }
+}

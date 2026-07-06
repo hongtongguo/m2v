@@ -1,0 +1,395 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "HUB",
+      "text": "HUB",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 200.11111111111111,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "A",
+      "text": "A",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 1429.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "B",
+      "text": "B",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 1642.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "C",
+      "text": "C",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 151.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "D",
+      "text": "D",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 577.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "E",
+      "text": "E",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 1003.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "F",
+      "text": "F",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 1216.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "G",
+      "text": "G",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 790.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "H",
+      "text": "H",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 364.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "HUB",
+      "to": "A",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 297.3333333333333,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 1492,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 297.3333333333333,
+              "y": 87
+            },
+            {
+              "x": 1492,
+              "y": 87
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 1290,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-2",
+      "from": "HUB",
+      "to": "B",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 311.22222222222223,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 1705,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 311.22222222222223,
+              "y": 77
+            },
+            {
+              "x": 1705,
+              "y": 77
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 1503,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-3",
+      "from": "HUB",
+      "to": "C",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 214,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 214,
+            "y": 251
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-4",
+      "from": "HUB",
+      "to": "D",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 241.77777777777777,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 640,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 241.77777777777777,
+              "y": 127
+            },
+            {
+              "x": 640,
+              "y": 127
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 438,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-5",
+      "from": "HUB",
+      "to": "E",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 269.55555555555554,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 1066,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 269.55555555555554,
+              "y": 107
+            },
+            {
+              "x": 1066,
+              "y": 107
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 864,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-6",
+      "from": "HUB",
+      "to": "F",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 283.44444444444446,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 1279,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 283.44444444444446,
+              "y": 97
+            },
+            {
+              "x": 1279,
+              "y": 97
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 1077,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-7",
+      "from": "HUB",
+      "to": "G",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 255.66666666666669,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 853,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 255.66666666666669,
+              "y": 117
+            },
+            {
+              "x": 853,
+              "y": 117
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 651,
+        "y": 147
+      }
+    },
+    {
+      "id": "relationship-8",
+      "from": "HUB",
+      "to": "H",
+      "text": "one routes zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 227.88888888888889,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 427,
+            "y": 251
+          },
+          "bendPoints": [
+            {
+              "x": 227.88888888888889,
+              "y": 137
+            },
+            {
+              "x": 427,
+              "y": 137
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 225,
+        "y": 147
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1779.5,
+    "height": 318
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

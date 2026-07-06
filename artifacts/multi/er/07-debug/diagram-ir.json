@@ -1,0 +1,55 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "ORDER_ITEM",
+        "text": "ORDER_ITEM",
+        "attributes": [
+          {
+            "type": "int",
+            "name": "order_id",
+            "keys": [
+              "PK",
+              "FK"
+            ],
+            "comment": "parent order"
+          },
+          {
+            "type": "int",
+            "name": "product_id",
+            "keys": [
+              "PK",
+              "FK"
+            ],
+            "comment": "catalog product"
+          },
+          {
+            "type": "decimal",
+            "name": "quantity",
+            "keys": [],
+            "comment": "must be positive"
+          }
+        ]
+      },
+      {
+        "id": "ORDER",
+        "text": "ORDER",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "ORDER",
+        "to": "ORDER_ITEM",
+        "text": "contains",
+        "fromCardinality": "one",
+        "toCardinality": "oneOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

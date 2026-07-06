@@ -1,0 +1,28 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Long labels",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "A deliberately long child label used to exercise text measurement and wrapping",
+          "text": "A deliberately long child label used to exercise text measurement and wrapping",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Short",
+          "text": "Short",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

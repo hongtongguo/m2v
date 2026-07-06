@@ -1,0 +1,145 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Long multilingual text",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 25.75,
+      "width": 208,
+      "height": 55
+    },
+    {
+      "id": "This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+      "text": "This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 300,
+      "y": 117,
+      "width": 320,
+      "height": 94
+    },
+    {
+      "id": "这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+      "text": "这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 300,
+      "y": 261,
+      "width": 320,
+      "height": 72
+    },
+    {
+      "id": "Final short node",
+      "text": "Final short node",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 300,
+      "y": 12,
+      "width": 160,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+      "from": "root",
+      "to": "This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 220,
+            "y": 53.25
+          },
+          "endPoint": {
+            "x": 300,
+            "y": 164
+          },
+          "bendPoints": [
+            {
+              "x": 240,
+              "y": 53.25
+            },
+            {
+              "x": 240,
+              "y": 164
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+      "from": "root",
+      "to": "这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 220,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 300,
+            "y": 297
+          },
+          "bendPoints": [
+            {
+              "x": 230,
+              "y": 67
+            },
+            {
+              "x": 230,
+              "y": 297
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Final short node",
+      "from": "root",
+      "to": "Final short node",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 220,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 300,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 632,
+    "height": 345
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

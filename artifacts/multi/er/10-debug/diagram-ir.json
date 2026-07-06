@@ -1,0 +1,44 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "顾客",
+        "text": "顾客",
+        "attributes": []
+      },
+      {
+        "id": "订单",
+        "text": "订单",
+        "attributes": []
+      },
+      {
+        "id": "商店",
+        "text": "商店",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "顾客",
+        "to": "订单",
+        "text": "创建",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-2",
+        "from": "订单",
+        "to": "商店",
+        "text": "属于",
+        "fromCardinality": "zeroOrMore",
+        "toCardinality": "one",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

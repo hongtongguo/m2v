@@ -1,0 +1,66 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "fragment",
+        "id": "fragment-1",
+        "kind": "loop",
+        "label": "Retry until ready",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "A",
+        "to": "B",
+        "text": "Attempt",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-3",
+        "kind": "opt",
+        "label": "Cached result",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "B",
+        "to": "A",
+        "text": "Fast result",
+        "line": "dotted",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-5",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-6",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

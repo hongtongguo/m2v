@@ -1,0 +1,66 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "PARENT",
+      "text": "PARENT",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 143.5,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "CHILD",
+      "text": "CHILD",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 143.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "PARENT",
+      "to": "CHILD",
+      "text": "one raises oneOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 206,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 206,
+            "y": 251
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 147
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 280.5,
+    "height": 318
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

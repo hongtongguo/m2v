@@ -1,0 +1,90 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "LR",
+    "entities": [
+      {
+        "id": "TENANT",
+        "text": "TENANT",
+        "attributes": []
+      },
+      {
+        "id": "USER",
+        "text": "USER",
+        "attributes": []
+      },
+      {
+        "id": "PROJECT",
+        "text": "PROJECT",
+        "attributes": []
+      },
+      {
+        "id": "TASK",
+        "text": "TASK",
+        "attributes": []
+      },
+      {
+        "id": "TAG",
+        "text": "TAG",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "TENANT",
+        "to": "USER",
+        "text": "contains",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-2",
+        "from": "TENANT",
+        "to": "PROJECT",
+        "text": "owns",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-3",
+        "from": "USER",
+        "to": "PROJECT",
+        "text": "collaborates",
+        "fromCardinality": "zeroOrMore",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-4",
+        "from": "PROJECT",
+        "to": "TASK",
+        "text": "contains",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-5",
+        "from": "USER",
+        "to": "TASK",
+        "text": "assigned",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-6",
+        "from": "TASK",
+        "to": "TAG",
+        "text": "tagged",
+        "fromCardinality": "zeroOrMore",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

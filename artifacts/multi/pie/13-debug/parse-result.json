@@ -1,0 +1,33 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Tiny decimals",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Tiny",
+        "value": 0.000001,
+        "percent": 0.00009999999999999999
+      },
+      {
+        "id": "section-2",
+        "label": "Small",
+        "value": 0.000099,
+        "percent": 0.009899999999999999
+      },
+      {
+        "id": "section-3",
+        "label": "Rest",
+        "value": 0.9999,
+        "percent": 99.99
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

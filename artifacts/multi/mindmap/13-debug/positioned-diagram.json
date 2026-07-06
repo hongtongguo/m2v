@@ -1,0 +1,859 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Twenty siblings",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 36.88095238095238,
+      "width": 152,
+      "height": 55
+    },
+    {
+      "id": "Child 01",
+      "text": "Child 01",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1902,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 02",
+      "text": "Child 02",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 2007,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 03",
+      "text": "Child 03",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 04",
+      "text": "Child 04",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 537,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 05",
+      "text": "Child 05",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1272,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 06",
+      "text": "Child 06",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1482,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 07",
+      "text": "Child 07",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1167,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 08",
+      "text": "Child 08",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 09",
+      "text": "Child 09",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 852,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 10",
+      "text": "Child 10",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 432,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 11",
+      "text": "Child 11",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 12",
+      "text": "Child 12",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1062,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 13",
+      "text": "Child 13",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 642,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 14",
+      "text": "Child 14",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 957,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 15",
+      "text": "Child 15",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1692,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 16",
+      "text": "Child 16",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1797,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 17",
+      "text": "Child 17",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1587,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 18",
+      "text": "Child 18",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 1377,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 19",
+      "text": "Child 19",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 747,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child 20",
+      "text": "Child 20",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 364,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Child 01",
+      "from": "root",
+      "to": "Child 01",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 86.64285714285715
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1929.5
+          },
+          "bendPoints": [
+            {
+              "x": 184,
+              "y": 86.64285714285715
+            },
+            {
+              "x": 184,
+              "y": 1929.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 02",
+      "from": "root",
+      "to": "Child 02",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 89.26190476190477
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 2034.5
+          },
+          "bendPoints": [
+            {
+              "x": 174,
+              "y": 89.26190476190477
+            },
+            {
+              "x": 174,
+              "y": 2034.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 03",
+      "from": "root",
+      "to": "Child 03",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 42.11904761904762
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 354,
+              "y": 42.11904761904762
+            },
+            {
+              "x": 354,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 04",
+      "from": "root",
+      "to": "Child 04",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 52.59523809523809
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 564.5
+          },
+          "bendPoints": [
+            {
+              "x": 314,
+              "y": 52.59523809523809
+            },
+            {
+              "x": 314,
+              "y": 564.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 05",
+      "from": "root",
+      "to": "Child 05",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 70.92857142857143
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1299.5
+          },
+          "bendPoints": [
+            {
+              "x": 244,
+              "y": 70.92857142857143
+            },
+            {
+              "x": 244,
+              "y": 1299.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 06",
+      "from": "root",
+      "to": "Child 06",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 76.16666666666667
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1509.5
+          },
+          "bendPoints": [
+            {
+              "x": 224,
+              "y": 76.16666666666667
+            },
+            {
+              "x": 224,
+              "y": 1509.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 07",
+      "from": "root",
+      "to": "Child 07",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 68.30952380952381
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1194.5
+          },
+          "bendPoints": [
+            {
+              "x": 254,
+              "y": 68.30952380952381
+            },
+            {
+              "x": 254,
+              "y": 1194.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 08",
+      "from": "root",
+      "to": "Child 08",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 47.357142857142854
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 354.5
+          },
+          "bendPoints": [
+            {
+              "x": 334,
+              "y": 47.357142857142854
+            },
+            {
+              "x": 334,
+              "y": 354.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 09",
+      "from": "root",
+      "to": "Child 09",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 60.45238095238095
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 879.5
+          },
+          "bendPoints": [
+            {
+              "x": 284,
+              "y": 60.45238095238095
+            },
+            {
+              "x": 284,
+              "y": 879.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 10",
+      "from": "root",
+      "to": "Child 10",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 49.976190476190474
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 459.5
+          },
+          "bendPoints": [
+            {
+              "x": 324,
+              "y": 49.976190476190474
+            },
+            {
+              "x": 324,
+              "y": 459.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 11",
+      "from": "root",
+      "to": "Child 11",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 44.738095238095234
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 344,
+              "y": 44.738095238095234
+            },
+            {
+              "x": 344,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 12",
+      "from": "root",
+      "to": "Child 12",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 65.69047619047619
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1089.5
+          },
+          "bendPoints": [
+            {
+              "x": 264,
+              "y": 65.69047619047619
+            },
+            {
+              "x": 264,
+              "y": 1089.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 13",
+      "from": "root",
+      "to": "Child 13",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 55.21428571428571
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 669.5
+          },
+          "bendPoints": [
+            {
+              "x": 304,
+              "y": 55.21428571428571
+            },
+            {
+              "x": 304,
+              "y": 669.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 14",
+      "from": "root",
+      "to": "Child 14",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 63.07142857142857
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 984.5
+          },
+          "bendPoints": [
+            {
+              "x": 274,
+              "y": 63.07142857142857
+            },
+            {
+              "x": 274,
+              "y": 984.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 15",
+      "from": "root",
+      "to": "Child 15",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 81.40476190476191
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1719.5
+          },
+          "bendPoints": [
+            {
+              "x": 204,
+              "y": 81.40476190476191
+            },
+            {
+              "x": 204,
+              "y": 1719.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 16",
+      "from": "root",
+      "to": "Child 16",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 84.02380952380953
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1824.5
+          },
+          "bendPoints": [
+            {
+              "x": 194,
+              "y": 84.02380952380953
+            },
+            {
+              "x": 194,
+              "y": 1824.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 17",
+      "from": "root",
+      "to": "Child 17",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 78.78571428571429
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1614.5
+          },
+          "bendPoints": [
+            {
+              "x": 214,
+              "y": 78.78571428571429
+            },
+            {
+              "x": 214,
+              "y": 1614.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 18",
+      "from": "root",
+      "to": "Child 18",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 73.54761904761905
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 1404.5
+          },
+          "bendPoints": [
+            {
+              "x": 234,
+              "y": 73.54761904761905
+            },
+            {
+              "x": 234,
+              "y": 1404.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 19",
+      "from": "root",
+      "to": "Child 19",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 57.83333333333333
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 774.5
+          },
+          "bendPoints": [
+            {
+              "x": 294,
+              "y": 57.83333333333333
+            },
+            {
+              "x": 294,
+              "y": 774.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Child 20",
+      "from": "root",
+      "to": "Child 20",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 364,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 501,
+    "height": 2074
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

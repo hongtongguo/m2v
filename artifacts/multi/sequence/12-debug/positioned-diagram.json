@@ -1,0 +1,159 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "A",
+      "text": "R&D <Client>",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "A-bottom",
+      "text": "R&D <Client>",
+      "shape": "process",
+      "x": 80,
+      "y": 406,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B",
+      "text": "API & Worker",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B-bottom",
+      "text": "API & Worker",
+      "shape": "process",
+      "x": 340,
+      "y": 406,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "note-2",
+      "text": "XML-sensitive <>& characters",
+      "shape": "process",
+      "x": 85,
+      "y": 192,
+      "width": 400,
+      "height": 42,
+      "style": {
+        "fill": "#fff7cc",
+        "stroke": "#c49a00"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-A",
+      "from": "A",
+      "to": "A-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 406
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-B",
+      "from": "B",
+      "to": "B-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 406
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "A",
+      "to": "B",
+      "text": "Encode <request> & preserve \"quotes\"",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-3",
+      "from": "B",
+      "to": "A",
+      "text": "Result > expected",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 274
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 274
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 506
+  },
+  "warnings": []
+}

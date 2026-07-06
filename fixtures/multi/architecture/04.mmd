@@ -1,0 +1,8 @@
+architecture-beta
+service source(server)[Source]
+junction split
+service left(server)[Left]
+service right(server)[Right]
+source:R --> L:split
+split:T --> B:left
+split:B --> T:right

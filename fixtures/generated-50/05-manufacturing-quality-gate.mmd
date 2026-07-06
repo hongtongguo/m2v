@@ -1,0 +1,50 @@
+%% 05 Manufacturing Quality Gate
+flowchart BT
+subgraph line[Manufacturing Quality Gate Intake]
+  S(Start Manufacturing Quality Gate)
+  A[/Capture line input/]
+  B[Normalize line details]
+  C{Enough context?}
+end
+subgraph lab[Manufacturing Quality Gate Decision]
+  D[(Lookup lab records)]
+  E[[Run lab policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph rework[Manufacturing Quality Gate Execution]
+  H[Prepare rework work]
+  I[Execute rework task]
+  J[/Publish rework evidence/]
+  K{Exception found?}
+end
+subgraph release[Manufacturing Quality Gate Closure]
+  L[(Store release state)]
+  M[[Notify release owners]]
+  N[Audit release outcome]
+  Z(Close Manufacturing Quality Gate)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style F fill:#f7f2e8,stroke:#7a5a20,stroke-width:3,color:#111111
+style G fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style Z fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111

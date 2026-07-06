@@ -1,0 +1,7 @@
+sequenceDiagram
+loop Retry until ready
+A->>B: Attempt
+opt Cached result
+B-->>A: Fast result
+end
+end

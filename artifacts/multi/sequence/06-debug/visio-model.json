@@ -1,0 +1,186 @@
+{
+  "page": {
+    "width": 7.9375,
+    "height": 7.916666666666667
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "A",
+      "prototype": "process",
+      "text": "A",
+      "pinX": 2.6145833333333335,
+      "pinY": 6.239583333333333,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "A-bottom",
+      "prototype": "process",
+      "text": "A",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "B",
+      "prototype": "process",
+      "text": "B",
+      "pinX": 5.322916666666667,
+      "pinY": 6.239583333333333,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "B-bottom",
+      "prototype": "process",
+      "text": "B",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "note-2",
+      "prototype": "process",
+      "text": "Local note",
+      "pinX": 2.6145833333333335,
+      "pinY": 4.697916666666667,
+      "width": 1.4583333333333333,
+      "height": 0.4375,
+      "style": {
+        "fill": "#fff7cc",
+        "stroke": "#c49a00"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "note-3",
+      "prototype": "process",
+      "text": "Shared note",
+      "pinX": 3.96875,
+      "pinY": 4.052083333333333,
+      "width": 4.166666666666667,
+      "height": 0.4375,
+      "style": {
+        "fill": "#fff7cc",
+        "stroke": "#c49a00"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 16,
+      "edgeId": "lifeline-A",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 5.979166666666667
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "edgeId": "lifeline-B",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 5.979166666666667
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "message-1",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 5.354166666666667
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 5.354166666666667
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "edgeId": "message-4",
+      "fromShapeId": 12,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 19,
+      "edgeId": "message-1",
+      "text": "Send",
+      "pinX": 3.96875,
+      "pinY": 5.559166666666667,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 21,
+      "edgeId": "message-4",
+      "text": "Ack",
+      "pinX": 3.96875,
+      "pinY": 3.6216666666666666,
+      "width": 0.75,
+      "height": 0.25
+    }
+  ]
+}

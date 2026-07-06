@@ -1,0 +1,5 @@
+architecture-beta
+group cn(cloud)[China Region]
+service api(server)[Order API] in cn
+service storage(disk)[Object Store] in cn
+api:B --> T:storage

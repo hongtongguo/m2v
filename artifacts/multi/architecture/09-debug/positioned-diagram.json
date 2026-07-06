@@ -1,0 +1,140 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "cn",
+      "text": "Group\ncloud\nChina Region",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 12,
+      "y": 21.166666666666664,
+      "width": 224,
+      "height": 55
+    },
+    {
+      "id": "api",
+      "text": "server\nOrder API",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 521,
+      "y": 12,
+      "width": 160,
+      "height": 55
+    },
+    {
+      "id": "storage",
+      "text": "disk\nObject Store",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 761,
+      "y": 21.166666666666664,
+      "width": 168,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "contains-cn-api",
+      "from": "cn",
+      "to": "api",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 236,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 521,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 316,
+        "y": 12.5
+      }
+    },
+    {
+      "id": "contains-cn-storage",
+      "from": "cn",
+      "to": "storage",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 236,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 761,
+            "y": 57.833333333333336
+          },
+          "bendPoints": [
+            {
+              "x": 246,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 246,
+              "y": 77
+            },
+            {
+              "x": 691,
+              "y": 77
+            },
+            {
+              "x": 691,
+              "y": 57.833333333333336
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 316,
+        "y": 80
+      }
+    },
+    {
+      "id": "edge-1",
+      "from": "api",
+      "to": "storage",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 681,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 761,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 941,
+    "height": 117
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

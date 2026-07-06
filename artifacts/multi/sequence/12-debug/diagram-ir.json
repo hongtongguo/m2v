@@ -1,0 +1,48 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "R&D <Client>",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "API & Worker",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "A",
+        "to": "B",
+        "text": "Encode <request> & preserve \"quotes\"",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "note",
+        "id": "note-2",
+        "participants": [
+          "A",
+          "B"
+        ],
+        "placement": "over",
+        "text": "XML-sensitive <>& characters"
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "B",
+        "to": "A",
+        "text": "Result > expected",
+        "line": "dotted",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

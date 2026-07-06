@@ -1,0 +1,177 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "l1",
+      "text": "Group\ncloud\nLevel 1",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 184,
+      "height": 55
+    },
+    {
+      "id": "l2",
+      "text": "Group\nserver\nLevel 2",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 481,
+      "y": 12,
+      "width": 192,
+      "height": 55
+    },
+    {
+      "id": "l3",
+      "text": "Group\ndatabase\nLevel 3",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 958,
+      "y": 12,
+      "width": 208,
+      "height": 55
+    },
+    {
+      "id": "l4",
+      "text": "Group\ndisk\nLevel 4",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 1451,
+      "y": 12,
+      "width": 176,
+      "height": 55
+    },
+    {
+      "id": "leaf",
+      "text": "server\nLeaf",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 1912,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "contains-l1-l2",
+      "from": "l1",
+      "to": "l2",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 196,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 481,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 276,
+        "y": 42.5
+      }
+    },
+    {
+      "id": "contains-l2-l3",
+      "from": "l2",
+      "to": "l3",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 673,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 958,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 753,
+        "y": 42.5
+      }
+    },
+    {
+      "id": "contains-l3-l4",
+      "from": "l3",
+      "to": "l4",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1166,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1451,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 1246,
+        "y": 42.5
+      }
+    },
+    {
+      "id": "contains-l4-leaf",
+      "from": "l4",
+      "to": "leaf",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1627,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1912,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 1707,
+        "y": 42.5
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 2049,
+    "height": 79.5
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

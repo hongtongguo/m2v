@@ -1,0 +1,58 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Project",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "Planning",
+          "text": "Planning",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Scope",
+              "text": "Scope",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "Risks",
+              "text": "Risks",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Delivery",
+          "text": "Delivery",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Build",
+              "text": "Build",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": "Verify",
+              "text": "Verify",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

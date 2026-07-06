@@ -1,0 +1,66 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "AUDIT_EVENT",
+      "text": "AUDIT_EVENT\nstring  globally_unique_event_identifier  PK\nstring  actor_display_name\nstring  serialized_payload",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 174,
+      "y": 12,
+      "width": 320,
+      "height": 116
+    },
+    {
+      "id": "EXTREMELY_LONG_AGGREGATE_ROOT_NAME",
+      "text": "EXTREMELY_LONG_AGGREGATE_ROOT_NAME",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 182,
+      "y": 312,
+      "width": 304,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "AUDIT_EVENT",
+      "to": "EXTREMELY_LONG_AGGREGATE_ROOT_NAME",
+      "text": "zeroOrMore belongs_to_a_deliberately_long_relationship one",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 334,
+            "y": 128
+          },
+          "endPoint": {
+            "x": 334,
+            "y": 312
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 208
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 506,
+    "height": 379
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

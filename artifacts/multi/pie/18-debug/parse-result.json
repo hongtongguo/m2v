@@ -1,0 +1,33 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Non-100 total",
+    "showData": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "A",
+        "value": 2,
+        "percent": 16.666666666666664
+      },
+      {
+        "id": "section-2",
+        "label": "B",
+        "value": 3,
+        "percent": 25
+      },
+      {
+        "id": "section-3",
+        "label": "C",
+        "value": 7,
+        "percent": 58.333333333333336
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

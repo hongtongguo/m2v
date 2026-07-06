@@ -1,0 +1,50 @@
+%% 15 HR Onboarding
+flowchart TD
+subgraph offer[HR Onboarding Intake]
+  S(Start HR Onboarding)
+  A[/Capture offer input/]
+  B[Normalize offer details]
+  C{Enough context?}
+end
+subgraph identity[HR Onboarding Decision]
+  D[(Lookup identity records)]
+  E[[Run identity policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph equipment[HR Onboarding Execution]
+  H[Prepare equipment work]
+  I[Execute equipment task]
+  J[/Publish equipment evidence/]
+  K{Exception found?}
+end
+subgraph firstday[HR Onboarding Closure]
+  L[(Store firstday state)]
+  M[[Notify firstday owners]]
+  N[Audit firstday outcome]
+  Z(Close HR Onboarding)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111
+style F fill:#e8f3ff,stroke:#1f5a94,stroke-width:3,color:#111111
+style G fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111
+style Z fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111

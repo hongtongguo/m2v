@@ -1,0 +1,27 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Flexible whitespace",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "One",
+        "value": 1,
+        "percent": 33.33333333333333
+      },
+      {
+        "id": "section-2",
+        "label": "Two",
+        "value": 2,
+        "percent": 66.66666666666666
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Many siblings",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 33.388888888888886,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "One",
+      "text": "One",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 642,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Two",
+      "text": "Two",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 747,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Three",
+      "text": "Three",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Four",
+      "text": "Four",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Five",
+      "text": "Five",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 432,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Six",
+      "text": "Six",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 537,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Seven",
+      "text": "Seven",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Eight",
+      "text": "Eight",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 228,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-One",
+      "from": "root",
+      "to": "One",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 76.16666666666666
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 669.5
+          },
+          "bendPoints": [
+            {
+              "x": 168,
+              "y": 76.16666666666666
+            },
+            {
+              "x": 168,
+              "y": 669.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Two",
+      "from": "root",
+      "to": "Two",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 82.27777777777777
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 774.5
+          },
+          "bendPoints": [
+            {
+              "x": 158,
+              "y": 82.27777777777777
+            },
+            {
+              "x": 158,
+              "y": 774.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Three",
+      "from": "root",
+      "to": "Three",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Four",
+      "from": "root",
+      "to": "Four",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 51.72222222222222
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 208,
+              "y": 51.72222222222222
+            },
+            {
+              "x": 208,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Five",
+      "from": "root",
+      "to": "Five",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 63.94444444444444
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 459.5
+          },
+          "bendPoints": [
+            {
+              "x": 188,
+              "y": 63.94444444444444
+            },
+            {
+              "x": 188,
+              "y": 459.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Six",
+      "from": "root",
+      "to": "Six",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 70.05555555555556
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 564.5
+          },
+          "bendPoints": [
+            {
+              "x": 178,
+              "y": 70.05555555555556
+            },
+            {
+              "x": 178,
+              "y": 564.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Seven",
+      "from": "root",
+      "to": "Seven",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 57.83333333333333
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 354.5
+          },
+          "bendPoints": [
+            {
+              "x": 198,
+              "y": 57.83333333333333
+            },
+            {
+              "x": 198,
+              "y": 354.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Eight",
+      "from": "root",
+      "to": "Eight",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 45.611111111111114
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 218,
+              "y": 45.611111111111114
+            },
+            {
+              "x": 218,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 365,
+    "height": 814
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

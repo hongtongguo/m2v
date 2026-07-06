@@ -1,0 +1,389 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Duplicate stress",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 30.333333333333336,
+      "width": 160,
+      "height": 55
+    },
+    {
+      "id": "Branch 1",
+      "text": "Branch 1",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 252,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Same",
+      "text": "Same",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 457,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Branch 2",
+      "text": "Branch 2",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 252,
+      "y": 432,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Same-2",
+      "text": "Same",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 457,
+      "y": 432,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Branch 3",
+      "text": "Branch 3",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 252,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Same-3",
+      "text": "Same",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 457,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Branch 4",
+      "text": "Branch 4",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 252,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Same-4",
+      "text": "Same",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 457,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Branch 5",
+      "text": "Branch 5",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 252,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Same-5",
+      "text": "Same",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 457,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Branch 1",
+      "from": "root",
+      "to": "Branch 1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 172,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 252,
+            "y": 354.5
+          },
+          "bendPoints": [
+            {
+              "x": 192,
+              "y": 67
+            },
+            {
+              "x": 192,
+              "y": 354.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-Branch 1-Same",
+      "from": "Branch 1",
+      "to": "Same",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 377,
+            "y": 354.5
+          },
+          "endPoint": {
+            "x": 457,
+            "y": 354.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Branch 2",
+      "from": "root",
+      "to": "Branch 2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 172,
+            "y": 76.16666666666666
+          },
+          "endPoint": {
+            "x": 252,
+            "y": 459.5
+          },
+          "bendPoints": [
+            {
+              "x": 182,
+              "y": 76.16666666666666
+            },
+            {
+              "x": 182,
+              "y": 459.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-Branch 2-Same-2",
+      "from": "Branch 2",
+      "to": "Same-2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 377,
+            "y": 459.5
+          },
+          "endPoint": {
+            "x": 457,
+            "y": 459.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Branch 3",
+      "from": "root",
+      "to": "Branch 3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 172,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 252,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-Branch 3-Same-3",
+      "from": "Branch 3",
+      "to": "Same-3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 377,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 457,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Branch 4",
+      "from": "root",
+      "to": "Branch 4",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 172,
+            "y": 48.66666666666667
+          },
+          "endPoint": {
+            "x": 252,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 212,
+              "y": 48.66666666666667
+            },
+            {
+              "x": 212,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-Branch 4-Same-4",
+      "from": "Branch 4",
+      "to": "Same-4",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 377,
+            "y": 144.5
+          },
+          "endPoint": {
+            "x": 457,
+            "y": 144.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Branch 5",
+      "from": "root",
+      "to": "Branch 5",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 172,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 252,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 202,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 202,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-Branch 5-Same-5",
+      "from": "Branch 5",
+      "to": "Same-5",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 377,
+            "y": 249.5
+          },
+          "endPoint": {
+            "x": 457,
+            "y": 249.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 594,
+    "height": 499
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

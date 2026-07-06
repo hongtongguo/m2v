@@ -1,0 +1,28 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Single root only",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 160,
+      "height": 55
+    }
+  ],
+  "edges": [],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 184,
+    "height": 79
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

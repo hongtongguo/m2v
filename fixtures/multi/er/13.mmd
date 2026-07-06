@@ -1,0 +1,7 @@
+erDiagram
+  AUDIT_EVENT {
+    string globally_unique_event_identifier PK "long primary key description"
+    string actor_display_name "human readable actor name"
+    string serialized_payload "potentially long serialized content"
+  }
+  AUDIT_EVENT }o--|| EXTREMELY_LONG_AGGREGATE_ROOT_NAME : belongs_to_a_deliberately_long_relationship

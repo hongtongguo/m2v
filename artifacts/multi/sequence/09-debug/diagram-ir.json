@@ -1,0 +1,87 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "fragment",
+        "id": "fragment-1",
+        "kind": "par",
+        "label": "Worker one",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "A",
+        "to": "B",
+        "text": "Task",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-3",
+        "kind": "and",
+        "label": "Worker two",
+        "boundary": "section"
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "A",
+        "to": "C",
+        "text": "Task",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-5",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-6",
+        "kind": "rect",
+        "label": "Maintenance window",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-7",
+        "from": "C",
+        "to": "A",
+        "text": "Async notice",
+        "line": "dotted",
+        "arrow": "open"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-8",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

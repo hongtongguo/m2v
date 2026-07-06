@@ -1,0 +1,299 @@
+{
+  "page": {
+    "width": 19.354166666666668,
+    "height": 4.317708333333333
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "root",
+      "prototype": "predefinedProcess",
+      "text": "Group\ncloud\nRoot",
+      "pinX": 1.9583333333333333,
+      "pinY": 2.715277777777778,
+      "width": 1.6666666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "apps",
+      "prototype": "predefinedProcess",
+      "text": "Group\nserver\nApplications",
+      "pinX": 6.96875,
+      "pinY": 2.8107638888888893,
+      "width": 2.4166666666666665,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "data",
+      "prototype": "predefinedProcess",
+      "text": "Group\ndatabase\nData Tier",
+      "pinX": 10.177083333333334,
+      "pinY": 1.4166666666666667,
+      "width": 2.3333333333333335,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "web",
+      "prototype": "process",
+      "text": "internet\nWeb",
+      "pinX": 12.84375,
+      "pinY": 2.90625,
+      "width": 1.3333333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "api",
+      "prototype": "process",
+      "text": "server\nAPI",
+      "pinX": 14.994791666666666,
+      "pinY": 2.8107638888888893,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "db",
+      "prototype": "process",
+      "text": "database\nDatabase",
+      "pinX": 17.354166666666668,
+      "pinY": 2.715277777777778,
+      "width": 1.75,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 16,
+      "edgeId": "contains-root-apps",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.7916666666666665,
+          "y": 2.8107638888888893
+        },
+        {
+          "x": 5.760416666666667,
+          "y": 2.8107638888888893
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "contains-root-data",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.7916666666666665,
+          "y": 2.6197916666666665
+        },
+        {
+          "x": 2.8958333333333335,
+          "y": 2.6197916666666665
+        },
+        {
+          "x": 2.8958333333333335,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 9.010416666666666,
+          "y": 1.4166666666666667
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "edgeId": "contains-apps-web",
+      "fromShapeId": 11,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 8.177083333333334,
+          "y": 2.90625
+        },
+        {
+          "x": 12.177083333333334,
+          "y": 2.90625
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "edgeId": "contains-apps-api",
+      "fromShapeId": 11,
+      "toShapeId": 14,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 8.177083333333334,
+          "y": 2.7152777777777772
+        },
+        {
+          "x": 8.28125,
+          "y": 2.7152777777777772
+        },
+        {
+          "x": 8.28125,
+          "y": 2.515625
+        },
+        {
+          "x": 13.614583333333334,
+          "y": 2.515625
+        },
+        {
+          "x": 13.614583333333334,
+          "y": 2.7152777777777772
+        },
+        {
+          "x": 14.34375,
+          "y": 2.7152777777777772
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "edgeId": "contains-data-db",
+      "fromShapeId": 12,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 11.34375,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 15.75,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 15.75,
+          "y": 2.6197916666666665
+        },
+        {
+          "x": 16.479166666666668,
+          "y": 2.6197916666666665
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "edgeId": "edge-1",
+      "fromShapeId": 13,
+      "toShapeId": 14,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 13.510416666666666,
+          "y": 2.90625
+        },
+        {
+          "x": 14.34375,
+          "y": 2.90625
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "edgeId": "edge-2",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 15.645833333333334,
+          "y": 2.8107638888888893
+        },
+        {
+          "x": 16.479166666666668,
+          "y": 2.8107638888888893
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 17,
+      "edgeId": "contains-root-apps",
+      "text": "contains",
+      "pinX": 4,
+      "pinY": 2.9670138888888893,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 19,
+      "edgeId": "contains-root-data",
+      "text": "contains",
+      "pinX": 4,
+      "pinY": 1.2604166666666667,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 21,
+      "edgeId": "contains-apps-web",
+      "text": "contains",
+      "pinX": 9.901041666666666,
+      "pinY": 3.0625,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 23,
+      "edgeId": "contains-apps-api",
+      "text": "contains",
+      "pinX": 9.901041666666666,
+      "pinY": 2.359375,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 25,
+      "edgeId": "contains-data-db",
+      "text": "contains",
+      "pinX": 12.567708333333334,
+      "pinY": 1.2604166666666667,
+      "width": 0.75,
+      "height": 0.25
+    }
+  ]
+}

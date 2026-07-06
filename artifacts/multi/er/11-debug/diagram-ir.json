@@ -1,0 +1,33 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "SETTINGS",
+        "text": "SETTINGS",
+        "attributes": [
+          {
+            "type": "string",
+            "name": "key",
+            "keys": [
+              "PK"
+            ]
+          },
+          {
+            "type": "string",
+            "name": "value",
+            "keys": []
+          },
+          {
+            "type": "datetime",
+            "name": "updated_at",
+            "keys": []
+          }
+        ]
+      }
+    ],
+    "relationships": [],
+    "warnings": []
+  }
+}

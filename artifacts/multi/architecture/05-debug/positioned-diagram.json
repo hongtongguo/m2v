@@ -1,0 +1,61 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "client",
+      "text": "internet\nClient",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 152,
+      "height": 55
+    },
+    {
+      "id": "gateway",
+      "text": "server\nGateway",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 244,
+      "y": 12,
+      "width": 144,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "client",
+      "to": "gateway",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 164,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 244,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 79
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

@@ -1,0 +1,322 @@
+{
+  "page": {
+    "width": 3.9166666666666665,
+    "height": 15.479166666666666
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "pie-title",
+      "prototype": "startEnd",
+      "text": "Many slices",
+      "pinX": 1.9583333333333333,
+      "pinY": 14.067708333333334,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "pie-section-1",
+      "prototype": "process",
+      "text": "One: 1 / 2.2%",
+      "pinX": 1.9583333333333333,
+      "pinY": 12.661458333333334,
+      "width": 1.4166666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "pie-section-2",
+      "prototype": "process",
+      "text": "Two: 2 / 4.4%",
+      "pinX": 1.9583333333333333,
+      "pinY": 11.255208333333334,
+      "width": 1.4166666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "pie-section-3",
+      "prototype": "process",
+      "text": "Three: 3 / 6.7%",
+      "pinX": 1.9583333333333333,
+      "pinY": 9.848958333333334,
+      "width": 1.5833333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "pie-section-4",
+      "prototype": "process",
+      "text": "Four: 4 / 8.9%",
+      "pinX": 1.9583333333333333,
+      "pinY": 8.442708333333334,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "pie-section-5",
+      "prototype": "process",
+      "text": "Five: 5 / 11.1%",
+      "pinX": 1.9583333333333333,
+      "pinY": 7.036458333333333,
+      "width": 1.5833333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#59a14f",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "pie-section-6",
+      "prototype": "process",
+      "text": "Six: 6 / 13.3%",
+      "pinX": 1.9583333333333333,
+      "pinY": 5.630208333333333,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#edc948",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 17,
+      "mermaidId": "pie-section-7",
+      "prototype": "process",
+      "text": "Seven: 7 / 15.6%",
+      "pinX": 1.9583333333333333,
+      "pinY": 4.223958333333333,
+      "width": 1.6666666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#b07aa1",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 18,
+      "mermaidId": "pie-section-8",
+      "prototype": "process",
+      "text": "Eight: 8 / 17.8%",
+      "pinX": 1.9583333333333333,
+      "pinY": 2.8177083333333335,
+      "width": 1.6666666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ff9da7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 19,
+      "mermaidId": "pie-section-9",
+      "prototype": "process",
+      "text": "Nine: 9 / 20.0%",
+      "pinX": 1.9583333333333333,
+      "pinY": 1.4114583333333333,
+      "width": 1.5833333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 20,
+      "edgeId": "pie-title-edge",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 13.78125
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 12.947916666666666
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "edgeId": "pie-order-1",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 12.375
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 11.541666666666666
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "edgeId": "pie-order-2",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 10.96875
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 10.135416666666666
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "pie-order-3",
+      "fromShapeId": 13,
+      "toShapeId": 14,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 9.5625
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 8.729166666666666
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "edgeId": "pie-order-4",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 8.15625
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 7.322916666666667
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "edgeId": "pie-order-5",
+      "fromShapeId": 15,
+      "toShapeId": 16,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 6.75
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 5.916666666666667
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "edgeId": "pie-order-6",
+      "fromShapeId": 16,
+      "toShapeId": 17,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 5.34375
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 4.510416666666667
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "edgeId": "pie-order-7",
+      "fromShapeId": 17,
+      "toShapeId": 18,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 3.9375
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 3.1041666666666665
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "edgeId": "pie-order-8",
+      "fromShapeId": 18,
+      "toShapeId": 19,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.9583333333333333,
+          "y": 2.53125
+        },
+        {
+          "x": 1.9583333333333333,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

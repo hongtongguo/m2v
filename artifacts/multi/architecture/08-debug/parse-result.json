@@ -1,0 +1,47 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [
+      {
+        "id": "edge",
+        "text": "Edge Zone",
+        "icon": "cloud"
+      }
+    ],
+    "services": [
+      {
+        "id": "ingress",
+        "text": "Ingress",
+        "icon": "internet",
+        "parentId": "edge"
+      },
+      {
+        "id": "worker",
+        "text": "Worker",
+        "icon": "server",
+        "parentId": "edge"
+      }
+    ],
+    "junctions": [
+      {
+        "id": "router",
+        "parentId": "edge"
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "ingress",
+        "to": "router",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "router",
+        "to": "worker",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

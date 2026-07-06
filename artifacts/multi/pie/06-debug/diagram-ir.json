@@ -1,0 +1,69 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Many slices",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "One",
+        "value": 1,
+        "percent": 2.2222222222222223
+      },
+      {
+        "id": "section-2",
+        "label": "Two",
+        "value": 2,
+        "percent": 4.444444444444445
+      },
+      {
+        "id": "section-3",
+        "label": "Three",
+        "value": 3,
+        "percent": 6.666666666666667
+      },
+      {
+        "id": "section-4",
+        "label": "Four",
+        "value": 4,
+        "percent": 8.88888888888889
+      },
+      {
+        "id": "section-5",
+        "label": "Five",
+        "value": 5,
+        "percent": 11.11111111111111
+      },
+      {
+        "id": "section-6",
+        "label": "Six",
+        "value": 6,
+        "percent": 13.333333333333334
+      },
+      {
+        "id": "section-7",
+        "label": "Seven",
+        "value": 7,
+        "percent": 15.555555555555555
+      },
+      {
+        "id": "section-8",
+        "label": "Eight",
+        "value": 8,
+        "percent": 17.77777777777778
+      },
+      {
+        "id": "section-9",
+        "label": "Nine",
+        "value": 9,
+        "percent": 20
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

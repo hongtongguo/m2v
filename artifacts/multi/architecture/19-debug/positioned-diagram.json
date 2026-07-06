@@ -1,0 +1,177 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "outer",
+      "text": "Group\ncloud\nOuter",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 12,
+      "y": 21.166666666666664,
+      "width": 168,
+      "height": 55
+    },
+    {
+      "id": "inner",
+      "text": "Group\nserver\nInner",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 465,
+      "y": 12,
+      "width": 176,
+      "height": 55
+    },
+    {
+      "id": "api",
+      "text": "server\nAPI",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 926,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "db",
+      "text": "database\nDB",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 1131,
+      "y": 21.166666666666664,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "contains-outer-inner",
+      "from": "outer",
+      "to": "inner",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 180,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 465,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 260,
+        "y": 12.5
+      }
+    },
+    {
+      "id": "contains-inner-api",
+      "from": "inner",
+      "to": "api",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 641,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 926,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 721,
+        "y": 12.5
+      }
+    },
+    {
+      "id": "contains-outer-db",
+      "from": "outer",
+      "to": "db",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 180,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 1131,
+            "y": 57.833333333333336
+          },
+          "bendPoints": [
+            {
+              "x": 190,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 190,
+              "y": 117
+            },
+            {
+              "x": 1061,
+              "y": 117
+            },
+            {
+              "x": 1061,
+              "y": 57.833333333333336
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 490.5,
+        "y": 120
+      }
+    },
+    {
+      "id": "edge-1",
+      "from": "api",
+      "to": "db",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 1051,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 1131,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1268,
+    "height": 157
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

@@ -1,0 +1,130 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "server\nA",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 13.833333333333329,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "b",
+      "text": "server\nB",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 217,
+      "y": 23,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "c",
+      "text": "server\nC",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 422,
+      "y": 13.833333333333329,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "a",
+      "to": "b",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 50.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 50.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-2",
+      "from": "b",
+      "to": "c",
+      "arrow": "both",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 50.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 50.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-3",
+      "from": "c",
+      "to": "a",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 422,
+            "y": 32.166666666666664
+          },
+          "endPoint": {
+            "x": 137,
+            "y": 32.166666666666664
+          },
+          "bendPoints": [
+            {
+              "x": 352,
+              "y": 32.166666666666664
+            },
+            {
+              "x": 352,
+              "y": 12
+            },
+            {
+              "x": 147,
+              "y": 12
+            },
+            {
+              "x": 147,
+              "y": 32.166666666666664
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 559,
+    "height": 90
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

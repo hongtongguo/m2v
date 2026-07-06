@@ -1,0 +1,271 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Default",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 31.642857142857142,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Square",
+      "text": "Square",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 432,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Rounded",
+      "text": "Rounded",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 537,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Circle",
+      "text": "Circle",
+      "shape": "circle",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Cloud",
+      "text": "Cloud",
+      "shape": "cloud",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Hexagon",
+      "text": "Hexagon",
+      "shape": "hexagon",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Bang",
+      "text": "Bang",
+      "shape": "decision",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Square",
+      "from": "root",
+      "to": "Square",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 70.92857142857143
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 459.5
+          },
+          "bendPoints": [
+            {
+              "x": 157,
+              "y": 70.92857142857143
+            },
+            {
+              "x": 157,
+              "y": 459.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Rounded",
+      "from": "root",
+      "to": "Rounded",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 78.78571428571429
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 564.5
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 78.78571428571429
+            },
+            {
+              "x": 147,
+              "y": 564.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Circle",
+      "from": "root",
+      "to": "Circle",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Cloud",
+      "from": "root",
+      "to": "Cloud",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 47.35714285714286
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 187,
+              "y": 47.35714285714286
+            },
+            {
+              "x": 187,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Hexagon",
+      "from": "root",
+      "to": "Hexagon",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 55.214285714285715
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 177,
+              "y": 55.214285714285715
+            },
+            {
+              "x": 177,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Bang",
+      "from": "root",
+      "to": "Bang",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 63.07142857142857
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 354.5
+          },
+          "bendPoints": [
+            {
+              "x": 167,
+              "y": 63.07142857142857
+            },
+            {
+              "x": 167,
+              "y": 354.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 354,
+    "height": 604
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

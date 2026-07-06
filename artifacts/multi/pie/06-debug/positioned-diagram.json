@@ -1,0 +1,331 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "pie-title",
+      "text": "Many slices",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      },
+      "x": 29.5,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "pie-section-1",
+      "text": "One: 1 / 2.2%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 24,
+      "y": 147,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "pie-section-2",
+      "text": "Two: 2 / 4.4%",
+      "shape": "process",
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 24,
+      "y": 282,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "pie-section-3",
+      "text": "Three: 3 / 6.7%",
+      "shape": "process",
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 16,
+      "y": 417,
+      "width": 152,
+      "height": 55
+    },
+    {
+      "id": "pie-section-4",
+      "text": "Four: 4 / 8.9%",
+      "shape": "process",
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 20,
+      "y": 552,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-5",
+      "text": "Five: 5 / 11.1%",
+      "shape": "process",
+      "style": {
+        "fill": "#59a14f",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 16,
+      "y": 687,
+      "width": 152,
+      "height": 55
+    },
+    {
+      "id": "pie-section-6",
+      "text": "Six: 6 / 13.3%",
+      "shape": "process",
+      "style": {
+        "fill": "#edc948",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 20,
+      "y": 822,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-7",
+      "text": "Seven: 7 / 15.6%",
+      "shape": "process",
+      "style": {
+        "fill": "#b07aa1",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 957,
+      "width": 160,
+      "height": 55
+    },
+    {
+      "id": "pie-section-8",
+      "text": "Eight: 8 / 17.8%",
+      "shape": "process",
+      "style": {
+        "fill": "#ff9da7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1092,
+      "width": 160,
+      "height": 55
+    },
+    {
+      "id": "pie-section-9",
+      "text": "Nine: 9 / 20.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 16,
+      "y": 1227,
+      "width": 152,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-title-edge",
+      "from": "pie-title",
+      "to": "pie-section-1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 147
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-1",
+      "from": "pie-section-1",
+      "to": "pie-section-2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 202
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 282
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-2",
+      "from": "pie-section-2",
+      "to": "pie-section-3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 337
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 417
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-3",
+      "from": "pie-section-3",
+      "to": "pie-section-4",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 472
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 552
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-4",
+      "from": "pie-section-4",
+      "to": "pie-section-5",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 607
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 687
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-5",
+      "from": "pie-section-5",
+      "to": "pie-section-6",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 742
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 822
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-6",
+      "from": "pie-section-6",
+      "to": "pie-section-7",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 877
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 957
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-7",
+      "from": "pie-section-7",
+      "to": "pie-section-8",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 1012
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 1092
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-8",
+      "from": "pie-section-8",
+      "to": "pie-section-9",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 92,
+            "y": 1147
+          },
+          "endPoint": {
+            "x": 92,
+            "y": 1227
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 184,
+    "height": 1294
+  },
+  "warnings": [
+    {
+      "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+      "message": "Pie data is rendered as editable colored legend bars."
+    }
+  ],
+  "diagramType": "pie"
+}

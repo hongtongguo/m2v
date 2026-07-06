@@ -1,0 +1,258 @@
+{
+  "page": {
+    "width": 10.645833333333334,
+    "height": 7.916666666666667
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "用户",
+      "prototype": "circle",
+      "text": "中文用户",
+      "pinX": 2.6145833333333335,
+      "pinY": 6.239583333333333,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "用户-bottom",
+      "prototype": "circle",
+      "text": "中文用户",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "服务",
+      "prototype": "process",
+      "text": "订单服务",
+      "pinX": 5.322916666666667,
+      "pinY": 6.239583333333333,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "服务-bottom",
+      "prototype": "process",
+      "text": "订单服务",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "存储",
+      "prototype": "process",
+      "text": "数据存储",
+      "pinX": 8.03125,
+      "pinY": 6.239583333333333,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "存储-bottom",
+      "prototype": "process",
+      "text": "数据存储",
+      "pinX": 8.03125,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 16,
+      "edgeId": "lifeline-用户",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 5.979166666666667
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "edgeId": "lifeline-服务",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 5.979166666666667
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "lifeline-存储",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 5.979166666666667
+        },
+        {
+          "x": 8.03125,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "edgeId": "message-1",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 5.354166666666667
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 5.354166666666667
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "edgeId": "message-2",
+      "fromShapeId": 12,
+      "toShapeId": 14,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 4.708333333333333
+        },
+        {
+          "x": 8.03125,
+          "y": 4.708333333333333
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "message-3",
+      "fromShapeId": 14,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 4.0625
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 4.0625
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "edgeId": "message-4",
+      "fromShapeId": 12,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 20,
+      "edgeId": "message-1",
+      "text": "创建订单",
+      "pinX": 3.96875,
+      "pinY": 5.559166666666667,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 22,
+      "edgeId": "message-2",
+      "text": "持久化",
+      "pinX": 6.677083333333334,
+      "pinY": 4.913333333333333,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 24,
+      "edgeId": "message-3",
+      "text": "已保存",
+      "pinX": 6.677083333333334,
+      "pinY": 4.2675,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 26,
+      "edgeId": "message-4",
+      "text": "创建成功",
+      "pinX": 3.96875,
+      "pinY": 3.6216666666666666,
+      "width": 0.75,
+      "height": 0.25
+    }
+  ]
+}

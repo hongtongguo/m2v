@@ -1,0 +1,50 @@
+%% 25 Kubernetes Deployment
+graph LR
+subgraph build[Kubernetes Deployment Intake]
+  S(Start Kubernetes Deployment)
+  A[/Capture build input/]
+  B[Normalize build details]
+  C{Enough context?}
+end
+subgraph registry[Kubernetes Deployment Decision]
+  D[(Lookup registry records)]
+  E[[Run registry policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph cluster[Kubernetes Deployment Execution]
+  H[Prepare cluster work]
+  I[Execute cluster task]
+  J[/Publish cluster evidence/]
+  K{Exception found?}
+end
+subgraph observe[Kubernetes Deployment Closure]
+  L[(Store observe state)]
+  M[[Notify observe owners]]
+  N[Audit observe outcome]
+  Z(Close Kubernetes Deployment)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style F fill:#e8faef,stroke:#2a6f3f,stroke-width:3,color:#111111
+style G fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style Z fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111

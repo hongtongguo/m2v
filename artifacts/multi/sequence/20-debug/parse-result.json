@@ -1,0 +1,48 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "Browser",
+        "text": "Browser",
+        "kind": "participant"
+      },
+      {
+        "id": "ExtremelyLongBackendServiceName",
+        "text": "ExtremelyLongBackendServiceName",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "Browser",
+        "to": "ExtremelyLongBackendServiceName",
+        "text": "This is a deliberately very long message label that exercises page expansion without clipping either endpoint or label",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "note",
+        "id": "note-2",
+        "participants": [
+          "Browser",
+          "ExtremelyLongBackendServiceName"
+        ],
+        "placement": "over",
+        "text": "A deliberately long shared note containing enough text to exercise wide note geometry and page bounds"
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "ExtremelyLongBackendServiceName",
+        "to": "Browser",
+        "text": "Compact response",
+        "line": "dotted",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

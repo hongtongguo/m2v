@@ -1,0 +1,936 @@
+{
+  "page": {
+    "width": 18.770833333333332,
+    "height": 20.833333333333332
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "A",
+      "prototype": "process",
+      "text": "A",
+      "pinX": 2.6145833333333335,
+      "pinY": 19.15625,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "A-bottom",
+      "prototype": "process",
+      "text": "A",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "B",
+      "prototype": "process",
+      "text": "B",
+      "pinX": 5.322916666666667,
+      "pinY": 19.15625,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "B-bottom",
+      "prototype": "process",
+      "text": "B",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "C",
+      "prototype": "process",
+      "text": "C",
+      "pinX": 8.03125,
+      "pinY": 19.15625,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "C-bottom",
+      "prototype": "process",
+      "text": "C",
+      "pinX": 8.03125,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "D",
+      "prototype": "process",
+      "text": "D",
+      "pinX": 10.739583333333334,
+      "pinY": 19.15625,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 17,
+      "mermaidId": "D-bottom",
+      "prototype": "process",
+      "text": "D",
+      "pinX": 10.739583333333334,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 18,
+      "mermaidId": "E",
+      "prototype": "process",
+      "text": "E",
+      "pinX": 13.447916666666666,
+      "pinY": 19.15625,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 19,
+      "mermaidId": "E-bottom",
+      "prototype": "process",
+      "text": "E",
+      "pinX": 13.447916666666666,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 20,
+      "mermaidId": "F",
+      "prototype": "process",
+      "text": "F",
+      "pinX": 16.15625,
+      "pinY": 19.15625,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 21,
+      "mermaidId": "F-bottom",
+      "prototype": "process",
+      "text": "F",
+      "pinX": 16.15625,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 22,
+      "edgeId": "lifeline-A",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 18.895833333333332
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "lifeline-B",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 18.895833333333332
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "edgeId": "lifeline-C",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 18.895833333333332
+        },
+        {
+          "x": 8.03125,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "edgeId": "lifeline-D",
+      "fromShapeId": 16,
+      "toShapeId": 17,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 10.739583333333334,
+          "y": 18.895833333333332
+        },
+        {
+          "x": 10.739583333333334,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "edgeId": "lifeline-E",
+      "fromShapeId": 18,
+      "toShapeId": 19,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 13.447916666666666,
+          "y": 18.895833333333332
+        },
+        {
+          "x": 13.447916666666666,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "edgeId": "lifeline-F",
+      "fromShapeId": 20,
+      "toShapeId": 21,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 16.15625,
+          "y": 18.895833333333332
+        },
+        {
+          "x": 16.15625,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "edgeId": "message-1",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 18.270833333333332
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 18.270833333333332
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "edgeId": "message-2",
+      "fromShapeId": 12,
+      "toShapeId": 14,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 17.625
+        },
+        {
+          "x": 8.03125,
+          "y": 17.625
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "edgeId": "message-3",
+      "fromShapeId": 14,
+      "toShapeId": 16,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 16.979166666666668
+        },
+        {
+          "x": 10.739583333333334,
+          "y": 16.979166666666668
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "edgeId": "message-4",
+      "fromShapeId": 16,
+      "toShapeId": 18,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 10.739583333333334,
+          "y": 16.333333333333332
+        },
+        {
+          "x": 13.447916666666666,
+          "y": 16.333333333333332
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "edgeId": "message-5",
+      "fromShapeId": 18,
+      "toShapeId": 20,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 13.447916666666666,
+          "y": 15.6875
+        },
+        {
+          "x": 16.15625,
+          "y": 15.6875
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "edgeId": "message-6",
+      "fromShapeId": 20,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 16.15625,
+          "y": 15.041666666666666
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 15.041666666666666
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "edgeId": "message-7",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 14.395833333333334
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 14.395833333333334
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "edgeId": "message-8",
+      "fromShapeId": 12,
+      "toShapeId": 14,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 13.75
+        },
+        {
+          "x": 8.03125,
+          "y": 13.75
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "edgeId": "message-9",
+      "fromShapeId": 14,
+      "toShapeId": 16,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 13.104166666666666
+        },
+        {
+          "x": 10.739583333333334,
+          "y": 13.104166666666666
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "edgeId": "message-10",
+      "fromShapeId": 16,
+      "toShapeId": 18,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 10.739583333333334,
+          "y": 12.458333333333334
+        },
+        {
+          "x": 13.447916666666666,
+          "y": 12.458333333333334
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "edgeId": "message-11",
+      "fromShapeId": 18,
+      "toShapeId": 20,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 13.447916666666666,
+          "y": 11.8125
+        },
+        {
+          "x": 16.15625,
+          "y": 11.8125
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "edgeId": "message-12",
+      "fromShapeId": 20,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 16.15625,
+          "y": 11.166666666666666
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 11.166666666666666
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "edgeId": "message-13",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 10.520833333333334
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 10.520833333333334
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "edgeId": "message-14",
+      "fromShapeId": 12,
+      "toShapeId": 14,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 9.875
+        },
+        {
+          "x": 8.03125,
+          "y": 9.875
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "edgeId": "message-15",
+      "fromShapeId": 14,
+      "toShapeId": 16,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 9.229166666666666
+        },
+        {
+          "x": 10.739583333333334,
+          "y": 9.229166666666666
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "edgeId": "message-16",
+      "fromShapeId": 16,
+      "toShapeId": 18,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 10.739583333333334,
+          "y": 8.583333333333334
+        },
+        {
+          "x": 13.447916666666666,
+          "y": 8.583333333333334
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "edgeId": "message-17",
+      "fromShapeId": 18,
+      "toShapeId": 20,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 13.447916666666666,
+          "y": 7.9375
+        },
+        {
+          "x": 16.15625,
+          "y": 7.9375
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "edgeId": "message-18",
+      "fromShapeId": 20,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 16.15625,
+          "y": 7.291666666666667
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 7.291666666666667
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "edgeId": "message-19",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 6.645833333333333
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 6.645833333333333
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "edgeId": "message-20",
+      "fromShapeId": 12,
+      "toShapeId": 14,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 6
+        },
+        {
+          "x": 8.03125,
+          "y": 6
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "edgeId": "message-21",
+      "fromShapeId": 14,
+      "toShapeId": 16,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 5.354166666666667
+        },
+        {
+          "x": 10.739583333333334,
+          "y": 5.354166666666667
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "edgeId": "message-22",
+      "fromShapeId": 16,
+      "toShapeId": 18,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 10.739583333333334,
+          "y": 4.708333333333333
+        },
+        {
+          "x": 13.447916666666666,
+          "y": 4.708333333333333
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "edgeId": "message-23",
+      "fromShapeId": 18,
+      "toShapeId": 20,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 13.447916666666666,
+          "y": 4.0625
+        },
+        {
+          "x": 16.15625,
+          "y": 4.0625
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "edgeId": "message-24",
+      "fromShapeId": 20,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 16.15625,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 29,
+      "edgeId": "message-1",
+      "text": "1. Message 1",
+      "pinX": 3.96875,
+      "pinY": 18.47583333333333,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 31,
+      "edgeId": "message-2",
+      "text": "2. Message 2",
+      "pinX": 6.677083333333334,
+      "pinY": 17.83,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 33,
+      "edgeId": "message-3",
+      "text": "3. Message 3",
+      "pinX": 9.385416666666668,
+      "pinY": 17.184166666666666,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 35,
+      "edgeId": "message-4",
+      "text": "4. Message 4",
+      "pinX": 12.09375,
+      "pinY": 16.53833333333333,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 37,
+      "edgeId": "message-5",
+      "text": "5. Message 5",
+      "pinX": 14.802083333333332,
+      "pinY": 15.8925,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 39,
+      "edgeId": "message-6",
+      "text": "6. Message 6",
+      "pinX": 9.385416666666668,
+      "pinY": 15.246666666666666,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 41,
+      "edgeId": "message-7",
+      "text": "7. Message 7",
+      "pinX": 3.96875,
+      "pinY": 14.600833333333334,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 43,
+      "edgeId": "message-8",
+      "text": "8. Message 8",
+      "pinX": 6.677083333333334,
+      "pinY": 13.955,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 45,
+      "edgeId": "message-9",
+      "text": "9. Message 9",
+      "pinX": 9.385416666666668,
+      "pinY": 13.309166666666666,
+      "width": 1.08,
+      "height": 0.25
+    },
+    {
+      "id": 47,
+      "edgeId": "message-10",
+      "text": "10. Message 10",
+      "pinX": 12.09375,
+      "pinY": 12.663333333333334,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 49,
+      "edgeId": "message-11",
+      "text": "11. Message 11",
+      "pinX": 14.802083333333332,
+      "pinY": 12.0175,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 51,
+      "edgeId": "message-12",
+      "text": "12. Message 12",
+      "pinX": 9.385416666666668,
+      "pinY": 11.371666666666666,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 53,
+      "edgeId": "message-13",
+      "text": "13. Message 13",
+      "pinX": 3.96875,
+      "pinY": 10.725833333333334,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 55,
+      "edgeId": "message-14",
+      "text": "14. Message 14",
+      "pinX": 6.677083333333334,
+      "pinY": 10.08,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 57,
+      "edgeId": "message-15",
+      "text": "15. Message 15",
+      "pinX": 9.385416666666668,
+      "pinY": 9.434166666666666,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 59,
+      "edgeId": "message-16",
+      "text": "16. Message 16",
+      "pinX": 12.09375,
+      "pinY": 8.788333333333334,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 61,
+      "edgeId": "message-17",
+      "text": "17. Message 17",
+      "pinX": 14.802083333333332,
+      "pinY": 8.1425,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 63,
+      "edgeId": "message-18",
+      "text": "18. Message 18",
+      "pinX": 9.385416666666668,
+      "pinY": 7.496666666666667,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 65,
+      "edgeId": "message-19",
+      "text": "19. Message 19",
+      "pinX": 3.96875,
+      "pinY": 6.850833333333333,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 67,
+      "edgeId": "message-20",
+      "text": "20. Message 20",
+      "pinX": 6.677083333333334,
+      "pinY": 6.205,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 69,
+      "edgeId": "message-21",
+      "text": "21. Message 21",
+      "pinX": 9.385416666666668,
+      "pinY": 5.559166666666667,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 71,
+      "edgeId": "message-22",
+      "text": "22. Message 22",
+      "pinX": 12.09375,
+      "pinY": 4.913333333333333,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 73,
+      "edgeId": "message-23",
+      "text": "23. Message 23",
+      "pinX": 14.802083333333332,
+      "pinY": 4.2675,
+      "width": 1.26,
+      "height": 0.25
+    },
+    {
+      "id": 75,
+      "edgeId": "message-24",
+      "text": "24. Message 24",
+      "pinX": 9.385416666666668,
+      "pinY": 3.6216666666666666,
+      "width": 1.26,
+      "height": 0.25
+    }
+  ]
+}

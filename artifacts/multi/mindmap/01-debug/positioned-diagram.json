@@ -1,0 +1,145 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Project",
+      "shape": "circle",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 25.75,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Plan",
+      "text": "Plan",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Build",
+      "text": "Build",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Verify",
+      "text": "Verify",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Plan",
+      "from": "root",
+      "to": "Plan",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 53.25
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 157,
+              "y": 53.25
+            },
+            {
+              "x": 157,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Build",
+      "from": "root",
+      "to": "Build",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 67
+            },
+            {
+              "x": 147,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Verify",
+      "from": "root",
+      "to": "Verify",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 354,
+    "height": 289
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

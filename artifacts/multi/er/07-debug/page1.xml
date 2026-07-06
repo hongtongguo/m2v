@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PageContents xmlns="http://schemas.microsoft.com/office/visio/2012/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xml:space="preserve">
+  <Shapes>
+    <Shape ID="10" NameU="mmd2vsdx_node_ORDER_ITEM" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.3125"/>
+      <Cell N="PinY" V="1.5"/>
+      <Cell N="Width" V="3.3333"/>
+      <Cell N="Height" V="0.75"/>
+      <Cell N="LocPinX" F="Width*0.5" V="1.6667"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.375"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="1.6667"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.375"/>
+      <Cell N="TxtWidth" F="Width" V="3.3333"/>
+      <Cell N="TxtHeight" F="Height" V="0.75"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="1.6667"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.375"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#f5f9ff"/>
+      <Cell N="LineColor" V="#315c88"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="1"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="1"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text>ORDER_ITEM
+int  order_id  PK,FK
+int  product_id  PK,FK
+decimal  quantity</Text>
+    </Shape>
+    <Shape ID="11" NameU="mmd2vsdx_node_ORDER" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.3125"/>
+      <Cell N="PinY" V="4.0781"/>
+      <Cell N="Width" V="1.3021"/>
+      <Cell N="Height" V="0.5729"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="1"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.651"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.2865"/>
+      <Cell N="TxtWidth" F="Width" V="1.3021"/>
+      <Cell N="TxtHeight" F="Height" V="0.5729"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.651"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.2865"/>
+      <Cell N="TxtAngle" V="0"/>
+      <Cell N="FillForegnd" V="#f5f9ff"/>
+      <Cell N="LineColor" V="#315c88"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="0"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="1"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="1"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text>ORDER</Text>
+    </Shape>
+    <Shape ID="12" NameU="mmd2vsdx_edge_relationship-1" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="3.3175"/>
+      <Cell N="PinY" V="2.8333"/>
+      <Cell N="Width" V="0.01"/>
+      <Cell N="Height" V="1.9167"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.005"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.9583"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="ResizeMode" V="0"/>
+      <Cell N="ObjType" V="2"/>
+      <Cell N="BeginX" V="3.3125"/>
+      <Cell N="BeginY" V="3.7917"/>
+      <Cell N="EndX" V="3.3125"/>
+      <Cell N="EndY" V="1.875"/>
+      <Cell N="EndArrow" V="0"/>
+      <Cell N="BeginArrow" V="0"/>
+      <Cell N="LinePattern" V="1"/>
+      <Cell N="LineWeight" V="0.0139"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="0"/>
+        <Row T="MoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="1.9167"/></Row>
+        <Row T="LineTo" IX="2"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text></Text>
+    </Shape>
+    <Shape ID="13" NameU="mmd2vsdx_label_relationship-1" Type="Shape" LineStyle="0" FillStyle="0" TextStyle="0">
+      <Cell N="PinX" V="2.115"/>
+      <Cell N="PinY" V="2.8333"/>
+      <Cell N="Width" V="1.98"/>
+      <Cell N="Height" V="0.25"/>
+      <Cell N="LocPinX" F="Width*0.5" V="0.99"/>
+      <Cell N="LocPinY" F="Height*0.5" V="0.125"/>
+      <Cell N="Angle" V="0"/>
+      <Cell N="FlipX" V="0"/>
+      <Cell N="FlipY" V="0"/>
+      <Cell N="FillPattern" V="0"/>
+      <Cell N="LinePattern" V="0"/>
+      <Cell N="TxtPinX" F="Width*0.5" V="0.99"/>
+      <Cell N="TxtPinY" F="Height*0.5" V="0.125"/>
+      <Cell N="TxtWidth" F="Width" V="1.98"/>
+      <Cell N="TxtHeight" F="Height" V="0.25"/>
+      <Cell N="TxtLocPinX" F="TxtWidth*0.5" V="0.99"/>
+      <Cell N="TxtLocPinY" F="TxtHeight*0.5" V="0.125"/>
+      <Section N="Geometry" IX="0">
+        <Cell N="NoFill" V="1"/>
+        <Cell N="NoLine" V="1"/>
+        <Row T="RelMoveTo" IX="1"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="2"><Cell N="X" V="1"/><Cell N="Y" V="0"/></Row>
+        <Row T="RelLineTo" IX="3"><Cell N="X" V="1"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="4"><Cell N="X" V="0"/><Cell N="Y" V="1"/></Row>
+        <Row T="RelLineTo" IX="5"><Cell N="X" V="0"/><Cell N="Y" V="0"/></Row>
+      </Section>
+      <Text>one contains oneOrMore</Text>
+    </Shape>
+  </Shapes>
+</PageContents>

@@ -1,0 +1,50 @@
+%% 37 Disaster Recovery Drill
+graph TD
+subgraph declare[Disaster Recovery Drill Intake]
+  S(Start Disaster Recovery Drill)
+  A[/Capture declare input/]
+  B[Normalize declare details]
+  C{Enough context?}
+end
+subgraph failover[Disaster Recovery Drill Decision]
+  D[(Lookup failover records)]
+  E[[Run failover policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph validate[Disaster Recovery Drill Execution]
+  H[Prepare validate work]
+  I[Execute validate task]
+  J[/Publish validate evidence/]
+  K{Exception found?}
+end
+subgraph restore[Disaster Recovery Drill Closure]
+  L[(Store restore state)]
+  M[[Notify restore owners]]
+  N[Audit restore outcome]
+  Z(Close Disaster Recovery Drill)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style F fill:#f7f2e8,stroke:#7a5a20,stroke-width:3,color:#111111
+style G fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style Z fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111

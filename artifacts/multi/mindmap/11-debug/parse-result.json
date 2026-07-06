@@ -1,0 +1,13 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Single root only",
+      "shape": "rounded",
+      "level": 0,
+      "children": []
+    },
+    "warnings": []
+  }
+}

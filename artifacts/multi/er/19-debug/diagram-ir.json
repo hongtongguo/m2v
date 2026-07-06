@@ -1,0 +1,128 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "HUB",
+        "text": "HUB",
+        "attributes": []
+      },
+      {
+        "id": "A",
+        "text": "A",
+        "attributes": []
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "attributes": []
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "attributes": []
+      },
+      {
+        "id": "D",
+        "text": "D",
+        "attributes": []
+      },
+      {
+        "id": "E",
+        "text": "E",
+        "attributes": []
+      },
+      {
+        "id": "F",
+        "text": "F",
+        "attributes": []
+      },
+      {
+        "id": "G",
+        "text": "G",
+        "attributes": []
+      },
+      {
+        "id": "H",
+        "text": "H",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "HUB",
+        "to": "A",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-2",
+        "from": "HUB",
+        "to": "B",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-3",
+        "from": "HUB",
+        "to": "C",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-4",
+        "from": "HUB",
+        "to": "D",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-5",
+        "from": "HUB",
+        "to": "E",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-6",
+        "from": "HUB",
+        "to": "F",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-7",
+        "from": "HUB",
+        "to": "G",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-8",
+        "from": "HUB",
+        "to": "H",
+        "text": "routes",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

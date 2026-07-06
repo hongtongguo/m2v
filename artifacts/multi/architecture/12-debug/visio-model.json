@@ -1,0 +1,313 @@
+{
+  "page": {
+    "width": 22.770833333333332,
+    "height": 2.8229166666666665
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "s01",
+      "prototype": "process",
+      "text": "server\nS01",
+      "pinX": 1.7760416666666667,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "s02",
+      "prototype": "process",
+      "text": "server\nS02",
+      "pinX": 3.9114583333333335,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "s03",
+      "prototype": "process",
+      "text": "server\nS03",
+      "pinX": 6.046875,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "s04",
+      "prototype": "process",
+      "text": "server\nS04",
+      "pinX": 8.182291666666666,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "s05",
+      "prototype": "process",
+      "text": "server\nS05",
+      "pinX": 10.317708333333334,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "s06",
+      "prototype": "process",
+      "text": "server\nS06",
+      "pinX": 12.453125,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "s07",
+      "prototype": "process",
+      "text": "server\nS07",
+      "pinX": 14.588541666666666,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 17,
+      "mermaidId": "s08",
+      "prototype": "process",
+      "text": "server\nS08",
+      "pinX": 16.723958333333332,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 18,
+      "mermaidId": "s09",
+      "prototype": "process",
+      "text": "server\nS09",
+      "pinX": 18.859375,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 19,
+      "mermaidId": "s10",
+      "prototype": "process",
+      "text": "server\nS10",
+      "pinX": 20.994791666666668,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 20,
+      "edgeId": "edge-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 3.2604166666666665,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "edgeId": "edge-2",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.5625,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 5.395833333333333,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "edgeId": "edge-3",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 6.697916666666667,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 7.53125,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "edge-4",
+      "fromShapeId": 13,
+      "toShapeId": 14,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 8.833333333333334,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 9.666666666666666,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "edgeId": "edge-5",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 10.96875,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 11.802083333333334,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "edgeId": "edge-6",
+      "fromShapeId": 15,
+      "toShapeId": 16,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 13.104166666666666,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 13.9375,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "edgeId": "edge-7",
+      "fromShapeId": 16,
+      "toShapeId": 17,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 15.239583333333334,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 16.072916666666668,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "edgeId": "edge-8",
+      "fromShapeId": 17,
+      "toShapeId": 18,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 17.375,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 18.208333333333332,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "edgeId": "edge-9",
+      "fromShapeId": 18,
+      "toShapeId": 19,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 19.510416666666668,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 20.34375,
+          "y": 1.4114583333333333
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

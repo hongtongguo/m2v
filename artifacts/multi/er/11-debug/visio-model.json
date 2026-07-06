@@ -1,0 +1,24 @@
+{
+  "page": {
+    "width": 5.583333333333333,
+    "height": 3
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "SETTINGS",
+      "prototype": "predefinedProcess",
+      "text": "SETTINGS\nstring  key  PK\nstring  value\ndatetime  updated_at",
+      "pinX": 2.7916666666666665,
+      "pinY": 1.5,
+      "width": 3.3333333333333335,
+      "height": 0.75,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [],
+  "labels": []
+}

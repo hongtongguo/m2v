@@ -1,0 +1,35 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Project",
+      "shape": "circle",
+      "level": 0,
+      "children": [
+        {
+          "id": "Plan",
+          "text": "Plan",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Build",
+          "text": "Build",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Verify",
+          "text": "Verify",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

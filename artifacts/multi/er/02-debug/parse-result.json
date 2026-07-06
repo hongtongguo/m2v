@@ -1,0 +1,30 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "LR",
+    "entities": [
+      {
+        "id": "PERSON",
+        "text": "PERSON",
+        "attributes": []
+      },
+      {
+        "id": "PASSPORT",
+        "text": "PASSPORT",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "PERSON",
+        "to": "PASSPORT",
+        "text": "has",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

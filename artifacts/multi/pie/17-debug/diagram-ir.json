@@ -1,0 +1,39 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "国际化分布",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "日本語",
+        "value": 10,
+        "percent": 10
+      },
+      {
+        "id": "section-2",
+        "label": "한국어",
+        "value": 20,
+        "percent": 20
+      },
+      {
+        "id": "section-3",
+        "label": "Español",
+        "value": 30,
+        "percent": 30
+      },
+      {
+        "id": "section-4",
+        "label": "中文",
+        "value": 40,
+        "percent": 40
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

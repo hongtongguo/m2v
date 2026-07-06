@@ -1,0 +1,11 @@
+sequenceDiagram
+loop Outer retry
+alt Accepted
+A->>B: Submit
+opt Audit
+B->>C: Record
+end
+else Rejected
+B--xA: Reject
+end
+end

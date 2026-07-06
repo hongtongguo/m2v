@@ -1,0 +1,9 @@
+erDiagram
+  CHILD ||--|| PARENT : declared_before_blocks
+  PARENT {
+    string id PK
+  }
+  CHILD {
+    string id PK
+    string parent_id FK
+  }

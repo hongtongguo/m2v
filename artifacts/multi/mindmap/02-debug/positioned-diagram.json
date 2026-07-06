@@ -1,0 +1,125 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Square root",
+      "shape": "process",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Child",
+      "text": "Child",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Grandchild",
+      "text": "Grandchild",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 422,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Great grandchild",
+      "text": "Great grandchild",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 627,
+      "y": 12,
+      "width": 160,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Child",
+      "from": "root",
+      "to": "Child",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-Child-Grandchild",
+      "from": "Child",
+      "to": "Grandchild",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-Grandchild-Great grandchild",
+      "from": "Grandchild",
+      "to": "Great grandchild",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 547,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 627,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 799,
+    "height": 79
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

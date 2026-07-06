@@ -1,0 +1,108 @@
+{
+  "page": {
+    "width": 13.604166666666666,
+    "height": 2.828125
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "platform",
+      "prototype": "predefinedProcess",
+      "text": "Group\ncloud\nPlatform",
+      "pinX": 2.125,
+      "pinY": 1.4166666666666667,
+      "width": 2,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "data",
+      "prototype": "predefinedProcess",
+      "text": "Group\ndatabase\nData",
+      "pinX": 7.052083333333333,
+      "pinY": 1.4166666666666667,
+      "width": 1.9166666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "warehouse",
+      "prototype": "process",
+      "text": "disk\nWarehouse",
+      "pinX": 11.729166666666666,
+      "pinY": 1.4166666666666667,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 13,
+      "edgeId": "contains-platform-data",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 3.125,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 6.09375,
+          "y": 1.4166666666666667
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "contains-data-warehouse",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 8.010416666666666,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 10.979166666666666,
+          "y": 1.4166666666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 14,
+      "edgeId": "contains-platform-data",
+      "text": "contains",
+      "pinX": 4.333333333333333,
+      "pinY": 1.2604166666666667,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 16,
+      "edgeId": "contains-data-warehouse",
+      "text": "contains",
+      "pinX": 9.21875,
+      "pinY": 1.2604166666666667,
+      "width": 0.75,
+      "height": 0.25
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "client",
+        "text": "A Client With A Deliberately Long Display Name",
+        "icon": "internet"
+      },
+      {
+        "id": "backend",
+        "text": "An Extremely Long Backend Processing Service Name",
+        "icon": "server"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "client",
+        "to": "backend",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

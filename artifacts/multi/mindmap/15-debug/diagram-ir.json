@@ -1,0 +1,89 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Duplicate stress",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "Branch 1",
+          "text": "Branch 1",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Same",
+              "text": "Same",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Branch 2",
+          "text": "Branch 2",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Same-2",
+              "text": "Same",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Branch 3",
+          "text": "Branch 3",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Same-3",
+              "text": "Same",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Branch 4",
+          "text": "Branch 4",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Same-4",
+              "text": "Same",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Branch 5",
+          "text": "Branch 5",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Same-5",
+              "text": "Same",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

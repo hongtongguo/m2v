@@ -1,0 +1,61 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "用户",
+        "text": "中文用户",
+        "kind": "actor"
+      },
+      {
+        "id": "服务",
+        "text": "订单服务",
+        "kind": "participant"
+      },
+      {
+        "id": "存储",
+        "text": "数据存储",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "用户",
+        "to": "服务",
+        "text": "创建订单",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "服务",
+        "to": "存储",
+        "text": "持久化",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "存储",
+        "to": "服务",
+        "text": "已保存",
+        "line": "dotted",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "服务",
+        "to": "用户",
+        "text": "创建成功",
+        "line": "dotted",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

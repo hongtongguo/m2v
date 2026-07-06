@@ -1,0 +1,7 @@
+architecture-beta
+group edge(cloud)[Edge Zone]
+service ingress(internet)[Ingress] in edge
+junction router in edge
+service worker(server)[Worker] in edge
+ingress:R --> L:router
+router:R --> L:worker

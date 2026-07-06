@@ -1,0 +1,75 @@
+{
+  "page": {
+    "width": 6,
+    "height": 2.8229166666666665
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "producer",
+      "prototype": "process",
+      "text": "server\nProducer",
+      "pinX": 4.083333333333333,
+      "pinY": 1.4114583333333333,
+      "width": 1.5833333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "broker",
+      "prototype": "process",
+      "text": "queue\nBroker",
+      "pinX": 1.7916666666666667,
+      "pinY": 1.4114583333333333,
+      "width": 1.3333333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 12,
+      "edgeId": "edge-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.2916666666666665,
+          "y": 1.315972222222222
+        },
+        {
+          "x": 2.4583333333333335,
+          "y": 1.315972222222222
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "edgeId": "edge-2",
+      "fromShapeId": 11,
+      "toShapeId": 10,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4583333333333335,
+          "y": 1.5069444444444444
+        },
+        {
+          "x": 3.2916666666666665,
+          "y": 1.5069444444444444
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

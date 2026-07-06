@@ -1,0 +1,28 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "client",
+        "text": "Client",
+        "icon": "internet"
+      },
+      {
+        "id": "gateway",
+        "text": "Gateway",
+        "icon": "server"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "client",
+        "to": "gateway",
+        "arrow": "none"
+      }
+    ],
+    "warnings": []
+  }
+}

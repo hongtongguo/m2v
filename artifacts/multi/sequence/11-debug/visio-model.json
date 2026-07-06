@@ -1,0 +1,526 @@
+{
+  "page": {
+    "width": 29.604166666666668,
+    "height": 6.625
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "P01",
+      "prototype": "process",
+      "text": "Participant 01",
+      "pinX": 2.6145833333333335,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "P01-bottom",
+      "prototype": "process",
+      "text": "Participant 01",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "P02",
+      "prototype": "process",
+      "text": "Participant 02",
+      "pinX": 5.322916666666667,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "P02-bottom",
+      "prototype": "process",
+      "text": "Participant 02",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "P03",
+      "prototype": "process",
+      "text": "Participant 03",
+      "pinX": 8.03125,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "P03-bottom",
+      "prototype": "process",
+      "text": "Participant 03",
+      "pinX": 8.03125,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "P04",
+      "prototype": "process",
+      "text": "Participant 04",
+      "pinX": 10.739583333333334,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 17,
+      "mermaidId": "P04-bottom",
+      "prototype": "process",
+      "text": "Participant 04",
+      "pinX": 10.739583333333334,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 18,
+      "mermaidId": "P05",
+      "prototype": "process",
+      "text": "Participant 05",
+      "pinX": 13.447916666666666,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 19,
+      "mermaidId": "P05-bottom",
+      "prototype": "process",
+      "text": "Participant 05",
+      "pinX": 13.447916666666666,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 20,
+      "mermaidId": "P06",
+      "prototype": "process",
+      "text": "Participant 06",
+      "pinX": 16.15625,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 21,
+      "mermaidId": "P06-bottom",
+      "prototype": "process",
+      "text": "Participant 06",
+      "pinX": 16.15625,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 22,
+      "mermaidId": "P07",
+      "prototype": "process",
+      "text": "Participant 07",
+      "pinX": 18.864583333333332,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 23,
+      "mermaidId": "P07-bottom",
+      "prototype": "process",
+      "text": "Participant 07",
+      "pinX": 18.864583333333332,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 24,
+      "mermaidId": "P08",
+      "prototype": "process",
+      "text": "Participant 08",
+      "pinX": 21.572916666666668,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 25,
+      "mermaidId": "P08-bottom",
+      "prototype": "process",
+      "text": "Participant 08",
+      "pinX": 21.572916666666668,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 26,
+      "mermaidId": "P09",
+      "prototype": "process",
+      "text": "Participant 09",
+      "pinX": 24.28125,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 27,
+      "mermaidId": "P09-bottom",
+      "prototype": "process",
+      "text": "Participant 09",
+      "pinX": 24.28125,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 28,
+      "mermaidId": "P10",
+      "prototype": "process",
+      "text": "Participant 10",
+      "pinX": 26.989583333333332,
+      "pinY": 4.947916666666667,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 29,
+      "mermaidId": "P10-bottom",
+      "prototype": "process",
+      "text": "Participant 10",
+      "pinX": 26.989583333333332,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 30,
+      "edgeId": "lifeline-P01",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 4.6875
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "edgeId": "lifeline-P02",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 4.6875
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "edgeId": "lifeline-P03",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 8.03125,
+          "y": 4.6875
+        },
+        {
+          "x": 8.03125,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "edgeId": "lifeline-P04",
+      "fromShapeId": 16,
+      "toShapeId": 17,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 10.739583333333334,
+          "y": 4.6875
+        },
+        {
+          "x": 10.739583333333334,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "edgeId": "lifeline-P05",
+      "fromShapeId": 18,
+      "toShapeId": 19,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 13.447916666666666,
+          "y": 4.6875
+        },
+        {
+          "x": 13.447916666666666,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "edgeId": "lifeline-P06",
+      "fromShapeId": 20,
+      "toShapeId": 21,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 16.15625,
+          "y": 4.6875
+        },
+        {
+          "x": 16.15625,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "edgeId": "lifeline-P07",
+      "fromShapeId": 22,
+      "toShapeId": 23,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 18.864583333333332,
+          "y": 4.6875
+        },
+        {
+          "x": 18.864583333333332,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "edgeId": "lifeline-P08",
+      "fromShapeId": 24,
+      "toShapeId": 25,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 21.572916666666668,
+          "y": 4.6875
+        },
+        {
+          "x": 21.572916666666668,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "edgeId": "lifeline-P09",
+      "fromShapeId": 26,
+      "toShapeId": 27,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 24.28125,
+          "y": 4.6875
+        },
+        {
+          "x": 24.28125,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "edgeId": "lifeline-P10",
+      "fromShapeId": 28,
+      "toShapeId": 29,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 26.989583333333332,
+          "y": 4.6875
+        },
+        {
+          "x": 26.989583333333332,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "edgeId": "message-1",
+      "fromShapeId": 10,
+      "toShapeId": 28,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 4.0625
+        },
+        {
+          "x": 26.989583333333332,
+          "y": 4.0625
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "edgeId": "message-2",
+      "fromShapeId": 28,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 26.989583333333332,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 41,
+      "edgeId": "message-1",
+      "text": "Wide participant span",
+      "pinX": 14.802083333333334,
+      "pinY": 4.2675,
+      "width": 1.89,
+      "height": 0.25
+    },
+    {
+      "id": 43,
+      "edgeId": "message-2",
+      "text": "Return across diagram",
+      "pinX": 14.802083333333332,
+      "pinY": 3.6216666666666666,
+      "width": 1.89,
+      "height": 0.25
+    }
+  ]
+}

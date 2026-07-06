@@ -1,0 +1,103 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "platform",
+      "text": "Group\ncloud\nPlatform",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 192,
+      "height": 55
+    },
+    {
+      "id": "data",
+      "text": "Group\ndatabase\nData",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 489,
+      "y": 12,
+      "width": 184,
+      "height": 55
+    },
+    {
+      "id": "warehouse",
+      "text": "disk\nWarehouse",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 958,
+      "y": 12,
+      "width": 144,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "contains-platform-data",
+      "from": "platform",
+      "to": "data",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 204,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 489,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 284,
+        "y": 42.5
+      }
+    },
+    {
+      "id": "contains-data-warehouse",
+      "from": "data",
+      "to": "warehouse",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 673,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 958,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 753,
+        "y": 42.5
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1114,
+    "height": 79.5
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

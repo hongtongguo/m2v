@@ -1,0 +1,121 @@
+{
+  "page": {
+    "width": 10.322916666666666,
+    "height": 2.8229166666666665
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "root",
+      "prototype": "process",
+      "text": "Square root",
+      "pinX": 1.7760416666666667,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "Child",
+      "prototype": "process",
+      "text": "Child",
+      "pinX": 3.9114583333333335,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "Grandchild",
+      "prototype": "process",
+      "text": "Grandchild",
+      "pinX": 6.046875,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "Great grandchild",
+      "prototype": "process",
+      "text": "Great grandchild",
+      "pinX": 8.364583333333334,
+      "pinY": 1.4114583333333333,
+      "width": 1.6666666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "mind-root-Child",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 3.2604166666666665,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "mind-Child-Grandchild",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.5625,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 5.395833333333333,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "mind-Grandchild-Great grandchild",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 6.697916666666667,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 7.53125,
+          "y": 1.4114583333333333
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

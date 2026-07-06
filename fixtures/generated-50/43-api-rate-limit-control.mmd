@@ -1,0 +1,50 @@
+%% 43 API Rate Limit Control
+graph TD
+subgraph request[API Rate Limit Control Intake]
+  S(Start API Rate Limit Control)
+  A[/Capture request input/]
+  B[Normalize request details]
+  C{Enough context?}
+end
+subgraph quota[API Rate Limit Control Decision]
+  D[(Lookup quota records)]
+  E[[Run quota policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph throttle[API Rate Limit Control Execution]
+  H[Prepare throttle work]
+  I[Execute throttle task]
+  J[/Publish throttle evidence/]
+  K{Exception found?}
+end
+subgraph audit[API Rate Limit Control Closure]
+  L[(Store audit state)]
+  M[[Notify audit owners]]
+  N[Audit audit outcome]
+  Z(Close API Rate Limit Control)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111
+style F fill:#ffecec,stroke:#9b3434,stroke-width:3,color:#111111
+style G fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111
+style Z fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111

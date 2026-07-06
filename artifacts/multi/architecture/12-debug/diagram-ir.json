@@ -1,0 +1,116 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "s01",
+        "text": "S01",
+        "icon": "server"
+      },
+      {
+        "id": "s02",
+        "text": "S02",
+        "icon": "server"
+      },
+      {
+        "id": "s03",
+        "text": "S03",
+        "icon": "server"
+      },
+      {
+        "id": "s04",
+        "text": "S04",
+        "icon": "server"
+      },
+      {
+        "id": "s05",
+        "text": "S05",
+        "icon": "server"
+      },
+      {
+        "id": "s06",
+        "text": "S06",
+        "icon": "server"
+      },
+      {
+        "id": "s07",
+        "text": "S07",
+        "icon": "server"
+      },
+      {
+        "id": "s08",
+        "text": "S08",
+        "icon": "server"
+      },
+      {
+        "id": "s09",
+        "text": "S09",
+        "icon": "server"
+      },
+      {
+        "id": "s10",
+        "text": "S10",
+        "icon": "server"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "s01",
+        "to": "s02",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "s02",
+        "to": "s03",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-3",
+        "from": "s03",
+        "to": "s04",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-4",
+        "from": "s04",
+        "to": "s05",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-5",
+        "from": "s05",
+        "to": "s06",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-6",
+        "from": "s06",
+        "to": "s07",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-7",
+        "from": "s07",
+        "to": "s08",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-8",
+        "from": "s08",
+        "to": "s09",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-9",
+        "from": "s09",
+        "to": "s10",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

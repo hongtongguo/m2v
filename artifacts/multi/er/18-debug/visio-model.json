@@ -1,0 +1,67 @@
+{
+  "page": {
+    "width": 6.770833333333333,
+    "height": 5.489583333333333
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "CHILD",
+      "prototype": "predefinedProcess",
+      "text": "CHILD\nstring  id  PK\nstring  parent_id  FK",
+      "pinX": 3.9791666666666665,
+      "pinY": 3.9895833333333335,
+      "width": 3.3333333333333335,
+      "height": 0.75,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "PARENT",
+      "prototype": "predefinedProcess",
+      "text": "PARENT\nstring  id  PK",
+      "pinX": 3.9791666666666665,
+      "pinY": 1.4114583333333333,
+      "width": 2.0833333333333335,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 12,
+      "edgeId": "relationship-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.9791666666666665,
+          "y": 3.6145833333333335
+        },
+        {
+          "x": 3.9791666666666665,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 13,
+      "edgeId": "relationship-1",
+      "text": "one declared_before_blocks one",
+      "pinX": 2.475,
+      "pinY": 2.65625,
+      "width": 2.6999999999999997,
+      "height": 0.25
+    }
+  ]
+}

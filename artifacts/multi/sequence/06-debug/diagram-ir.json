@@ -1,0 +1,57 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "A",
+        "to": "B",
+        "text": "Send",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "note",
+        "id": "note-2",
+        "participants": [
+          "A"
+        ],
+        "placement": "over",
+        "text": "Local note"
+      },
+      {
+        "type": "note",
+        "id": "note-3",
+        "participants": [
+          "A",
+          "B"
+        ],
+        "placement": "over",
+        "text": "Shared note"
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "B",
+        "to": "A",
+        "text": "Ack",
+        "line": "dotted",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

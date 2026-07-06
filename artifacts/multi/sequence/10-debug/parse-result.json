@@ -1,0 +1,68 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "fragment",
+        "id": "fragment-1",
+        "kind": "critical",
+        "label": "Transaction",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "A",
+        "to": "B",
+        "text": "Prepare",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-3",
+        "kind": "option",
+        "label": "Rollback",
+        "boundary": "section"
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "B",
+        "to": "A",
+        "text": "Abort",
+        "line": "dotted",
+        "arrow": "cross"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-5",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-6",
+        "from": "A",
+        "to": "B",
+        "text": "Fire and forget",
+        "line": "solid",
+        "arrow": "open"
+      }
+    ],
+    "warnings": []
+  }
+}

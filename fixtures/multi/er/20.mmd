@@ -1,0 +1,8 @@
+erDiagram
+  direction LR
+  TENANT ||--o{ USER : contains
+  TENANT ||--o{ PROJECT : owns
+  USER }o--o{ PROJECT : collaborates
+  PROJECT ||--o{ TASK : contains
+  USER ||--o{ TASK : assigned
+  TASK }o--o{ TAG : tagged

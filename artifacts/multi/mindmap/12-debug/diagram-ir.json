@@ -1,0 +1,77 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Depth test",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "L1",
+          "text": "L1",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "L2",
+              "text": "L2",
+              "shape": "default",
+              "level": 2,
+              "children": [
+                {
+                  "id": "L3",
+                  "text": "L3",
+                  "shape": "default",
+                  "level": 3,
+                  "children": [
+                    {
+                      "id": "L4",
+                      "text": "L4",
+                      "shape": "default",
+                      "level": 4,
+                      "children": [
+                        {
+                          "id": "L5",
+                          "text": "L5",
+                          "shape": "default",
+                          "level": 5,
+                          "children": [
+                            {
+                              "id": "L6",
+                              "text": "L6",
+                              "shape": "default",
+                              "level": 6,
+                              "children": [
+                                {
+                                  "id": "L7",
+                                  "text": "L7",
+                                  "shape": "default",
+                                  "level": 7,
+                                  "children": [
+                                    {
+                                      "id": "L8",
+                                      "text": "L8",
+                                      "shape": "default",
+                                      "level": 8,
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

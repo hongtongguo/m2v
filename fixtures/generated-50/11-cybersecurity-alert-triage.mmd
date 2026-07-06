@@ -1,0 +1,50 @@
+%% 11 Cybersecurity Alert Triage
+flowchart TB
+subgraph siem[Cybersecurity Alert Triage Intake]
+  S(Start Cybersecurity Alert Triage)
+  A[/Capture siem input/]
+  B[Normalize siem details]
+  C{Enough context?}
+end
+subgraph analyst[Cybersecurity Alert Triage Decision]
+  D[(Lookup analyst records)]
+  E[[Run analyst policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph contain[Cybersecurity Alert Triage Execution]
+  H[Prepare contain work]
+  I[Execute contain task]
+  J[/Publish contain evidence/]
+  K{Exception found?}
+end
+subgraph forensic[Cybersecurity Alert Triage Closure]
+  L[(Store forensic state)]
+  M[[Notify forensic owners]]
+  N[Audit forensic outcome]
+  Z(Close Cybersecurity Alert Triage)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111
+style F fill:#ffecec,stroke:#9b3434,stroke-width:3,color:#111111
+style G fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111
+style Z fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111

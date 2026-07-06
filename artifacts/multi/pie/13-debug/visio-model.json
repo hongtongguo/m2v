@@ -1,0 +1,124 @@
+{
+  "page": {
+    "width": 4.666666666666667,
+    "height": 7.041666666666667
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "pie-title",
+      "prototype": "startEnd",
+      "text": "Tiny decimals",
+      "pinX": 2.3333333333333335,
+      "pinY": 5.630208333333333,
+      "width": 1.4166666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "pie-section-1",
+      "prototype": "process",
+      "text": "Tiny: 0.000001 / 0.0001%",
+      "pinX": 2.3333333333333335,
+      "pinY": 4.223958333333333,
+      "width": 2.3333333333333335,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "pie-section-2",
+      "prototype": "process",
+      "text": "Small: 0.000099 / 0.0099%",
+      "pinX": 2.3333333333333335,
+      "pinY": 2.8177083333333335,
+      "width": 2.4166666666666665,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "pie-section-3",
+      "prototype": "process",
+      "text": "Rest: 0.9999 / 100.0%",
+      "pinX": 2.3333333333333335,
+      "pinY": 1.4114583333333333,
+      "width": 2.0833333333333335,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "pie-title-edge",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.3333333333333335,
+          "y": 5.34375
+        },
+        {
+          "x": 2.3333333333333335,
+          "y": 4.510416666666667
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "pie-order-1",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.3333333333333335,
+          "y": 3.9375
+        },
+        {
+          "x": 2.3333333333333335,
+          "y": 3.1041666666666665
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "pie-order-2",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.3333333333333335,
+          "y": 2.53125
+        },
+        {
+          "x": 2.3333333333333335,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

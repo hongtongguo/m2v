@@ -1,0 +1,133 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "pie-title",
+      "text": "Tiny decimals",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      },
+      "x": 60,
+      "y": 12,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "pie-section-1",
+      "text": "Tiny: 0.000001 / 0.0001%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 16,
+      "y": 147,
+      "width": 224,
+      "height": 55
+    },
+    {
+      "id": "pie-section-2",
+      "text": "Small: 0.000099 / 0.0099%",
+      "shape": "process",
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 282,
+      "width": 232,
+      "height": 55
+    },
+    {
+      "id": "pie-section-3",
+      "text": "Rest: 0.9999 / 100.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 28,
+      "y": 417,
+      "width": 200,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-title-edge",
+      "from": "pie-title",
+      "to": "pie-section-1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 128,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 128,
+            "y": 147
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-1",
+      "from": "pie-section-1",
+      "to": "pie-section-2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 128,
+            "y": 202
+          },
+          "endPoint": {
+            "x": 128,
+            "y": 282
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-2",
+      "from": "pie-section-2",
+      "to": "pie-section-3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 128,
+            "y": 337
+          },
+          "endPoint": {
+            "x": 128,
+            "y": 417
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 256,
+    "height": 484
+  },
+  "warnings": [
+    {
+      "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+      "message": "Pie data is rendered as editable colored legend bars."
+    }
+  ],
+  "diagramType": "pie"
+}

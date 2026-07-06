@@ -1,0 +1,129 @@
+{
+  "page": {
+    "width": 7.822916666666667,
+    "height": 3.9166666666666665
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "root",
+      "prototype": "startEnd",
+      "text": "Unicode 世界",
+      "pinX": 1.7760416666666667,
+      "pinY": 2.4097222222222223,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "中文节点",
+      "prototype": "process",
+      "text": "中文节点",
+      "pinX": 3.9114583333333335,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "验证 ✓",
+      "prototype": "process",
+      "text": "验证 ✓",
+      "pinX": 6.046875,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "Symbol ★",
+      "prototype": "process",
+      "text": "Symbol ★",
+      "pinX": 3.9114583333333335,
+      "pinY": 2.5052083333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "mind-root-中文节点",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 2.314236111111111
+        },
+        {
+          "x": 2.53125,
+          "y": 2.314236111111111
+        },
+        {
+          "x": 2.53125,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 3.2604166666666665,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "mind-中文节点-验证 ✓",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.5625,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 5.395833333333333,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "mind-root-Symbol ★",
+      "fromShapeId": 10,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 2.5052083333333335
+        },
+        {
+          "x": 3.2604166666666665,
+          "y": 2.5052083333333335
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

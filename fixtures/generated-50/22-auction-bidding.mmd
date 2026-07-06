@@ -1,0 +1,50 @@
+%% 22 Auction Bidding
+graph TD
+subgraph listing[Auction Bidding Intake]
+  S(Start Auction Bidding)
+  A[/Capture listing input/]
+  B[Normalize listing details]
+  C{Enough context?}
+end
+subgraph bid[Auction Bidding Decision]
+  D[(Lookup bid records)]
+  E[[Run bid policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph settle[Auction Bidding Execution]
+  H[Prepare settle work]
+  I[Execute settle task]
+  J[/Publish settle evidence/]
+  K{Exception found?}
+end
+subgraph ship[Auction Bidding Closure]
+  L[(Store ship state)]
+  M[[Notify ship owners]]
+  N[Audit ship outcome]
+  Z(Close Auction Bidding)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#edf7f7,stroke:#236b6b,stroke-width:2,color:#111111
+style F fill:#eef0ff,stroke:#4e5a9b,stroke-width:3,color:#111111
+style G fill:#fff4d6,stroke:#9a6500,stroke-width:2,color:#111111
+style Z fill:#f6edff,stroke:#68449c,stroke-width:2,color:#111111

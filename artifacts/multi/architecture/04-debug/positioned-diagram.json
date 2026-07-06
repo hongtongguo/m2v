@@ -1,0 +1,136 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "source",
+      "text": "server\nSource",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 16,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "left",
+      "text": "server\nLeft",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 332,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "right",
+      "text": "server\nRight",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 332,
+      "y": 117,
+      "width": 128,
+      "height": 55
+    },
+    {
+      "id": "split",
+      "text": "",
+      "shape": "circle",
+      "style": {
+        "fill": "#333333",
+        "stroke": "#111111",
+        "textColor": "#ffffff"
+      },
+      "x": 228,
+      "y": 31.5,
+      "width": 24,
+      "height": 24
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "source",
+      "to": "split",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 43.5
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 43.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-2",
+      "from": "split",
+      "to": "left",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 252,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 332,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-3",
+      "from": "split",
+      "to": "right",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 252,
+            "y": 47.5
+          },
+          "endPoint": {
+            "x": 332,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 262,
+              "y": 47.5
+            },
+            {
+              "x": 262,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 472,
+    "height": 184
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

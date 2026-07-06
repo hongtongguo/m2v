@@ -1,0 +1,7 @@
+erDiagram
+  商品 {
+    string 商品编号 PK "全局唯一"
+    string 商品名称
+    decimal 单价
+  }
+  分类 ||--o{ 商品 : 包含

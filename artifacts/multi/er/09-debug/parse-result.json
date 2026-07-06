@@ -1,0 +1,39 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "CATEGORY",
+        "text": "CATEGORY",
+        "attributes": []
+      },
+      {
+        "id": "PRODUCT",
+        "text": "PRODUCT",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "CATEGORY",
+        "to": "CATEGORY",
+        "text": "contains",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-2",
+        "from": "CATEGORY",
+        "to": "PRODUCT",
+        "text": "classifies",
+        "fromCardinality": "oneOrMore",
+        "toCardinality": "oneOrMore",
+        "identifying": false
+      }
+    ],
+    "warnings": []
+  }
+}

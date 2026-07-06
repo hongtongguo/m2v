@@ -1,0 +1,28 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Rounded root",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "A",
+          "text": "Square",
+          "shape": "square",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "B",
+          "text": "Rounded",
+          "shape": "rounded",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

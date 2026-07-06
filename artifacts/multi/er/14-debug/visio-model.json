@@ -1,0 +1,149 @@
+{
+  "page": {
+    "width": 6.255208333333333,
+    "height": 10.291666666666666
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "A",
+      "prototype": "predefinedProcess",
+      "text": "A",
+      "pinX": 4.479166666666667,
+      "pinY": 8.880208333333334,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "B",
+      "prototype": "predefinedProcess",
+      "text": "B",
+      "pinX": 4.479166666666667,
+      "pinY": 6.390625,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "C",
+      "prototype": "predefinedProcess",
+      "text": "C",
+      "pinX": 4.479166666666667,
+      "pinY": 3.9010416666666665,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "D",
+      "prototype": "predefinedProcess",
+      "text": "D",
+      "pinX": 4.479166666666667,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "relationship-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 4.479166666666667,
+          "y": 8.59375
+        },
+        {
+          "x": 4.479166666666667,
+          "y": 6.677083333333333
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "relationship-2",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 4.479166666666667,
+          "y": 6.104166666666667
+        },
+        {
+          "x": 4.479166666666667,
+          "y": 4.1875
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "relationship-3",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 4.479166666666667,
+          "y": 3.6145833333333335
+        },
+        {
+          "x": 4.479166666666667,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 15,
+      "edgeId": "relationship-1",
+      "text": "one optional_non_identifying zeroOrMore",
+      "pinX": 2.8800000000000003,
+      "pinY": 7.635416666666667,
+      "width": 3.51,
+      "height": 0.25
+    },
+    {
+      "id": 17,
+      "edgeId": "relationship-2",
+      "text": "zeroOrMore many_non_identifying zeroOrMore",
+      "pinX": 3.015,
+      "pinY": 5.145833333333333,
+      "width": 3.78,
+      "height": 0.25
+    },
+    {
+      "id": 19,
+      "edgeId": "relationship-3",
+      "text": "oneOrMore required_non_identifying one",
+      "pinX": 2.8349999999999995,
+      "pinY": 2.65625,
+      "width": 3.42,
+      "height": 0.25
+    }
+  ]
+}

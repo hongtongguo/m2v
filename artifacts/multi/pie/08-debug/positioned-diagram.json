@@ -1,0 +1,100 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "pie-title",
+      "text": "中文分布",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      },
+      "x": 27.5,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "pie-section-1",
+      "text": "成功: 88 / 88.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 147,
+      "width": 156,
+      "height": 55
+    },
+    {
+      "id": "pie-section-2",
+      "text": "失败: 12 / 12.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 282,
+      "width": 156,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-title-edge",
+      "from": "pie-title",
+      "to": "pie-section-1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 90,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 90,
+            "y": 147
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-1",
+      "from": "pie-section-1",
+      "to": "pie-section-2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 90,
+            "y": 202
+          },
+          "endPoint": {
+            "x": 90,
+            "y": 282
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 180,
+    "height": 349
+  },
+  "warnings": [
+    {
+      "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+      "message": "Pie data is rendered as editable colored legend bars."
+    }
+  ],
+  "diagramType": "pie"
+}

@@ -1,0 +1,50 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "north",
+        "text": "North",
+        "icon": "server"
+      },
+      {
+        "id": "south",
+        "text": "South",
+        "icon": "server"
+      },
+      {
+        "id": "east",
+        "text": "East",
+        "icon": "server"
+      },
+      {
+        "id": "west",
+        "text": "West",
+        "icon": "server"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "north",
+        "to": "south",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "east",
+        "to": "west",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-3",
+        "from": "south",
+        "to": "north",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

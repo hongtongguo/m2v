@@ -1,0 +1,50 @@
+%% 41 Clinical Trial Enrollment
+flowchart TD
+subgraph screen[Clinical Trial Enrollment Intake]
+  S(Start Clinical Trial Enrollment)
+  A[/Capture screen input/]
+  B[Normalize screen details]
+  C{Enough context?}
+end
+subgraph consent[Clinical Trial Enrollment Decision]
+  D[(Lookup consent records)]
+  E[[Run consent policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph randomize[Clinical Trial Enrollment Execution]
+  H[Prepare randomize work]
+  I[Execute randomize task]
+  J[/Publish randomize evidence/]
+  K{Exception found?}
+end
+subgraph followup[Clinical Trial Enrollment Closure]
+  L[(Store followup state)]
+  M[[Notify followup owners]]
+  N[Audit followup outcome]
+  Z(Close Clinical Trial Enrollment)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style F fill:#e8faef,stroke:#2a6f3f,stroke-width:3,color:#111111
+style G fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style Z fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111

@@ -1,0 +1,685 @@
+{
+  "page": {
+    "width": 3.75,
+    "height": 30.947916666666668
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "pie-title",
+      "prototype": "startEnd",
+      "text": "Twenty slices",
+      "pinX": 1.875,
+      "pinY": 29.536458333333332,
+      "width": 1.4166666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "pie-section-1",
+      "prototype": "process",
+      "text": "Slice 01: 0.5%",
+      "pinX": 1.875,
+      "pinY": 28.130208333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "pie-section-2",
+      "prototype": "process",
+      "text": "Slice 02: 1.0%",
+      "pinX": 1.875,
+      "pinY": 26.723958333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "pie-section-3",
+      "prototype": "process",
+      "text": "Slice 03: 1.4%",
+      "pinX": 1.875,
+      "pinY": 25.317708333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "pie-section-4",
+      "prototype": "process",
+      "text": "Slice 04: 1.9%",
+      "pinX": 1.875,
+      "pinY": 23.911458333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "pie-section-5",
+      "prototype": "process",
+      "text": "Slice 05: 2.4%",
+      "pinX": 1.875,
+      "pinY": 22.505208333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#59a14f",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "pie-section-6",
+      "prototype": "process",
+      "text": "Slice 06: 2.9%",
+      "pinX": 1.875,
+      "pinY": 21.098958333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#edc948",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 17,
+      "mermaidId": "pie-section-7",
+      "prototype": "process",
+      "text": "Slice 07: 3.3%",
+      "pinX": 1.875,
+      "pinY": 19.692708333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#b07aa1",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 18,
+      "mermaidId": "pie-section-8",
+      "prototype": "process",
+      "text": "Slice 08: 3.8%",
+      "pinX": 1.875,
+      "pinY": 18.286458333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ff9da7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 19,
+      "mermaidId": "pie-section-9",
+      "prototype": "process",
+      "text": "Slice 09: 4.3%",
+      "pinX": 1.875,
+      "pinY": 16.880208333333332,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 20,
+      "mermaidId": "pie-section-10",
+      "prototype": "process",
+      "text": "Slice 10: 4.8%",
+      "pinX": 1.875,
+      "pinY": 15.473958333333334,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 21,
+      "mermaidId": "pie-section-11",
+      "prototype": "process",
+      "text": "Slice 11: 5.2%",
+      "pinX": 1.875,
+      "pinY": 14.067708333333334,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 22,
+      "mermaidId": "pie-section-12",
+      "prototype": "process",
+      "text": "Slice 12: 5.7%",
+      "pinX": 1.875,
+      "pinY": 12.661458333333334,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 23,
+      "mermaidId": "pie-section-13",
+      "prototype": "process",
+      "text": "Slice 13: 6.2%",
+      "pinX": 1.875,
+      "pinY": 11.255208333333334,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#59a14f",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 24,
+      "mermaidId": "pie-section-14",
+      "prototype": "process",
+      "text": "Slice 14: 6.7%",
+      "pinX": 1.875,
+      "pinY": 9.848958333333334,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#edc948",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 25,
+      "mermaidId": "pie-section-15",
+      "prototype": "process",
+      "text": "Slice 15: 7.1%",
+      "pinX": 1.875,
+      "pinY": 8.442708333333334,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#b07aa1",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 26,
+      "mermaidId": "pie-section-16",
+      "prototype": "process",
+      "text": "Slice 16: 7.6%",
+      "pinX": 1.875,
+      "pinY": 7.036458333333333,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ff9da7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 27,
+      "mermaidId": "pie-section-17",
+      "prototype": "process",
+      "text": "Slice 17: 8.1%",
+      "pinX": 1.875,
+      "pinY": 5.630208333333333,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 28,
+      "mermaidId": "pie-section-18",
+      "prototype": "process",
+      "text": "Slice 18: 8.6%",
+      "pinX": 1.875,
+      "pinY": 4.223958333333333,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 29,
+      "mermaidId": "pie-section-19",
+      "prototype": "process",
+      "text": "Slice 19: 9.0%",
+      "pinX": 1.875,
+      "pinY": 2.8177083333333335,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 30,
+      "mermaidId": "pie-section-20",
+      "prototype": "process",
+      "text": "Slice 20: 9.5%",
+      "pinX": 1.875,
+      "pinY": 1.4114583333333333,
+      "width": 1.5,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 31,
+      "edgeId": "pie-title-edge",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 29.25
+        },
+        {
+          "x": 1.875,
+          "y": 28.416666666666668
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "edgeId": "pie-order-1",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 27.84375
+        },
+        {
+          "x": 1.875,
+          "y": 27.010416666666668
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "edgeId": "pie-order-2",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 26.4375
+        },
+        {
+          "x": 1.875,
+          "y": 25.604166666666668
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "edgeId": "pie-order-3",
+      "fromShapeId": 13,
+      "toShapeId": 14,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 25.03125
+        },
+        {
+          "x": 1.875,
+          "y": 24.197916666666668
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "edgeId": "pie-order-4",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 23.625
+        },
+        {
+          "x": 1.875,
+          "y": 22.791666666666668
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "edgeId": "pie-order-5",
+      "fromShapeId": 15,
+      "toShapeId": 16,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 22.21875
+        },
+        {
+          "x": 1.875,
+          "y": 21.385416666666668
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "edgeId": "pie-order-6",
+      "fromShapeId": 16,
+      "toShapeId": 17,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 20.8125
+        },
+        {
+          "x": 1.875,
+          "y": 19.979166666666668
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "edgeId": "pie-order-7",
+      "fromShapeId": 17,
+      "toShapeId": 18,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 19.40625
+        },
+        {
+          "x": 1.875,
+          "y": 18.572916666666668
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "edgeId": "pie-order-8",
+      "fromShapeId": 18,
+      "toShapeId": 19,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 18
+        },
+        {
+          "x": 1.875,
+          "y": 17.166666666666668
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "edgeId": "pie-order-9",
+      "fromShapeId": 19,
+      "toShapeId": 20,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 16.59375
+        },
+        {
+          "x": 1.875,
+          "y": 15.760416666666666
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "edgeId": "pie-order-10",
+      "fromShapeId": 20,
+      "toShapeId": 21,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 15.1875
+        },
+        {
+          "x": 1.875,
+          "y": 14.354166666666666
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "edgeId": "pie-order-11",
+      "fromShapeId": 21,
+      "toShapeId": 22,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 13.78125
+        },
+        {
+          "x": 1.875,
+          "y": 12.947916666666666
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "edgeId": "pie-order-12",
+      "fromShapeId": 22,
+      "toShapeId": 23,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 12.375
+        },
+        {
+          "x": 1.875,
+          "y": 11.541666666666666
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "edgeId": "pie-order-13",
+      "fromShapeId": 23,
+      "toShapeId": 24,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 10.96875
+        },
+        {
+          "x": 1.875,
+          "y": 10.135416666666666
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "edgeId": "pie-order-14",
+      "fromShapeId": 24,
+      "toShapeId": 25,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 9.5625
+        },
+        {
+          "x": 1.875,
+          "y": 8.729166666666666
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "edgeId": "pie-order-15",
+      "fromShapeId": 25,
+      "toShapeId": 26,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 8.15625
+        },
+        {
+          "x": 1.875,
+          "y": 7.322916666666667
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "edgeId": "pie-order-16",
+      "fromShapeId": 26,
+      "toShapeId": 27,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 6.75
+        },
+        {
+          "x": 1.875,
+          "y": 5.916666666666667
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "edgeId": "pie-order-17",
+      "fromShapeId": 27,
+      "toShapeId": 28,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 5.34375
+        },
+        {
+          "x": 1.875,
+          "y": 4.510416666666667
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "edgeId": "pie-order-18",
+      "fromShapeId": 28,
+      "toShapeId": 29,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 3.9375
+        },
+        {
+          "x": 1.875,
+          "y": 3.1041666666666665
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "edgeId": "pie-order-19",
+      "fromShapeId": 29,
+      "toShapeId": 30,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 1.875,
+          "y": 2.53125
+        },
+        {
+          "x": 1.875,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

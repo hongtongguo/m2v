@@ -1,0 +1,170 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "E01",
+        "text": "E01",
+        "attributes": []
+      },
+      {
+        "id": "E02",
+        "text": "E02",
+        "attributes": []
+      },
+      {
+        "id": "E03",
+        "text": "E03",
+        "attributes": []
+      },
+      {
+        "id": "E04",
+        "text": "E04",
+        "attributes": []
+      },
+      {
+        "id": "E05",
+        "text": "E05",
+        "attributes": []
+      },
+      {
+        "id": "E06",
+        "text": "E06",
+        "attributes": []
+      },
+      {
+        "id": "E07",
+        "text": "E07",
+        "attributes": []
+      },
+      {
+        "id": "E08",
+        "text": "E08",
+        "attributes": []
+      },
+      {
+        "id": "E09",
+        "text": "E09",
+        "attributes": []
+      },
+      {
+        "id": "E10",
+        "text": "E10",
+        "attributes": []
+      },
+      {
+        "id": "E11",
+        "text": "E11",
+        "attributes": []
+      },
+      {
+        "id": "E12",
+        "text": "E12",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "E01",
+        "to": "E02",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-2",
+        "from": "E02",
+        "to": "E03",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-3",
+        "from": "E03",
+        "to": "E04",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-4",
+        "from": "E04",
+        "to": "E05",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-5",
+        "from": "E05",
+        "to": "E06",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-6",
+        "from": "E06",
+        "to": "E07",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-7",
+        "from": "E07",
+        "to": "E08",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-8",
+        "from": "E08",
+        "to": "E09",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-9",
+        "from": "E09",
+        "to": "E10",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-10",
+        "from": "E10",
+        "to": "E11",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-11",
+        "from": "E11",
+        "to": "E12",
+        "text": "next",
+        "fromCardinality": "one",
+        "toCardinality": "one",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "AUTHOR",
+      "text": "AUTHOR",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 271.5,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "BOOK",
+      "text": "BOOK",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 271.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "AUTHOR",
+      "to": "BOOK",
+      "text": "zeroOrMore contributes_to zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 334,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 334,
+            "y": 251
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 147
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 408.5,
+    "height": 318
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

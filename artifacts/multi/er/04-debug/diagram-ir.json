@@ -1,0 +1,30 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "AUTHOR",
+        "text": "AUTHOR",
+        "attributes": []
+      },
+      {
+        "id": "BOOK",
+        "text": "BOOK",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "AUTHOR",
+        "to": "BOOK",
+        "text": "contributes_to",
+        "fromCardinality": "zeroOrMore",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Square root",
+      "shape": "square",
+      "level": 0,
+      "children": [
+        {
+          "id": "Child",
+          "text": "Child",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Grandchild",
+              "text": "Grandchild",
+              "shape": "default",
+              "level": 2,
+              "children": [
+                {
+                  "id": "Great grandchild",
+                  "text": "Great grandchild",
+                  "shape": "default",
+                  "level": 3,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

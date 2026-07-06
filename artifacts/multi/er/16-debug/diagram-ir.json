@@ -1,0 +1,53 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "NODE",
+        "text": "NODE",
+        "attributes": []
+      },
+      {
+        "id": "TREE",
+        "text": "TREE",
+        "attributes": []
+      },
+      {
+        "id": "SNAPSHOT",
+        "text": "SNAPSHOT",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "NODE",
+        "to": "NODE",
+        "text": "children",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-2",
+        "from": "NODE",
+        "to": "TREE",
+        "text": "belongs_to",
+        "fromCardinality": "zeroOrMore",
+        "toCardinality": "one",
+        "identifying": true
+      },
+      {
+        "id": "relationship-3",
+        "from": "TREE",
+        "to": "SNAPSHOT",
+        "text": "captures",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

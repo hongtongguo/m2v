@@ -1,0 +1,262 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "source",
+      "text": "server\nSource",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 20,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "a",
+      "text": "server\nA",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 332,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "b",
+      "text": "server\nB",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 332,
+      "y": 432,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "c",
+      "text": "server\nC",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 332,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "d",
+      "text": "server\nD",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 332,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "e",
+      "text": "server\nE",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 332,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "hub",
+      "text": "",
+      "shape": "circle",
+      "style": {
+        "fill": "#333333",
+        "stroke": "#111111",
+        "textColor": "#ffffff"
+      },
+      "x": 228,
+      "y": 35.5,
+      "width": 24,
+      "height": 24
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "source",
+      "to": "hub",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 148,
+            "y": 47.5
+          },
+          "endPoint": {
+            "x": 228,
+            "y": 47.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-2",
+      "from": "hub",
+      "to": "a",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 252,
+            "y": 51.5
+          },
+          "endPoint": {
+            "x": 332,
+            "y": 354.5
+          },
+          "bendPoints": [
+            {
+              "x": 272,
+              "y": 51.5
+            },
+            {
+              "x": 272,
+              "y": 354.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edge-3",
+      "from": "hub",
+      "to": "b",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 252,
+            "y": 55.5
+          },
+          "endPoint": {
+            "x": 332,
+            "y": 459.5
+          },
+          "bendPoints": [
+            {
+              "x": 262,
+              "y": 55.5
+            },
+            {
+              "x": 262,
+              "y": 459.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edge-4",
+      "from": "hub",
+      "to": "c",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 252,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 332,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-5",
+      "from": "hub",
+      "to": "d",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 252,
+            "y": 43.5
+          },
+          "endPoint": {
+            "x": 332,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 292,
+              "y": 43.5
+            },
+            {
+              "x": 292,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edge-6",
+      "from": "hub",
+      "to": "e",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 252,
+            "y": 47.5
+          },
+          "endPoint": {
+            "x": 332,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 282,
+              "y": 47.5
+            },
+            {
+              "x": 282,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 469,
+    "height": 499
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

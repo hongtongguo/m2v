@@ -1,0 +1,121 @@
+{
+  "page": {
+    "width": 5.75,
+    "height": 3.6041666666666665
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "north",
+      "prototype": "process",
+      "text": "server\nNorth",
+      "pinX": 3.9583333333333335,
+      "pinY": 1.4114583333333333,
+      "width": 1.3333333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "south",
+      "prototype": "process",
+      "text": "server\nSouth",
+      "pinX": 1.7916666666666667,
+      "pinY": 1.4114583333333333,
+      "width": 1.3333333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "east",
+      "prototype": "process",
+      "text": "server\nEast",
+      "pinX": 1.7760416666666667,
+      "pinY": 2.1927083333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "west",
+      "prototype": "process",
+      "text": "server\nWest",
+      "pinX": 3.9114583333333335,
+      "pinY": 2.1927083333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "edge-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.2916666666666665,
+          "y": 1.315972222222222
+        },
+        {
+          "x": 2.4583333333333335,
+          "y": 1.315972222222222
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "edge-2",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 2.1927083333333335
+        },
+        {
+          "x": 3.2604166666666665,
+          "y": 2.1927083333333335
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "edge-3",
+      "fromShapeId": 11,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4583333333333335,
+          "y": 1.5069444444444444
+        },
+        {
+          "x": 3.2916666666666665,
+          "y": 1.5069444444444444
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

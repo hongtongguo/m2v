@@ -1,0 +1,36 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Unicode 世界",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "中文节点",
+          "text": "中文节点",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "验证 ✓",
+              "text": "验证 ✓",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Symbol ★",
+          "text": "Symbol ★",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

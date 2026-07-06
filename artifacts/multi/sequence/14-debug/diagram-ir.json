@@ -1,0 +1,101 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "fragment",
+        "id": "fragment-1",
+        "kind": "loop",
+        "label": "Outer retry",
+        "boundary": "start"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-2",
+        "kind": "alt",
+        "label": "Accepted",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "A",
+        "to": "B",
+        "text": "Submit",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-4",
+        "kind": "opt",
+        "label": "Audit",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-5",
+        "from": "B",
+        "to": "C",
+        "text": "Record",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-6",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-7",
+        "kind": "else",
+        "label": "Rejected",
+        "boundary": "section"
+      },
+      {
+        "type": "message",
+        "id": "message-8",
+        "from": "B",
+        "to": "A",
+        "text": "Reject",
+        "line": "dotted",
+        "arrow": "cross"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-9",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-10",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

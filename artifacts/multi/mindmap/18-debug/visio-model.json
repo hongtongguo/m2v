@@ -1,0 +1,297 @@
+{
+  "page": {
+    "width": 14.510416666666666,
+    "height": 5.010416666666667
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "root",
+      "prototype": "startEnd",
+      "text": "Uneven branches",
+      "pinX": 1.9166666666666667,
+      "pinY": 3.4557291666666665,
+      "width": 1.5833333333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "Short",
+      "prototype": "process",
+      "text": "Short",
+      "pinX": 4.192708333333333,
+      "pinY": 2.5052083333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "Medium",
+      "prototype": "process",
+      "text": "Medium",
+      "pinX": 4.192708333333333,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "Child",
+      "prototype": "process",
+      "text": "Child",
+      "pinX": 6.328125,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "Deep",
+      "prototype": "process",
+      "text": "Deep",
+      "pinX": 4.192708333333333,
+      "pinY": 3.5989583333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "One",
+      "prototype": "process",
+      "text": "One",
+      "pinX": 6.328125,
+      "pinY": 3.5989583333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "Two",
+      "prototype": "process",
+      "text": "Two",
+      "pinX": 8.463541666666666,
+      "pinY": 3.5989583333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 17,
+      "mermaidId": "Three",
+      "prototype": "process",
+      "text": "Three",
+      "pinX": 10.598958333333334,
+      "pinY": 3.5989583333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 18,
+      "mermaidId": "Four",
+      "prototype": "process",
+      "text": "Four",
+      "pinX": 12.734375,
+      "pinY": 3.5989583333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 19,
+      "edgeId": "mind-root-Short",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7083333333333335,
+          "y": 3.4557291666666665
+        },
+        {
+          "x": 2.9166666666666665,
+          "y": 3.4557291666666665
+        },
+        {
+          "x": 2.9166666666666665,
+          "y": 2.5052083333333335
+        },
+        {
+          "x": 3.5416666666666665,
+          "y": 2.5052083333333335
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "edgeId": "mind-root-Medium",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7083333333333335,
+          "y": 3.3125
+        },
+        {
+          "x": 2.8125,
+          "y": 3.3125
+        },
+        {
+          "x": 2.8125,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 3.5416666666666665,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "edgeId": "mind-Medium-Child",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.84375,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 5.677083333333333,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "edgeId": "mind-root-Deep",
+      "fromShapeId": 10,
+      "toShapeId": 14,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7083333333333335,
+          "y": 3.5989583333333335
+        },
+        {
+          "x": 3.5416666666666665,
+          "y": 3.5989583333333335
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "mind-Deep-One",
+      "fromShapeId": 14,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.84375,
+          "y": 3.5989583333333335
+        },
+        {
+          "x": 5.677083333333333,
+          "y": 3.5989583333333335
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "edgeId": "mind-One-Two",
+      "fromShapeId": 15,
+      "toShapeId": 16,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 6.979166666666667,
+          "y": 3.5989583333333335
+        },
+        {
+          "x": 7.8125,
+          "y": 3.5989583333333335
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "edgeId": "mind-Two-Three",
+      "fromShapeId": 16,
+      "toShapeId": 17,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 9.114583333333334,
+          "y": 3.5989583333333335
+        },
+        {
+          "x": 9.947916666666666,
+          "y": 3.5989583333333335
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "edgeId": "mind-Three-Four",
+      "fromShapeId": 17,
+      "toShapeId": 18,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 11.25,
+          "y": 3.5989583333333335
+        },
+        {
+          "x": 12.083333333333334,
+          "y": 3.5989583333333335
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

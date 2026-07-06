@@ -1,0 +1,61 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "api",
+      "text": "server\nPublic API",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 168,
+      "height": 55
+    },
+    {
+      "id": "db",
+      "text": "database\nPrimary DB",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 260,
+      "y": 12,
+      "width": 184,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "api",
+      "to": "db",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 180,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 260,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 456,
+    "height": 79
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

@@ -1,0 +1,210 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "edge",
+      "text": "Group\ncloud\nEdge Zone",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      },
+      "x": 12,
+      "y": 25.75,
+      "width": 200,
+      "height": 55
+    },
+    {
+      "id": "ingress",
+      "text": "internet\nIngress",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 497,
+      "y": 12,
+      "width": 160,
+      "height": 55
+    },
+    {
+      "id": "worker",
+      "text": "server\nWorker",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 841,
+      "y": 25.166666666666664,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "router",
+      "text": "",
+      "shape": "circle",
+      "style": {
+        "fill": "#333333",
+        "stroke": "#111111",
+        "textColor": "#ffffff"
+      },
+      "x": 737,
+      "y": 31.5,
+      "width": 24,
+      "height": 24
+    }
+  ],
+  "edges": [
+    {
+      "id": "contains-edge-ingress",
+      "from": "edge",
+      "to": "ingress",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 212,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 497,
+            "y": 39.5
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 292,
+        "y": 12.5
+      }
+    },
+    {
+      "id": "contains-edge-worker",
+      "from": "edge",
+      "to": "worker",
+      "text": "contains",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 212,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 841,
+            "y": 61.833333333333336
+          },
+          "bendPoints": [
+            {
+              "x": 222,
+              "y": 67
+            },
+            {
+              "x": 222,
+              "y": 88
+            },
+            {
+              "x": 771,
+              "y": 88
+            },
+            {
+              "x": 771,
+              "y": 61.833333333333336
+            }
+          ]
+        }
+      ],
+      "labelPosition": {
+        "x": 514.5,
+        "y": 91
+      }
+    },
+    {
+      "id": "contains-edge-router",
+      "from": "edge",
+      "to": "router",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 212,
+            "y": 53.25
+          },
+          "endPoint": {
+            "x": 737,
+            "y": 47.5
+          },
+          "bendPoints": [
+            {
+              "x": 232,
+              "y": 53.25
+            },
+            {
+              "x": 232,
+              "y": 77
+            },
+            {
+              "x": 667,
+              "y": 77
+            },
+            {
+              "x": 667,
+              "y": 47.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edge-1",
+      "from": "ingress",
+      "to": "router",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 657,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 737,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "edge-2",
+      "from": "router",
+      "to": "worker",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 761,
+            "y": 43.5
+          },
+          "endPoint": {
+            "x": 841,
+            "y": 43.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 989,
+    "height": 128
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

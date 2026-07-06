@@ -1,0 +1,44 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Shared child labels",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "Branch A",
+          "text": "Branch A",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Review",
+              "text": "Review",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Branch B",
+          "text": "Branch B",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Review-2",
+              "text": "Review",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "A",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "A-bottom",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B-bottom",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 344,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-A",
+      "from": "A",
+      "to": "A-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-B",
+      "from": "B",
+      "to": "B-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 344
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "A",
+      "to": "B",
+      "text": "Before blank line",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "B",
+      "to": "A",
+      "text": "After comment",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 212
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 444
+  },
+  "warnings": []
+}

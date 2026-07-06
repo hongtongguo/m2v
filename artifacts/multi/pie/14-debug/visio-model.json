@@ -1,0 +1,91 @@
+{
+  "page": {
+    "width": 5.416666666666667,
+    "height": 5.635416666666667
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "pie-title",
+      "prototype": "startEnd",
+      "text": "Very large values",
+      "pinX": 2.7083333333333335,
+      "pinY": 4.223958333333333,
+      "width": 1.75,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "pie-section-1",
+      "prototype": "process",
+      "text": "Primary: 9007199254740000 / 100.0%",
+      "pinX": 2.7083333333333335,
+      "pinY": 2.8177083333333335,
+      "width": 3.1666666666666665,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "pie-section-2",
+      "prototype": "process",
+      "text": "Secondary: 1000 / <0.000001%",
+      "pinX": 2.7083333333333335,
+      "pinY": 1.4114583333333333,
+      "width": 2.6666666666666665,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 13,
+      "edgeId": "pie-title-edge",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7083333333333335,
+          "y": 3.9375
+        },
+        {
+          "x": 2.7083333333333335,
+          "y": 3.1041666666666665
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "edgeId": "pie-order-1",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7083333333333335,
+          "y": 2.53125
+        },
+        {
+          "x": 2.7083333333333335,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

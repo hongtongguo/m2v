@@ -1,0 +1,154 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Twenty siblings",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "Child 01",
+          "text": "Child 01",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 02",
+          "text": "Child 02",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 03",
+          "text": "Child 03",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 04",
+          "text": "Child 04",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 05",
+          "text": "Child 05",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 06",
+          "text": "Child 06",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 07",
+          "text": "Child 07",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 08",
+          "text": "Child 08",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 09",
+          "text": "Child 09",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 10",
+          "text": "Child 10",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 11",
+          "text": "Child 11",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 12",
+          "text": "Child 12",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 13",
+          "text": "Child 13",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 14",
+          "text": "Child 14",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 15",
+          "text": "Child 15",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 16",
+          "text": "Child 16",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 17",
+          "text": "Child 17",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 18",
+          "text": "Child 18",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 19",
+          "text": "Child 19",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Child 20",
+          "text": "Child 20",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

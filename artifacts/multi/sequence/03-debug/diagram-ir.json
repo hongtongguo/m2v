@@ -1,0 +1,55 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "A",
+        "to": "B",
+        "text": "First",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "1"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "B",
+        "to": "C",
+        "text": "Second",
+        "line": "solid",
+        "arrow": "end",
+        "sequenceNumber": "2"
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "C",
+        "to": "A",
+        "text": "Done",
+        "line": "dotted",
+        "arrow": "end",
+        "sequenceNumber": "3"
+      }
+    ],
+    "warnings": []
+  }
+}

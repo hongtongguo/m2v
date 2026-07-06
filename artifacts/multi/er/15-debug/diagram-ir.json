@@ -1,0 +1,48 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "USER",
+        "text": "USER",
+        "attributes": []
+      },
+      {
+        "id": "MESSAGE",
+        "text": "MESSAGE",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "USER",
+        "to": "MESSAGE",
+        "text": "sends",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-2",
+        "from": "USER",
+        "to": "MESSAGE",
+        "text": "receives",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      },
+      {
+        "id": "relationship-3",
+        "from": "USER",
+        "to": "MESSAGE",
+        "text": "moderates",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

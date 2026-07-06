@@ -1,0 +1,145 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "R&D <Core>",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 25.75,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Encode & preserve",
+      "text": "Encode & preserve",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 117,
+      "width": 168,
+      "height": 55
+    },
+    {
+      "id": "Quotes \"and\" apostrophes",
+      "text": "Quotes \"and\" apostrophes",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 222,
+      "width": 224,
+      "height": 55
+    },
+    {
+      "id": "Greater > less <",
+      "text": "Greater > less <",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 160,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Encode & preserve",
+      "from": "root",
+      "to": "Encode & preserve",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 53.25
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 157,
+              "y": 53.25
+            },
+            {
+              "x": 157,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Quotes \"and\" apostrophes",
+      "from": "root",
+      "to": "Quotes \"and\" apostrophes",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 67
+            },
+            {
+              "x": 147,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Greater > less <",
+      "from": "root",
+      "to": "Greater > less <",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 453,
+    "height": 289
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

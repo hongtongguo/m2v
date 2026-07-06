@@ -1,0 +1,29 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [
+      {
+        "id": "platform",
+        "text": "Platform",
+        "icon": "cloud"
+      },
+      {
+        "id": "data",
+        "text": "Data",
+        "icon": "database",
+        "parentId": "platform"
+      }
+    ],
+    "services": [
+      {
+        "id": "warehouse",
+        "text": "Warehouse",
+        "icon": "disk",
+        "parentId": "data"
+      }
+    ],
+    "junctions": [],
+    "edges": [],
+    "warnings": []
+  }
+}

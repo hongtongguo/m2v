@@ -1,0 +1,61 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "client",
+      "text": "internet\nA Client With A Deliberately Long Display Name",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 320,
+      "height": 72
+    },
+    {
+      "id": "backend",
+      "text": "server\nAn Extremely Long Backend Processing Service Name",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 412,
+      "y": 12,
+      "width": 320,
+      "height": 72
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "from": "client",
+      "to": "backend",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 332,
+            "y": 48
+          },
+          "endPoint": {
+            "x": 412,
+            "y": 48
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 744,
+    "height": 96
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

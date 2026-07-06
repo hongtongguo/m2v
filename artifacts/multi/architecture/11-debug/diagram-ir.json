@@ -1,0 +1,16 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "standalone",
+        "text": "Standalone Service",
+        "icon": "server"
+      }
+    ],
+    "junctions": [],
+    "edges": [],
+    "warnings": []
+  }
+}

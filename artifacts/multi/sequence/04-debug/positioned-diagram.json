@@ -1,0 +1,228 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "A",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "A-bottom",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 654,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "B-bottom",
+      "text": "B",
+      "shape": "process",
+      "x": 340,
+      "y": 654,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "activation-2",
+      "text": "+",
+      "shape": "predefinedProcess",
+      "x": 407,
+      "y": 194,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    },
+    {
+      "id": "activation-4",
+      "text": "-",
+      "shape": "predefinedProcess",
+      "x": 407,
+      "y": 318,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    },
+    {
+      "id": "activation-5",
+      "text": "+",
+      "shape": "predefinedProcess",
+      "x": 147,
+      "y": 380,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    },
+    {
+      "id": "activation-7",
+      "text": "-",
+      "shape": "predefinedProcess",
+      "x": 147,
+      "y": 504,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-A",
+      "from": "A",
+      "to": "A-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 654
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-B",
+      "from": "B",
+      "to": "B-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 654
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "A",
+      "to": "B",
+      "text": "Start",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-3",
+      "from": "B",
+      "to": "A",
+      "text": "Finish",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 274
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 274
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-6",
+      "from": "A",
+      "to": "A",
+      "text": "Self work",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 460
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 492
+          },
+          "bendPoints": [
+            {
+              "x": 235,
+              "y": 460
+            },
+            {
+              "x": 235,
+              "y": 492
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 754
+  },
+  "warnings": []
+}

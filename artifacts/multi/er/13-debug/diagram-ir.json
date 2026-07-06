@@ -1,0 +1,51 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "AUDIT_EVENT",
+        "text": "AUDIT_EVENT",
+        "attributes": [
+          {
+            "type": "string",
+            "name": "globally_unique_event_identifier",
+            "keys": [
+              "PK"
+            ],
+            "comment": "long primary key description"
+          },
+          {
+            "type": "string",
+            "name": "actor_display_name",
+            "keys": [],
+            "comment": "human readable actor name"
+          },
+          {
+            "type": "string",
+            "name": "serialized_payload",
+            "keys": [],
+            "comment": "potentially long serialized content"
+          }
+        ]
+      },
+      {
+        "id": "EXTREMELY_LONG_AGGREGATE_ROOT_NAME",
+        "text": "EXTREMELY_LONG_AGGREGATE_ROOT_NAME",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "AUDIT_EVENT",
+        "to": "EXTREMELY_LONG_AGGREGATE_ROOT_NAME",
+        "text": "belongs_to_a_deliberately_long_relationship",
+        "fromCardinality": "zeroOrMore",
+        "toCardinality": "one",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

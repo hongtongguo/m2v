@@ -1,0 +1,47 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [
+      {
+        "id": "frontend",
+        "text": "Frontend Group",
+        "icon": "cloud"
+      },
+      {
+        "id": "backend",
+        "text": "Backend Group",
+        "icon": "cloud"
+      }
+    ],
+    "services": [
+      {
+        "id": "web",
+        "text": "Web",
+        "icon": "internet",
+        "parentId": "frontend"
+      },
+      {
+        "id": "api",
+        "text": "API",
+        "icon": "server",
+        "parentId": "backend"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "frontend",
+        "to": "backend",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "web",
+        "to": "api",
+        "arrow": "end"
+      }
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [
+      {
+        "id": "l1",
+        "text": "Level 1",
+        "icon": "cloud"
+      },
+      {
+        "id": "l2",
+        "text": "Level 2",
+        "icon": "server",
+        "parentId": "l1"
+      },
+      {
+        "id": "l3",
+        "text": "Level 3",
+        "icon": "database",
+        "parentId": "l2"
+      },
+      {
+        "id": "l4",
+        "text": "Level 4",
+        "icon": "disk",
+        "parentId": "l3"
+      }
+    ],
+    "services": [
+      {
+        "id": "leaf",
+        "text": "Leaf",
+        "icon": "server",
+        "parentId": "l4"
+      }
+    ],
+    "junctions": [],
+    "edges": [],
+    "warnings": []
+  }
+}

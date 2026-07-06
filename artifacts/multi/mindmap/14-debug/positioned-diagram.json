@@ -1,0 +1,229 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "国际化",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 30.333333333333336,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "中文：订单处理",
+      "text": "中文：订单处理",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 327,
+      "width": 130,
+      "height": 55
+    },
+    {
+      "id": "日本語：注文処理",
+      "text": "日本語：注文処理",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 432,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "한국어: 주문 처리",
+      "text": "한국어: 주문 처리",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Español: tramitación",
+      "text": "Español: tramitación",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 117,
+      "width": 192,
+      "height": 55
+    },
+    {
+      "id": "Русский: обработка",
+      "text": "Русский: обработка",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 222,
+      "width": 176,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-中文：订单处理",
+      "from": "root",
+      "to": "中文：订单处理",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 354.5
+          },
+          "bendPoints": [
+            {
+              "x": 157,
+              "y": 67
+            },
+            {
+              "x": 157,
+              "y": 354.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-日本語：注文処理",
+      "from": "root",
+      "to": "日本語：注文処理",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 76.16666666666666
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 459.5
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 76.16666666666666
+            },
+            {
+              "x": 147,
+              "y": 459.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-한국어: 주문 처리",
+      "from": "root",
+      "to": "한국어: 주문 처리",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Español: tramitación",
+      "from": "root",
+      "to": "Español: tramitación",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 48.66666666666667
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 177,
+              "y": 48.66666666666667
+            },
+            {
+              "x": 177,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Русский: обработка",
+      "from": "root",
+      "to": "Русский: обработка",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 249.5
+          },
+          "bendPoints": [
+            {
+              "x": 167,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 167,
+              "y": 249.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 421,
+    "height": 499
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

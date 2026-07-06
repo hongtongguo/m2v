@@ -1,0 +1,166 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "Left",
+      "text": "Left",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "Left-bottom",
+      "text": "Left",
+      "shape": "process",
+      "x": 80,
+      "y": 406,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "Right",
+      "text": "Right",
+      "shape": "process",
+      "x": 340,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "Right-bottom",
+      "text": "Right",
+      "shape": "process",
+      "x": 340,
+      "y": 406,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-Left",
+      "from": "Left",
+      "to": "Left-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 406
+          }
+        }
+      ]
+    },
+    {
+      "id": "lifeline-Right",
+      "from": "Right",
+      "to": "Right-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 406
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "Right",
+      "to": "Left",
+      "text": "Reverse declaration direction",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "Left",
+      "to": "Right",
+      "text": "Forward response",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 415,
+            "y": 212
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-3",
+      "from": "Right",
+      "to": "Left",
+      "text": "Reverse async",
+      "arrow": "open",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 415,
+            "y": 274
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 274
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 570,
+    "height": 506
+  },
+  "warnings": []
+}

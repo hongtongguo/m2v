@@ -1,0 +1,57 @@
+{
+  "page": {
+    "width": 9.75,
+    "height": 3
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "client",
+      "prototype": "process",
+      "text": "internet\nA Client With A Deliberately Long Display Name",
+      "pinX": 2.7916666666666665,
+      "pinY": 1.5,
+      "width": 3.3333333333333335,
+      "height": 0.75,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "backend",
+      "prototype": "process",
+      "text": "server\nAn Extremely Long Backend Processing Service Name",
+      "pinX": 6.958333333333333,
+      "pinY": 1.5,
+      "width": 3.3333333333333335,
+      "height": 0.75,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 12,
+      "edgeId": "edge-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.458333333333333,
+          "y": 1.5
+        },
+        {
+          "x": 5.291666666666667,
+          "y": 1.5
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

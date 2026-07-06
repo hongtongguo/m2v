@@ -1,0 +1,50 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "ACCOUNT",
+        "text": "ACCOUNT",
+        "attributes": [
+          {
+            "type": "string",
+            "name": "id",
+            "keys": [
+              "PK"
+            ]
+          },
+          {
+            "type": "string",
+            "name": "email",
+            "keys": [
+              "UK"
+            ]
+          },
+          {
+            "type": "datetime",
+            "name": "created_at",
+            "keys": []
+          }
+        ]
+      },
+      {
+        "id": "SESSION",
+        "text": "SESSION",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "ACCOUNT",
+        "to": "SESSION",
+        "text": "opens",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

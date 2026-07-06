@@ -1,0 +1,6 @@
+architecture-beta
+group outer(cloud)[Outer]
+group inner(server)[Inner] in outer
+service api(server)[API] in inner
+service db(database)[DB] in outer
+api:R --> L:db

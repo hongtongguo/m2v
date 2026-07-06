@@ -1,0 +1,8 @@
+architecture-beta
+service north(server)[North]
+service south(server)[South]
+service east(server)[East]
+service west(server)[West]
+north:B --> T:south
+east:L --> R:west
+south:T --> B:north

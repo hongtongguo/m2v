@@ -1,0 +1,68 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "pie-section-1",
+      "text": "Alpha: 25 / 25.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 168,
+      "height": 55
+    },
+    {
+      "id": "pie-section-2",
+      "text": "Beta: 75 / 75.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 16,
+      "y": 147,
+      "width": 160,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-order-1",
+      "from": "pie-section-1",
+      "to": "pie-section-2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 96,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 96,
+            "y": 147
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 192,
+    "height": 214
+  },
+  "warnings": [
+    {
+      "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+      "message": "Pie data is rendered as editable colored legend bars."
+    }
+  ],
+  "diagramType": "pie"
+}

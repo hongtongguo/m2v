@@ -1,0 +1,67 @@
+{
+  "page": {
+    "width": 7.822916666666667,
+    "height": 2.828125
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "PERSON",
+      "prototype": "predefinedProcess",
+      "text": "PERSON",
+      "pinX": 1.7760416666666667,
+      "pinY": 1.4166666666666667,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "PASSPORT",
+      "prototype": "predefinedProcess",
+      "text": "PASSPORT",
+      "pinX": 6.046875,
+      "pinY": 1.4166666666666667,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 12,
+      "edgeId": "relationship-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.4270833333333335,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 5.395833333333333,
+          "y": 1.4166666666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 13,
+      "edgeId": "relationship-1",
+      "text": "one has one",
+      "pinX": 3.7554166666666666,
+      "pinY": 1.2604166666666667,
+      "width": 0.99,
+      "height": 0.25
+    }
+  ]
+}

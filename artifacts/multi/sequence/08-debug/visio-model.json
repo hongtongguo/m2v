@@ -1,0 +1,227 @@
+{
+  "page": {
+    "width": 7.9375,
+    "height": 9.208333333333334
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "A",
+      "prototype": "process",
+      "text": "A",
+      "pinX": 2.6145833333333335,
+      "pinY": 7.53125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "A-bottom",
+      "prototype": "process",
+      "text": "A",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "B",
+      "prototype": "process",
+      "text": "B",
+      "pinX": 5.322916666666667,
+      "pinY": 7.53125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "B-bottom",
+      "prototype": "process",
+      "text": "B",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "fragment-1",
+      "prototype": "process",
+      "text": "alt: Success",
+      "pinX": 3.96875,
+      "pinY": 6.635416666666667,
+      "width": 4.895833333333333,
+      "height": 0.4375,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "fragment-3",
+      "prototype": "process",
+      "text": "else: Failure",
+      "pinX": 3.96875,
+      "pinY": 5.34375,
+      "width": 4.895833333333333,
+      "height": 0.4375,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "fragment-6",
+      "prototype": "process",
+      "text": "break: Circuit open",
+      "pinX": 3.96875,
+      "pinY": 4.052083333333333,
+      "width": 4.895833333333333,
+      "height": 0.4375,
+      "style": {
+        "fill": "#f1ecff",
+        "stroke": "#6a48a8"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 17,
+      "edgeId": "lifeline-A",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 7.270833333333333
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "lifeline-B",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 7.270833333333333
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "edgeId": "message-2",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 6
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 6
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "edgeId": "message-4",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "cross",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 4.708333333333333
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 4.708333333333333
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "message-7",
+      "fromShapeId": 12,
+      "toShapeId": 10,
+      "arrow": "cross",
+      "line": "normal",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 20,
+      "edgeId": "message-2",
+      "text": "Commit",
+      "pinX": 3.96875,
+      "pinY": 6.205,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 22,
+      "edgeId": "message-4",
+      "text": "Cancel",
+      "pinX": 3.96875,
+      "pinY": 4.913333333333333,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 24,
+      "edgeId": "message-7",
+      "text": "Stop",
+      "pinX": 3.96875,
+      "pinY": 3.6216666666666666,
+      "width": 0.75,
+      "height": 0.25
+    }
+  ]
+}

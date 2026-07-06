@@ -1,0 +1,50 @@
+%% 16 Energy Grid Balancing
+graph LR
+subgraph forecast[Energy Grid Balancing Intake]
+  S(Start Energy Grid Balancing)
+  A[/Capture forecast input/]
+  B[Normalize forecast details]
+  C{Enough context?}
+end
+subgraph dispatch[Energy Grid Balancing Decision]
+  D[(Lookup dispatch records)]
+  E[[Run dispatch policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph storage[Energy Grid Balancing Execution]
+  H[Prepare storage work]
+  I[Execute storage task]
+  J[/Publish storage evidence/]
+  K{Exception found?}
+end
+subgraph settle[Energy Grid Balancing Closure]
+  L[(Store settle state)]
+  M[[Notify settle owners]]
+  N[Audit settle outcome]
+  Z(Close Energy Grid Balancing)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#eef0ff,stroke:#4e5a9b,stroke-width:2,color:#111111
+style F fill:#fff4d6,stroke:#9a6500,stroke-width:3,color:#111111
+style G fill:#f6edff,stroke:#68449c,stroke-width:2,color:#111111
+style Z fill:#edf7f7,stroke:#236b6b,stroke-width:2,color:#111111

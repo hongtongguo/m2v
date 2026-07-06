@@ -1,0 +1,6 @@
+sequenceDiagram
+participant A as R&D <Client>
+participant B as API & Worker
+A->>B: Encode <request> & preserve "quotes"
+Note over A,B: XML-sensitive <>& characters
+B-->>A: Result > expected

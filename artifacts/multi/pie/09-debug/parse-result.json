@@ -1,0 +1,26 @@
+{
+  "type": "pie",
+  "value": {
+    "showData": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Visible",
+        "value": 2,
+        "percent": 40
+      },
+      {
+        "id": "section-2",
+        "label": "Hidden",
+        "value": 3,
+        "percent": 60
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

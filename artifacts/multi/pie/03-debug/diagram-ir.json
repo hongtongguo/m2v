@@ -1,0 +1,39 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Quarterly mix",
+    "showData": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Q1",
+        "value": 10,
+        "percent": 10
+      },
+      {
+        "id": "section-2",
+        "label": "Q2",
+        "value": 20,
+        "percent": 20
+      },
+      {
+        "id": "section-3",
+        "label": "Q3",
+        "value": 30,
+        "percent": 30
+      },
+      {
+        "id": "section-4",
+        "label": "Q4",
+        "value": 40,
+        "percent": 40
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

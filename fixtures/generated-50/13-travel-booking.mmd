@@ -1,0 +1,50 @@
+%% 13 Travel Booking
+graph TD
+subgraph search[Travel Booking Intake]
+  S(Start Travel Booking)
+  A[/Capture search input/]
+  B[Normalize search details]
+  C{Enough context?}
+end
+subgraph reserve[Travel Booking Decision]
+  D[(Lookup reserve records)]
+  E[[Run reserve policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph ticket[Travel Booking Execution]
+  H[Prepare ticket work]
+  I[Execute ticket task]
+  J[/Publish ticket evidence/]
+  K{Exception found?}
+end
+subgraph notify[Travel Booking Closure]
+  L[(Store notify state)]
+  M[[Notify notify owners]]
+  N[Audit notify outcome]
+  Z(Close Travel Booking)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style F fill:#f7f2e8,stroke:#7a5a20,stroke-width:3,color:#111111
+style G fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style Z fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111

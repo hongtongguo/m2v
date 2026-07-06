@@ -1,0 +1,50 @@
+%% 47 Construction RFI
+flowchart RL
+subgraph field[Construction RFI Intake]
+  S(Start Construction RFI)
+  A[/Capture field input/]
+  B[Normalize field details]
+  C{Enough context?}
+end
+subgraph design[Construction RFI Decision]
+  D[(Lookup design records)]
+  E[[Run design policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph cost[Construction RFI Execution]
+  H[Prepare cost work]
+  I[Execute cost task]
+  J[/Publish cost evidence/]
+  K{Exception found?}
+end
+subgraph answer[Construction RFI Closure]
+  L[(Store answer state)]
+  M[[Notify answer owners]]
+  N[Audit answer outcome]
+  Z(Close Construction RFI)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111
+style F fill:#e8f3ff,stroke:#1f5a94,stroke-width:3,color:#111111
+style G fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111
+style Z fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111

@@ -1,0 +1,47 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "Left",
+        "text": "Left",
+        "kind": "participant"
+      },
+      {
+        "id": "Right",
+        "text": "Right",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "message",
+        "id": "message-1",
+        "from": "Right",
+        "to": "Left",
+        "text": "Reverse declaration direction",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "Left",
+        "to": "Right",
+        "text": "Forward response",
+        "line": "dotted",
+        "arrow": "end"
+      },
+      {
+        "type": "message",
+        "id": "message-3",
+        "from": "Right",
+        "to": "Left",
+        "text": "Reverse async",
+        "line": "solid",
+        "arrow": "open"
+      }
+    ],
+    "warnings": []
+  }
+}

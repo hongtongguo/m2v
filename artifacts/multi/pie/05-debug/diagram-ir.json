@@ -1,0 +1,39 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Equal distribution",
+    "showData": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "A",
+        "value": 1,
+        "percent": 25
+      },
+      {
+        "id": "section-2",
+        "label": "B",
+        "value": 1,
+        "percent": 25
+      },
+      {
+        "id": "section-3",
+        "label": "C",
+        "value": 1,
+        "percent": 25
+      },
+      {
+        "id": "section-4",
+        "label": "D",
+        "value": 1,
+        "percent": 25
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

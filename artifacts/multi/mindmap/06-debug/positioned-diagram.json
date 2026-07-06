@@ -1,0 +1,251 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Project",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 30.33333333333333,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Planning",
+      "text": "Planning",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 231.16666666666666,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Scope",
+      "text": "Scope",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 422,
+      "y": 222,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Risks",
+      "text": "Risks",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 422,
+      "y": 327,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Delivery",
+      "text": "Delivery",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 21.166666666666664,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Build",
+      "text": "Build",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 422,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Verify",
+      "text": "Verify",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 422,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-Planning",
+      "from": "root",
+      "to": "Planning",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 258.66666666666663
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 67
+            },
+            {
+              "x": 147,
+              "y": 258.66666666666663
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-Planning-Scope",
+      "from": "Planning",
+      "to": "Scope",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 249.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 249.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-Planning-Risks",
+      "from": "Planning",
+      "to": "Risks",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 267.8333333333333
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 354.5
+          },
+          "bendPoints": [
+            {
+              "x": 352,
+              "y": 267.8333333333333
+            },
+            {
+              "x": 352,
+              "y": 354.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Delivery",
+      "from": "root",
+      "to": "Delivery",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 48.666666666666664
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 48.666666666666664
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-Delivery-Build",
+      "from": "Delivery",
+      "to": "Build",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 39.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-Delivery-Verify",
+      "from": "Delivery",
+      "to": "Verify",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 352,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 352,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 559,
+    "height": 394
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

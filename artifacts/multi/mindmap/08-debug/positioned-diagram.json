@@ -1,0 +1,135 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "root",
+      "text": "Unicode 世界",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      },
+      "x": 12,
+      "y": 21.166666666666664,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "中文节点",
+      "text": "中文节点",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "验证 ✓",
+      "text": "验证 ✓",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 422,
+      "y": 117,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "Symbol ★",
+      "text": "Symbol ★",
+      "shape": "process",
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      },
+      "x": 217,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "mind-root-中文节点",
+      "from": "root",
+      "to": "中文节点",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 57.833333333333336
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 144.5
+          },
+          "bendPoints": [
+            {
+              "x": 147,
+              "y": 57.833333333333336
+            },
+            {
+              "x": 147,
+              "y": 144.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mind-中文节点-验证 ✓",
+      "from": "中文节点",
+      "to": "验证 ✓",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 342,
+            "y": 144.5
+          },
+          "endPoint": {
+            "x": 422,
+            "y": 144.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-root-Symbol ★",
+      "from": "root",
+      "to": "Symbol ★",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 137,
+            "y": 39.5
+          },
+          "endPoint": {
+            "x": 217,
+            "y": 39.5
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 559,
+    "height": 184
+  },
+  "warnings": [],
+  "diagramType": "mindmap"
+}

@@ -1,0 +1,50 @@
+%% 39 Video Transcoding
+flowchart LR
+subgraph ingest[Video Transcoding Intake]
+  S(Start Video Transcoding)
+  A[/Capture ingest input/]
+  B[Normalize ingest details]
+  C{Enough context?}
+end
+subgraph probe[Video Transcoding Decision]
+  D[(Lookup probe records)]
+  E[[Run probe policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph encode[Video Transcoding Execution]
+  H[Prepare encode work]
+  I[Execute encode task]
+  J[/Publish encode evidence/]
+  K{Exception found?}
+end
+subgraph package[Video Transcoding Closure]
+  L[(Store package state)]
+  M[[Notify package owners]]
+  N[Audit package outcome]
+  Z(Close Video Transcoding)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111
+style F fill:#e8f3ff,stroke:#1f5a94,stroke-width:3,color:#111111
+style G fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111
+style Z fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111

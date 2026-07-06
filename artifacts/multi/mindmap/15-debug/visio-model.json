@@ -1,0 +1,377 @@
+{
+  "page": {
+    "width": 8.1875,
+    "height": 7.197916666666667
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "root",
+      "prototype": "startEnd",
+      "text": "Duplicate stress",
+      "pinX": 1.9583333333333333,
+      "pinY": 5.595486111111111,
+      "width": 1.6666666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "Branch 1",
+      "prototype": "process",
+      "text": "Branch 1",
+      "pinX": 4.276041666666667,
+      "pinY": 2.5052083333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "Same",
+      "prototype": "process",
+      "text": "Same",
+      "pinX": 6.411458333333333,
+      "pinY": 2.5052083333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "Branch 2",
+      "prototype": "process",
+      "text": "Branch 2",
+      "pinX": 4.276041666666667,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "Same-2",
+      "prototype": "process",
+      "text": "Same",
+      "pinX": 6.411458333333333,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 15,
+      "mermaidId": "Branch 3",
+      "prototype": "process",
+      "text": "Branch 3",
+      "pinX": 4.276041666666667,
+      "pinY": 5.786458333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 16,
+      "mermaidId": "Same-3",
+      "prototype": "process",
+      "text": "Same",
+      "pinX": 6.411458333333333,
+      "pinY": 5.786458333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 17,
+      "mermaidId": "Branch 4",
+      "prototype": "process",
+      "text": "Branch 4",
+      "pinX": 4.276041666666667,
+      "pinY": 4.692708333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 18,
+      "mermaidId": "Same-4",
+      "prototype": "process",
+      "text": "Same",
+      "pinX": 6.411458333333333,
+      "pinY": 4.692708333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 19,
+      "mermaidId": "Branch 5",
+      "prototype": "process",
+      "text": "Branch 5",
+      "pinX": 4.276041666666667,
+      "pinY": 3.5989583333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 20,
+      "mermaidId": "Same-5",
+      "prototype": "process",
+      "text": "Same",
+      "pinX": 6.411458333333333,
+      "pinY": 3.5989583333333335,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 21,
+      "edgeId": "mind-root-Branch 1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7916666666666665,
+          "y": 5.5
+        },
+        {
+          "x": 3,
+          "y": 5.5
+        },
+        {
+          "x": 3,
+          "y": 2.5052083333333335
+        },
+        {
+          "x": 3.625,
+          "y": 2.5052083333333335
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "edgeId": "mind-Branch 1-Same",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.927083333333333,
+          "y": 2.5052083333333335
+        },
+        {
+          "x": 5.760416666666667,
+          "y": 2.5052083333333335
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "mind-root-Branch 2",
+      "fromShapeId": 10,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7916666666666665,
+          "y": 5.404513888888889
+        },
+        {
+          "x": 2.8958333333333335,
+          "y": 5.404513888888889
+        },
+        {
+          "x": 2.8958333333333335,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 3.625,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "edgeId": "mind-Branch 2-Same-2",
+      "fromShapeId": 13,
+      "toShapeId": 14,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.927083333333333,
+          "y": 1.4114583333333333
+        },
+        {
+          "x": 5.760416666666667,
+          "y": 1.4114583333333333
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "edgeId": "mind-root-Branch 3",
+      "fromShapeId": 10,
+      "toShapeId": 15,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7916666666666665,
+          "y": 5.786458333333333
+        },
+        {
+          "x": 3.625,
+          "y": 5.786458333333333
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "edgeId": "mind-Branch 3-Same-3",
+      "fromShapeId": 15,
+      "toShapeId": 16,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.927083333333333,
+          "y": 5.786458333333333
+        },
+        {
+          "x": 5.760416666666667,
+          "y": 5.786458333333333
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "edgeId": "mind-root-Branch 4",
+      "fromShapeId": 10,
+      "toShapeId": 17,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7916666666666665,
+          "y": 5.690972222222221
+        },
+        {
+          "x": 3.2083333333333335,
+          "y": 5.690972222222221
+        },
+        {
+          "x": 3.2083333333333335,
+          "y": 4.692708333333333
+        },
+        {
+          "x": 3.625,
+          "y": 4.692708333333333
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "edgeId": "mind-Branch 4-Same-4",
+      "fromShapeId": 17,
+      "toShapeId": 18,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.927083333333333,
+          "y": 4.692708333333333
+        },
+        {
+          "x": 5.760416666666667,
+          "y": 4.692708333333333
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "edgeId": "mind-root-Branch 5",
+      "fromShapeId": 10,
+      "toShapeId": 19,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.7916666666666665,
+          "y": 5.595486111111111
+        },
+        {
+          "x": 3.1041666666666665,
+          "y": 5.595486111111111
+        },
+        {
+          "x": 3.1041666666666665,
+          "y": 3.5989583333333335
+        },
+        {
+          "x": 3.625,
+          "y": 3.5989583333333335
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "edgeId": "mind-Branch 5-Same-5",
+      "fromShapeId": 19,
+      "toShapeId": 20,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.927083333333333,
+          "y": 3.5989583333333335
+        },
+        {
+          "x": 5.760416666666667,
+          "y": 3.5989583333333335
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

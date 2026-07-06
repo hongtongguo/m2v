@@ -1,0 +1,34 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "producer",
+        "text": "Producer",
+        "icon": "server"
+      },
+      {
+        "id": "broker",
+        "text": "Broker",
+        "icon": "queue"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "producer",
+        "to": "broker",
+        "arrow": "end"
+      },
+      {
+        "id": "edge-2",
+        "from": "broker",
+        "to": "producer",
+        "arrow": "none"
+      }
+    ],
+    "warnings": []
+  }
+}

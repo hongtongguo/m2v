@@ -1,0 +1,694 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "pie-title",
+      "text": "Twenty slices",
+      "shape": "startEnd",
+      "style": {
+        "fill": "#ffffff",
+        "stroke": "#444444"
+      },
+      "x": 16,
+      "y": 12,
+      "width": 136,
+      "height": 55
+    },
+    {
+      "id": "pie-section-1",
+      "text": "Slice 01: 0.5%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 147,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-2",
+      "text": "Slice 02: 1.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 282,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-3",
+      "text": "Slice 03: 1.4%",
+      "shape": "process",
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 417,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-4",
+      "text": "Slice 04: 1.9%",
+      "shape": "process",
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 552,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-5",
+      "text": "Slice 05: 2.4%",
+      "shape": "process",
+      "style": {
+        "fill": "#59a14f",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 687,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-6",
+      "text": "Slice 06: 2.9%",
+      "shape": "process",
+      "style": {
+        "fill": "#edc948",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 822,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-7",
+      "text": "Slice 07: 3.3%",
+      "shape": "process",
+      "style": {
+        "fill": "#b07aa1",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 957,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-8",
+      "text": "Slice 08: 3.8%",
+      "shape": "process",
+      "style": {
+        "fill": "#ff9da7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1092,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-9",
+      "text": "Slice 09: 4.3%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1227,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-10",
+      "text": "Slice 10: 4.8%",
+      "shape": "process",
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1362,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-11",
+      "text": "Slice 11: 5.2%",
+      "shape": "process",
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1497,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-12",
+      "text": "Slice 12: 5.7%",
+      "shape": "process",
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1632,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-13",
+      "text": "Slice 13: 6.2%",
+      "shape": "process",
+      "style": {
+        "fill": "#59a14f",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1767,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-14",
+      "text": "Slice 14: 6.7%",
+      "shape": "process",
+      "style": {
+        "fill": "#edc948",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 1902,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-15",
+      "text": "Slice 15: 7.1%",
+      "shape": "process",
+      "style": {
+        "fill": "#b07aa1",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 2037,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-16",
+      "text": "Slice 16: 7.6%",
+      "shape": "process",
+      "style": {
+        "fill": "#ff9da7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 2172,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-17",
+      "text": "Slice 17: 8.1%",
+      "shape": "process",
+      "style": {
+        "fill": "#4e79a7",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 2307,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-18",
+      "text": "Slice 18: 8.6%",
+      "shape": "process",
+      "style": {
+        "fill": "#f28e2b",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 2442,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-19",
+      "text": "Slice 19: 9.0%",
+      "shape": "process",
+      "style": {
+        "fill": "#e15759",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 2577,
+      "width": 144,
+      "height": 55
+    },
+    {
+      "id": "pie-section-20",
+      "text": "Slice 20: 9.5%",
+      "shape": "process",
+      "style": {
+        "fill": "#76b7b2",
+        "stroke": "#ffffff",
+        "textColor": "#ffffff"
+      },
+      "x": 12,
+      "y": 2712,
+      "width": 144,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "pie-title-edge",
+      "from": "pie-title",
+      "to": "pie-section-1",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 147
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-1",
+      "from": "pie-section-1",
+      "to": "pie-section-2",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 202
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 282
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-2",
+      "from": "pie-section-2",
+      "to": "pie-section-3",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 337
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 417
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-3",
+      "from": "pie-section-3",
+      "to": "pie-section-4",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 472
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 552
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-4",
+      "from": "pie-section-4",
+      "to": "pie-section-5",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 607
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 687
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-5",
+      "from": "pie-section-5",
+      "to": "pie-section-6",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 742
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 822
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-6",
+      "from": "pie-section-6",
+      "to": "pie-section-7",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 877
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 957
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-7",
+      "from": "pie-section-7",
+      "to": "pie-section-8",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1012
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 1092
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-8",
+      "from": "pie-section-8",
+      "to": "pie-section-9",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1147
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 1227
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-9",
+      "from": "pie-section-9",
+      "to": "pie-section-10",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1282
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 1362
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-10",
+      "from": "pie-section-10",
+      "to": "pie-section-11",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1417
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 1497
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-11",
+      "from": "pie-section-11",
+      "to": "pie-section-12",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1552
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 1632
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-12",
+      "from": "pie-section-12",
+      "to": "pie-section-13",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1687
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 1767
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-13",
+      "from": "pie-section-13",
+      "to": "pie-section-14",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1822
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 1902
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-14",
+      "from": "pie-section-14",
+      "to": "pie-section-15",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 1957
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 2037
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-15",
+      "from": "pie-section-15",
+      "to": "pie-section-16",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 2092
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 2172
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-16",
+      "from": "pie-section-16",
+      "to": "pie-section-17",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 2227
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 2307
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-17",
+      "from": "pie-section-17",
+      "to": "pie-section-18",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 2362
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 2442
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-18",
+      "from": "pie-section-18",
+      "to": "pie-section-19",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 2497
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 2577
+          }
+        }
+      ]
+    },
+    {
+      "id": "pie-order-19",
+      "from": "pie-section-19",
+      "to": "pie-section-20",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 84,
+            "y": 2632
+          },
+          "endPoint": {
+            "x": 84,
+            "y": 2712
+          }
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 168,
+    "height": 2779
+  },
+  "warnings": [
+    {
+      "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+      "message": "Pie data is rendered as editable colored legend bars."
+    }
+  ],
+  "diagramType": "pie"
+}

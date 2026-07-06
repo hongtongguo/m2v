@@ -1,0 +1,75 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Uneven branches",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "Short",
+          "text": "Short",
+          "shape": "default",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Medium",
+          "text": "Medium",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "Child",
+              "text": "Child",
+              "shape": "default",
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "Deep",
+          "text": "Deep",
+          "shape": "default",
+          "level": 1,
+          "children": [
+            {
+              "id": "One",
+              "text": "One",
+              "shape": "default",
+              "level": 2,
+              "children": [
+                {
+                  "id": "Two",
+                  "text": "Two",
+                  "shape": "default",
+                  "level": 3,
+                  "children": [
+                    {
+                      "id": "Three",
+                      "text": "Three",
+                      "shape": "default",
+                      "level": 4,
+                      "children": [
+                        {
+                          "id": "Four",
+                          "text": "Four",
+                          "shape": "default",
+                          "level": 5,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

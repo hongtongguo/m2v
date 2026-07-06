@@ -1,0 +1,50 @@
+%% 06 IoT Firmware Rollout
+flowchart RL
+subgraph fleet[IoT Firmware Rollout Intake]
+  S(Start IoT Firmware Rollout)
+  A[/Capture fleet input/]
+  B[Normalize fleet details]
+  C{Enough context?}
+end
+subgraph canary[IoT Firmware Rollout Decision]
+  D[(Lookup canary records)]
+  E[[Run canary policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph metrics[IoT Firmware Rollout Execution]
+  H[Prepare metrics work]
+  I[Execute metrics task]
+  J[/Publish metrics evidence/]
+  K{Exception found?}
+end
+subgraph rollback[IoT Firmware Rollout Closure]
+  L[(Store rollback state)]
+  M[[Notify rollback owners]]
+  N[Audit rollback outcome]
+  Z(Close IoT Firmware Rollout)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#edf7f7,stroke:#236b6b,stroke-width:2,color:#111111
+style F fill:#eef0ff,stroke:#4e5a9b,stroke-width:3,color:#111111
+style G fill:#fff4d6,stroke:#9a6500,stroke-width:2,color:#111111
+style Z fill:#f6edff,stroke:#68449c,stroke-width:2,color:#111111

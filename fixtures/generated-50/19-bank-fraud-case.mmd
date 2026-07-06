@@ -1,0 +1,50 @@
+%% 19 Bank Fraud Case
+graph TD
+subgraph trigger[Bank Fraud Case Intake]
+  S(Start Bank Fraud Case)
+  A[/Capture trigger input/]
+  B[Normalize trigger details]
+  C{Enough context?}
+end
+subgraph score[Bank Fraud Case Decision]
+  D[(Lookup score records)]
+  E[[Run score policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph case[Bank Fraud Case Execution]
+  H[Prepare case work]
+  I[Execute case task]
+  J[/Publish case evidence/]
+  K{Exception found?}
+end
+subgraph action[Bank Fraud Case Closure]
+  L[(Store action state)]
+  M[[Notify action owners]]
+  N[Audit action outcome]
+  Z(Close Bank Fraud Case)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8faef,stroke:#2a6f3f,stroke-width:2,color:#111111
+style F fill:#ffecec,stroke:#9b3434,stroke-width:3,color:#111111
+style G fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111
+style Z fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111

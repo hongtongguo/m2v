@@ -1,0 +1,181 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "A",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "A-bottom",
+      "text": "A",
+      "shape": "process",
+      "x": 80,
+      "y": 468,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-A",
+      "from": "A",
+      "to": "A-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 468
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-1",
+      "from": "A",
+      "to": "A",
+      "text": "Solid self",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 150
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 182
+          },
+          "bendPoints": [
+            {
+              "x": 235,
+              "y": 150
+            },
+            {
+              "x": 235,
+              "y": 182
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "A",
+      "to": "A",
+      "text": "Dotted self",
+      "arrow": "end",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 244
+          },
+          "bendPoints": [
+            {
+              "x": 235,
+              "y": 212
+            },
+            {
+              "x": 235,
+              "y": 244
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "message-3",
+      "from": "A",
+      "to": "A",
+      "text": "Cross self",
+      "arrow": "cross",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 274
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 306
+          },
+          "bendPoints": [
+            {
+              "x": 235,
+              "y": 274
+            },
+            {
+              "x": 235,
+              "y": 306
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "message-4",
+      "from": "A",
+      "to": "A",
+      "text": "Open self",
+      "arrow": "open",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 336
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 368
+          },
+          "bendPoints": [
+            {
+              "x": 235,
+              "y": 336
+            },
+            {
+              "x": 235,
+              "y": 368
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 310,
+    "height": 568
+  },
+  "warnings": []
+}

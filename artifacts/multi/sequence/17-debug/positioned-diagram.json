@@ -1,0 +1,173 @@
+{
+  "diagramType": "sequenceDiagram",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "Worker",
+      "text": "Worker",
+      "shape": "process",
+      "x": 80,
+      "y": 40,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "Worker-bottom",
+      "text": "Worker",
+      "shape": "process",
+      "x": 80,
+      "y": 592,
+      "width": 150,
+      "height": 50,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": "activation-1",
+      "text": "+",
+      "shape": "predefinedProcess",
+      "x": 147,
+      "y": 132,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    },
+    {
+      "id": "activation-3",
+      "text": "+",
+      "shape": "predefinedProcess",
+      "x": 147,
+      "y": 256,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    },
+    {
+      "id": "activation-5",
+      "text": "-",
+      "shape": "predefinedProcess",
+      "x": 147,
+      "y": 380,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    },
+    {
+      "id": "activation-6",
+      "text": "-",
+      "shape": "predefinedProcess",
+      "x": 147,
+      "y": 442,
+      "width": 16,
+      "height": 42,
+      "style": {
+        "fill": "#e6f4ea",
+        "stroke": "#287a3d"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "lifeline-Worker",
+      "from": "Worker",
+      "to": "Worker-bottom",
+      "arrow": "none",
+      "line": "dotted",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 90
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 592
+          }
+        }
+      ]
+    },
+    {
+      "id": "message-2",
+      "from": "Worker",
+      "to": "Worker",
+      "text": "Phase one",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 212
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 244
+          },
+          "bendPoints": [
+            {
+              "x": 235,
+              "y": 212
+            },
+            {
+              "x": 235,
+              "y": 244
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "message-4",
+      "from": "Worker",
+      "to": "Worker",
+      "text": "Phase two",
+      "arrow": "end",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 155,
+            "y": 336
+          },
+          "endPoint": {
+            "x": 155,
+            "y": 368
+          },
+          "bendPoints": [
+            {
+              "x": 235,
+              "y": 336
+            },
+            {
+              "x": 235,
+              "y": 368
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 310,
+    "height": 692
+  },
+  "warnings": []
+}

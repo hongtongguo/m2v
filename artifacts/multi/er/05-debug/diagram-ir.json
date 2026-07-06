@@ -1,0 +1,30 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "PARENT",
+        "text": "PARENT",
+        "attributes": []
+      },
+      {
+        "id": "CHILD",
+        "text": "CHILD",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "PARENT",
+        "to": "CHILD",
+        "text": "raises",
+        "fromCardinality": "one",
+        "toCardinality": "oneOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

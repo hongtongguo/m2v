@@ -1,0 +1,28 @@
+{
+  "type": "architecture-beta",
+  "value": {
+    "groups": [],
+    "services": [
+      {
+        "id": "east",
+        "text": "East",
+        "icon": "server"
+      },
+      {
+        "id": "west",
+        "text": "West",
+        "icon": "server"
+      }
+    ],
+    "junctions": [],
+    "edges": [
+      {
+        "id": "edge-1",
+        "from": "east",
+        "to": "west",
+        "arrow": "both"
+      }
+    ],
+    "warnings": []
+  }
+}

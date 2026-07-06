@@ -1,0 +1,50 @@
+%% 33 Newsroom Breaking Story
+flowchart TB
+subgraph tip[Newsroom Breaking Story Intake]
+  S(Start Newsroom Breaking Story)
+  A[/Capture tip input/]
+  B[Normalize tip details]
+  C{Enough context?}
+end
+subgraph verify[Newsroom Breaking Story Decision]
+  D[(Lookup verify records)]
+  E[[Run verify policy]]
+  F{Policy passed?}
+  G((Escalation point))
+end
+subgraph write[Newsroom Breaking Story Execution]
+  H[Prepare write work]
+  I[Execute write task]
+  J[/Publish write evidence/]
+  K{Exception found?}
+end
+subgraph update[Newsroom Breaking Story Closure]
+  L[(Store update state)]
+  M[[Notify update owners]]
+  N[Audit update outcome]
+  Z(Close Newsroom Breaking Story)
+end
+S --> A
+A -- raw event --> B
+B --> C
+C -- yes --> D
+C -.-> G
+G ==> B
+D --> E
+E -- score --> F
+F -- approved --> H
+F -- rejected --> M
+H --> I
+I --> J
+J --> K
+K -- no --> L
+K -- yes --> G
+L <--> M
+M --> N
+N --> Z
+A --- D
+E -.-> N
+style S fill:#e8f3ff,stroke:#1f5a94,stroke-width:2,color:#111111
+style F fill:#e8faef,stroke:#2a6f3f,stroke-width:3,color:#111111
+style G fill:#ffecec,stroke:#9b3434,stroke-width:2,color:#111111
+style Z fill:#f7f2e8,stroke:#7a5a20,stroke-width:2,color:#111111

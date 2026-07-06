@@ -1,0 +1,137 @@
+{
+  "page": {
+    "width": 8.583333333333334,
+    "height": 5.59375
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "root",
+      "prototype": "startEnd",
+      "text": "Long multilingual text",
+      "pinX": 2.2083333333333335,
+      "pinY": 4.0390625,
+      "width": 2.1666666666666665,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#ffe0b2",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+      "prototype": "process",
+      "text": "This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+      "pinX": 5.791666666666667,
+      "pinY": 2.8854166666666665,
+      "width": 3.3333333333333335,
+      "height": 0.9791666666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+      "prototype": "process",
+      "text": "这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+      "pinX": 5.791666666666667,
+      "pinY": 1.5,
+      "width": 3.3333333333333335,
+      "height": 0.75,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "Final short node",
+      "prototype": "process",
+      "text": "Final short node",
+      "pinX": 4.958333333333333,
+      "pinY": 4.182291666666667,
+      "width": 1.6666666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#eef5ff",
+        "stroke": "#506784"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "mind-root-This child contains a deliberately long English sentence intended to exercise wrapping and page sizing",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.2916666666666665,
+          "y": 4.0390625
+        },
+        {
+          "x": 3.5,
+          "y": 4.0390625
+        },
+        {
+          "x": 3.5,
+          "y": 2.8854166666666665
+        },
+        {
+          "x": 4.125,
+          "y": 2.8854166666666665
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "edgeId": "mind-root-这是一个用于验证长文本换行、页面边界以及中文字体渲染是否稳定的节点",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.2916666666666665,
+          "y": 3.8958333333333335
+        },
+        {
+          "x": 3.3958333333333335,
+          "y": 3.8958333333333335
+        },
+        {
+          "x": 3.3958333333333335,
+          "y": 1.5
+        },
+        {
+          "x": 4.125,
+          "y": 1.5
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "mind-root-Final short node",
+      "fromShapeId": 10,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.2916666666666665,
+          "y": 4.182291666666667
+        },
+        {
+          "x": 4.125,
+          "y": 4.182291666666667
+        }
+      ]
+    }
+  ],
+  "labels": []
+}

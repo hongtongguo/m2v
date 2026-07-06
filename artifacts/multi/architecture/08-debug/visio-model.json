@@ -1,0 +1,209 @@
+{
+  "page": {
+    "width": 12.302083333333334,
+    "height": 3.3333333333333335
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "edge",
+      "prototype": "predefinedProcess",
+      "text": "Group\ncloud\nEdge Zone",
+      "pinX": 2.1666666666666665,
+      "pinY": 1.7786458333333333,
+      "width": 2.0833333333333335,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f0f0f0",
+        "stroke": "#666666"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "ingress",
+      "prototype": "process",
+      "text": "internet\nIngress",
+      "pinX": 7.010416666666667,
+      "pinY": 1.921875,
+      "width": 1.6666666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "worker",
+      "prototype": "process",
+      "text": "server\nWorker",
+      "pinX": 10.46875,
+      "pinY": 1.7847222222222223,
+      "width": 1.4166666666666667,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "router",
+      "prototype": "circle",
+      "text": "",
+      "pinX": 8.802083333333334,
+      "pinY": 1.8802083333333333,
+      "width": 0.25,
+      "height": 0.25,
+      "style": {
+        "fill": "#333333",
+        "stroke": "#111111",
+        "textColor": "#ffffff"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 14,
+      "edgeId": "contains-edge-ingress",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 3.2083333333333335,
+          "y": 1.921875
+        },
+        {
+          "x": 6.177083333333333,
+          "y": 1.921875
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "contains-edge-worker",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 3.2083333333333335,
+          "y": 1.6354166666666667
+        },
+        {
+          "x": 3.3125,
+          "y": 1.6354166666666667
+        },
+        {
+          "x": 3.3125,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 9.03125,
+          "y": 1.4166666666666667
+        },
+        {
+          "x": 9.03125,
+          "y": 1.689236111111111
+        },
+        {
+          "x": 9.760416666666666,
+          "y": 1.689236111111111
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "edgeId": "contains-edge-router",
+      "fromShapeId": 10,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 3.2083333333333335,
+          "y": 1.7786458333333333
+        },
+        {
+          "x": 3.4166666666666665,
+          "y": 1.7786458333333333
+        },
+        {
+          "x": 3.4166666666666665,
+          "y": 1.53125
+        },
+        {
+          "x": 7.947916666666667,
+          "y": 1.53125
+        },
+        {
+          "x": 7.947916666666667,
+          "y": 1.8385416666666667
+        },
+        {
+          "x": 8.677083333333334,
+          "y": 1.8385416666666667
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "edgeId": "edge-1",
+      "fromShapeId": 11,
+      "toShapeId": 13,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 7.84375,
+          "y": 1.921875
+        },
+        {
+          "x": 8.677083333333334,
+          "y": 1.921875
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "edgeId": "edge-2",
+      "fromShapeId": 13,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 8.927083333333334,
+          "y": 1.8802083333333333
+        },
+        {
+          "x": 9.760416666666666,
+          "y": 1.8802083333333333
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 15,
+      "edgeId": "contains-edge-ingress",
+      "text": "contains",
+      "pinX": 4.416666666666667,
+      "pinY": 2.078125,
+      "width": 0.75,
+      "height": 0.25
+    },
+    {
+      "id": 17,
+      "edgeId": "contains-edge-worker",
+      "text": "contains",
+      "pinX": 6.734375,
+      "pinY": 1.2604166666666667,
+      "width": 0.75,
+      "height": 0.25
+    }
+  ]
+}

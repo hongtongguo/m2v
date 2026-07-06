@@ -1,0 +1,27 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "中文分布",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "成功",
+        "value": 88,
+        "percent": 88
+      },
+      {
+        "id": "section-2",
+        "label": "失败",
+        "value": 12,
+        "percent": 12
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

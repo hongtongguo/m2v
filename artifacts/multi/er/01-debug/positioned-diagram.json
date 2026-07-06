@@ -1,0 +1,66 @@
+{
+  "direction": "TD",
+  "nodes": [
+    {
+      "id": "CUSTOMER",
+      "text": "CUSTOMER",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 151.5,
+      "y": 12,
+      "width": 125,
+      "height": 55
+    },
+    {
+      "id": "ORDER",
+      "text": "ORDER",
+      "shape": "predefinedProcess",
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      },
+      "x": 151.5,
+      "y": 251,
+      "width": 125,
+      "height": 55
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship-1",
+      "from": "CUSTOMER",
+      "to": "ORDER",
+      "text": "one places zeroOrMore",
+      "arrow": "none",
+      "line": "normal",
+      "sections": [
+        {
+          "startPoint": {
+            "x": 214,
+            "y": 67
+          },
+          "endPoint": {
+            "x": 214,
+            "y": 251
+          }
+        }
+      ],
+      "labelPosition": {
+        "x": 12,
+        "y": 147
+      }
+    }
+  ],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 288.5,
+    "height": 318
+  },
+  "warnings": [],
+  "diagramType": "erDiagram"
+}

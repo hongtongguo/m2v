@@ -1,0 +1,28 @@
+{
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "standalone",
+      "text": "server\nStandalone Service",
+      "shape": "process",
+      "style": {
+        "fill": "#e9f5ff",
+        "stroke": "#21618c"
+      },
+      "x": 12,
+      "y": 12,
+      "width": 232,
+      "height": 55
+    }
+  ],
+  "edges": [],
+  "subgraphs": [],
+  "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 256,
+    "height": 79
+  },
+  "warnings": [],
+  "diagramType": "architecture-beta"
+}

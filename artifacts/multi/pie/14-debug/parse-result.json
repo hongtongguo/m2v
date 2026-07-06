@@ -1,0 +1,27 @@
+{
+  "type": "pie",
+  "value": {
+    "title": "Very large values",
+    "showData": true,
+    "sections": [
+      {
+        "id": "section-1",
+        "label": "Primary",
+        "value": 9007199254740000,
+        "percent": 99.9999999999889
+      },
+      {
+        "id": "section-2",
+        "label": "Secondary",
+        "value": 1000,
+        "percent": 1.1102230246251556e-11
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PIE_SLICE_GEOMETRY_APPROXIMATED",
+        "message": "Pie data is rendered as editable colored legend bars."
+      }
+    ]
+  }
+}

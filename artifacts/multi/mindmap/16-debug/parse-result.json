@@ -1,0 +1,56 @@
+{
+  "type": "mindmap",
+  "value": {
+    "root": {
+      "id": "root",
+      "text": "Default",
+      "shape": "rounded",
+      "level": 0,
+      "children": [
+        {
+          "id": "Square",
+          "text": "Square",
+          "shape": "square",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Rounded",
+          "text": "Rounded",
+          "shape": "rounded",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Circle",
+          "text": "Circle",
+          "shape": "circle",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Cloud",
+          "text": "Cloud",
+          "shape": "cloud",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Hexagon",
+          "text": "Hexagon",
+          "shape": "hexagon",
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": "Bang",
+          "text": "Bang",
+          "shape": "bang",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    "warnings": []
+  }
+}

@@ -1,0 +1,9 @@
+sequenceDiagram
+alt Success
+A->>B: Commit
+else Failure
+A--xB: Cancel
+end
+break Circuit open
+B-xA: Stop
+end

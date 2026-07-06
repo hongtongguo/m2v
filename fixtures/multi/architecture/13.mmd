@@ -1,0 +1,14 @@
+architecture-beta
+service source(server)[Source]
+junction hub
+service a(server)[A]
+service b(server)[B]
+service c(server)[C]
+service d(server)[D]
+service e(server)[E]
+source:R --> L:hub
+hub:R --> L:a
+hub:R --> L:b
+hub:R --> L:c
+hub:R --> L:d
+hub:R --> L:e

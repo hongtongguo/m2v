@@ -1,0 +1,9 @@
+architecture-beta
+group root(cloud)[Root]
+group apps(server)[Applications] in root
+group data(database)[Data Tier] in root
+service web(internet)[Web] in apps
+service api(server)[API] in apps
+service db(database)[Database] in data
+web:R --> L:api
+api:R --> L:db

@@ -1,0 +1,172 @@
+{
+  "page": {
+    "width": 10.278749999999999,
+    "height": 7.270833333333333
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "Browser",
+      "prototype": "process",
+      "text": "Browser",
+      "pinX": 2.6145833333333335,
+      "pinY": 5.59375,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "Browser-bottom",
+      "prototype": "process",
+      "text": "Browser",
+      "pinX": 2.6145833333333335,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "ExtremelyLongBackendServiceName",
+      "prototype": "process",
+      "text": "ExtremelyLongBackendServiceName",
+      "pinX": 5.322916666666667,
+      "pinY": 5.59375,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "ExtremelyLongBackendServiceName-bottom",
+      "prototype": "process",
+      "text": "ExtremelyLongBackendServiceName",
+      "pinX": 5.322916666666667,
+      "pinY": 1.78125,
+      "width": 1.5625,
+      "height": 0.5208333333333334,
+      "style": {
+        "fill": "#e8f3ff",
+        "stroke": "#245b8a"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "note-2",
+      "prototype": "process",
+      "text": "A deliberately long shared note containing enough text to exercise wide note geometry and page bounds",
+      "pinX": 3.96875,
+      "pinY": 4.052083333333333,
+      "width": 4.166666666666667,
+      "height": 0.4375,
+      "style": {
+        "fill": "#fff7cc",
+        "stroke": "#c49a00"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 15,
+      "edgeId": "lifeline-Browser",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 5.333333333333333
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "edgeId": "lifeline-ExtremelyLongBackendServiceName",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 5.333333333333333
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 2.0416666666666665
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "edgeId": "message-1",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "end",
+      "line": "normal",
+      "points": [
+        {
+          "x": 2.6145833333333335,
+          "y": 4.708333333333333
+        },
+        {
+          "x": 5.322916666666667,
+          "y": 4.708333333333333
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "edgeId": "message-3",
+      "fromShapeId": 12,
+      "toShapeId": 10,
+      "arrow": "end",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 5.322916666666667,
+          "y": 3.4166666666666665
+        },
+        {
+          "x": 2.6145833333333335,
+          "y": 3.4166666666666665
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 18,
+      "edgeId": "message-1",
+      "text": "This is a deliberately very long message label that exercises page expansion without clipping either endpoint or label",
+      "pinX": 3.96875,
+      "pinY": 4.913333333333333,
+      "width": 10.62,
+      "height": 0.25
+    },
+    {
+      "id": 20,
+      "edgeId": "message-3",
+      "text": "Compact response",
+      "pinX": 3.96875,
+      "pinY": 3.6216666666666666,
+      "width": 1.44,
+      "height": 0.25
+    }
+  ]
+}

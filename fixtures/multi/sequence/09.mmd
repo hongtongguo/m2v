@@ -1,0 +1,9 @@
+sequenceDiagram
+par Worker one
+A->>B: Task
+and Worker two
+A->>C: Task
+end
+rect Maintenance window
+C--)A: Async notice
+end

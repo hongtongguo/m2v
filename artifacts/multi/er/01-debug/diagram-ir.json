@@ -1,0 +1,30 @@
+{
+  "type": "erDiagram",
+  "value": {
+    "direction": "TD",
+    "entities": [
+      {
+        "id": "CUSTOMER",
+        "text": "CUSTOMER",
+        "attributes": []
+      },
+      {
+        "id": "ORDER",
+        "text": "ORDER",
+        "attributes": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "relationship-1",
+        "from": "CUSTOMER",
+        "to": "ORDER",
+        "text": "places",
+        "fromCardinality": "one",
+        "toCardinality": "zeroOrMore",
+        "identifying": true
+      }
+    ],
+    "warnings": []
+  }
+}

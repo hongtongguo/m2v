@@ -1,0 +1,102 @@
+{
+  "page": {
+    "width": 5.755208333333333,
+    "height": 5.3125
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "CATEGORY",
+      "prototype": "predefinedProcess",
+      "text": "CATEGORY",
+      "pinX": 3.9791666666666665,
+      "pinY": 3.9010416666666665,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "PRODUCT",
+      "prototype": "predefinedProcess",
+      "text": "PRODUCT",
+      "pinX": 3.9791666666666665,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 12,
+      "edgeId": "relationship-1",
+      "fromShapeId": 10,
+      "toShapeId": 10,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.328125,
+          "y": 3.9010416666666665
+        },
+        {
+          "x": 2.078125,
+          "y": 3.9010416666666665
+        },
+        {
+          "x": 2.078125,
+          "y": 3.9010416666666665
+        },
+        {
+          "x": 3.328125,
+          "y": 3.9010416666666665
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "edgeId": "relationship-2",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "dotted",
+      "points": [
+        {
+          "x": 3.9791666666666665,
+          "y": 3.6145833333333335
+        },
+        {
+          "x": 3.9791666666666665,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 13,
+      "edgeId": "relationship-1",
+      "text": "one contains zeroOrMore",
+      "pinX": 2.078125,
+      "pinY": 4.106041666666666,
+      "width": 2.07,
+      "height": 0.25
+    },
+    {
+      "id": 15,
+      "edgeId": "relationship-2",
+      "text": "oneOrMore classifies oneOrMore",
+      "pinX": 2.475,
+      "pinY": 2.65625,
+      "width": 2.6999999999999997,
+      "height": 0.25
+    }
+  ]
+}

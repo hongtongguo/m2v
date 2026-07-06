@@ -1,0 +1,276 @@
+{
+  "page": {
+    "width": 10.520833333333334,
+    "height": 12.78125
+  },
+  "shapes": [
+    {
+      "id": 10,
+      "mermaidId": "TENANT",
+      "prototype": "predefinedProcess",
+      "text": "TENANT",
+      "pinX": 4.029513888888888,
+      "pinY": 11.369791666666666,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 11,
+      "mermaidId": "USER",
+      "prototype": "predefinedProcess",
+      "text": "USER",
+      "pinX": 3.8125,
+      "pinY": 8.880208333333334,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 12,
+      "mermaidId": "PROJECT",
+      "prototype": "predefinedProcess",
+      "text": "PROJECT",
+      "pinX": 7.114583333333333,
+      "pinY": 6.390625,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 13,
+      "mermaidId": "TASK",
+      "prototype": "predefinedProcess",
+      "text": "TASK",
+      "pinX": 3.8125,
+      "pinY": 3.9010416666666665,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    },
+    {
+      "id": 14,
+      "mermaidId": "TAG",
+      "prototype": "predefinedProcess",
+      "text": "TAG",
+      "pinX": 3.8125,
+      "pinY": 1.4114583333333333,
+      "width": 1.3020833333333333,
+      "height": 0.5729166666666666,
+      "style": {
+        "fill": "#f5f9ff",
+        "stroke": "#315c88"
+      }
+    }
+  ],
+  "connectors": [
+    {
+      "id": 15,
+      "edgeId": "relationship-1",
+      "fromShapeId": 10,
+      "toShapeId": 11,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.8125,
+          "y": 11.083333333333334
+        },
+        {
+          "x": 3.8125,
+          "y": 9.166666666666666
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "edgeId": "relationship-2",
+      "fromShapeId": 10,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.246527777777778,
+          "y": 11.083333333333334
+        },
+        {
+          "x": 4.246527777777778,
+          "y": 10.979166666666666
+        },
+        {
+          "x": 7.012152777777779,
+          "y": 10.979166666666666
+        },
+        {
+          "x": 7.012152777777779,
+          "y": 7.40625
+        },
+        {
+          "x": 7.331597222222222,
+          "y": 7.40625
+        },
+        {
+          "x": 7.331597222222222,
+          "y": 6.677083333333333
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "edgeId": "relationship-3",
+      "fromShapeId": 11,
+      "toShapeId": 12,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 4.029513888888889,
+          "y": 8.59375
+        },
+        {
+          "x": 4.029513888888889,
+          "y": 8.489583333333334
+        },
+        {
+          "x": 6.8975694444444455,
+          "y": 8.489583333333334
+        },
+        {
+          "x": 6.897569444444444,
+          "y": 6.677083333333333
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "edgeId": "relationship-4",
+      "fromShapeId": 12,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 7.114583333333333,
+          "y": 6.104166666666667
+        },
+        {
+          "x": 7.114583333333333,
+          "y": 4.916666666666667
+        },
+        {
+          "x": 4.029513888888889,
+          "y": 4.916666666666667
+        },
+        {
+          "x": 4.029513888888889,
+          "y": 4.1875
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "edgeId": "relationship-5",
+      "fromShapeId": 11,
+      "toShapeId": 13,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.595486111111111,
+          "y": 8.59375
+        },
+        {
+          "x": 3.595486111111111,
+          "y": 4.1875
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "edgeId": "relationship-6",
+      "fromShapeId": 13,
+      "toShapeId": 14,
+      "arrow": "none",
+      "line": "normal",
+      "points": [
+        {
+          "x": 3.8125,
+          "y": 3.6145833333333335
+        },
+        {
+          "x": 3.8125,
+          "y": 1.6979166666666667
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": 16,
+      "edgeId": "relationship-1",
+      "text": "one contains zeroOrMore",
+      "pinX": 2.5766666666666667,
+      "pinY": 10.125,
+      "width": 2.07,
+      "height": 0.25
+    },
+    {
+      "id": 18,
+      "edgeId": "relationship-2",
+      "text": "one owns zeroOrMore",
+      "pinX": 7.898402777777779,
+      "pinY": 8.880208333333334,
+      "width": 1.71,
+      "height": 0.25
+    },
+    {
+      "id": 20,
+      "edgeId": "relationship-3",
+      "text": "zeroOrMore collaborates zeroOrMore",
+      "pinX": 5.240069444444445,
+      "pinY": 7.635416666666667,
+      "width": 3.06,
+      "height": 0.25
+    },
+    {
+      "id": 22,
+      "edgeId": "relationship-4",
+      "text": "one contains zeroOrMore",
+      "pinX": 8.180833333333334,
+      "pinY": 5.145833333333333,
+      "width": 2.07,
+      "height": 0.25
+    },
+    {
+      "id": 24,
+      "edgeId": "relationship-5",
+      "text": "one assigned zeroOrMore",
+      "pinX": 2.359652777777778,
+      "pinY": 6.390625,
+      "width": 2.07,
+      "height": 0.25
+    },
+    {
+      "id": 26,
+      "edgeId": "relationship-6",
+      "text": "zeroOrMore tagged zeroOrMore",
+      "pinX": 2.3850000000000002,
+      "pinY": 2.65625,
+      "width": 2.52,
+      "height": 0.25
+    }
+  ]
+}

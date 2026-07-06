@@ -1,0 +1,82 @@
+{
+  "type": "sequenceDiagram",
+  "value": {
+    "participants": [
+      {
+        "id": "A",
+        "text": "A",
+        "kind": "participant"
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "kind": "participant"
+      }
+    ],
+    "statements": [
+      {
+        "type": "fragment",
+        "id": "fragment-1",
+        "kind": "alt",
+        "label": "Success",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-2",
+        "from": "A",
+        "to": "B",
+        "text": "Commit",
+        "line": "solid",
+        "arrow": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-3",
+        "kind": "else",
+        "label": "Failure",
+        "boundary": "section"
+      },
+      {
+        "type": "message",
+        "id": "message-4",
+        "from": "A",
+        "to": "B",
+        "text": "Cancel",
+        "line": "dotted",
+        "arrow": "cross"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-5",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-6",
+        "kind": "break",
+        "label": "Circuit open",
+        "boundary": "start"
+      },
+      {
+        "type": "message",
+        "id": "message-7",
+        "from": "B",
+        "to": "A",
+        "text": "Stop",
+        "line": "solid",
+        "arrow": "cross"
+      },
+      {
+        "type": "fragment",
+        "id": "fragment-8",
+        "kind": "end",
+        "label": "",
+        "boundary": "end"
+      }
+    ],
+    "warnings": []
+  }
+}
